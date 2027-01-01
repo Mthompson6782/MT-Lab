@@ -1,0 +1,1022 @@
+{
+  "schema_version": "2.0",
+  "is_rolling_latest": false,
+  "brief_date_ct": "2026-12-08",
+  "latest_story_date_ct": "2026-12-08",
+  "generated_at_iso": "2027-01-01T18:41:34Z",
+  "generated_at_ct": "Jan 1, 2027 12:41 CST",
+  "timezone": "America/Chicago (CST)",
+  "threat_level": "ELEVATED",
+  "threat_index": 53,
+  "headline": "Dec 8, 2026 archive: 2 OT/ICS news stories and 9 advisories (3 KEV matches).",
+  "takeaways": [
+    "Top headline: Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity (SecurityWeek ICS/OT).",
+    "Primary sector focus: Cross-Sector OT. Primary Purdue zone: L1.",
+    "Key vendors mentioned: Cisco, WAGO."
+  ],
+  "stats": {
+    "total_signals": 11,
+    "story_count": 2,
+    "advisories_count": 9,
+    "kev_count": 3,
+    "critical_count": 3,
+    "high_count": 0,
+    "sources_online": 27,
+    "sources_total": 27,
+    "unique_cves": 4
+  },
+  "velocity_14d": [
+    {
+      "date": "2026-11-25",
+      "label": "Nov 25",
+      "stories": 1,
+      "advisories": 0,
+      "total": 1,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-11-26",
+      "label": "Nov 26",
+      "stories": 1,
+      "advisories": 0,
+      "total": 1,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-11-27",
+      "label": "Nov 27",
+      "stories": 0,
+      "advisories": 0,
+      "total": 0,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-11-28",
+      "label": "Nov 28",
+      "stories": 0,
+      "advisories": 0,
+      "total": 0,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-11-29",
+      "label": "Nov 29",
+      "stories": 0,
+      "advisories": 0,
+      "total": 0,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-11-30",
+      "label": "Nov 30",
+      "stories": 0,
+      "advisories": 1,
+      "total": 1,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-12-01",
+      "label": "Dec 1",
+      "stories": 2,
+      "advisories": 5,
+      "total": 7,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-12-02",
+      "label": "Dec 2",
+      "stories": 0,
+      "advisories": 2,
+      "total": 2,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-12-03",
+      "label": "Dec 3",
+      "stories": 2,
+      "advisories": 2,
+      "total": 4,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-12-04",
+      "label": "Dec 4",
+      "stories": 0,
+      "advisories": 3,
+      "total": 3,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-12-05",
+      "label": "Dec 5",
+      "stories": 0,
+      "advisories": 0,
+      "total": 0,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-12-06",
+      "label": "Dec 6",
+      "stories": 0,
+      "advisories": 0,
+      "total": 0,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Dec 7",
+      "stories": 1,
+      "advisories": 1,
+      "total": 2,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-12-08",
+      "label": "Dec 8",
+      "stories": 2,
+      "advisories": 9,
+      "total": 11,
+      "critical_high": 3
+    }
+  ],
+  "purdue_counts": [
+    {
+      "level": "L4/5",
+      "count": 5,
+      "critical": 3,
+      "high": 0
+    },
+    {
+      "level": "L3.5",
+      "count": 1,
+      "critical": 1,
+      "high": 0
+    },
+    {
+      "level": "L3",
+      "count": 2,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L2",
+      "count": 2,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L1",
+      "count": 6,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L0",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    }
+  ],
+  "sector_counts": [
+    {
+      "name": "Cross-Sector OT",
+      "count": 11
+    }
+  ],
+  "protocol_counts": [
+    {
+      "name": "HTTP/HTTPS API",
+      "count": 1
+    },
+    {
+      "name": "SSH / Telnet / RDP",
+      "count": 1
+    }
+  ],
+  "mitre_counts": [
+    {
+      "name": "Execution",
+      "count": 3
+    },
+    {
+      "name": "Impair Process Control",
+      "count": 3
+    },
+    {
+      "name": "Initial Access",
+      "count": 1
+    },
+    {
+      "name": "Privilege Escalation",
+      "count": 1
+    }
+  ],
+  "category_counts": {
+    "research": 2,
+    "advisories": 9
+  },
+  "vendors": [
+    "Cisco",
+    "WAGO"
+  ],
+  "source_health": [
+    {
+      "id": "cert-vde",
+      "name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://certvde.com/en/advisories/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 30,
+      "latency_ms": 3305,
+      "error": ""
+    },
+    {
+      "id": "cisa-kev",
+      "name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 2,
+      "kind": "advisory",
+      "homepage": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "status": "ok",
+      "raw_count": 20,
+      "ot_count": 20,
+      "latency_ms": 3084,
+      "error": ""
+    },
+    {
+      "id": "siemens-productcert",
+      "name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://cert-portal.siemens.com/",
+      "status": "ok",
+      "raw_count": 15,
+      "ot_count": 15,
+      "latency_ms": 4094,
+      "error": ""
+    },
+    {
+      "id": "securityweek-ics",
+      "name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://www.securityweek.com/category/ics-ot/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 10,
+      "latency_ms": 1450,
+      "error": ""
+    },
+    {
+      "id": "industrial-cyber",
+      "name": "Industrial Cyber",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://industrialcyber.co/",
+      "status": "ok",
+      "raw_count": 9,
+      "ot_count": 9,
+      "latency_ms": 3136,
+      "error": ""
+    },
+    {
+      "id": "waterfall-security",
+      "name": "Waterfall Security",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://waterfall-security.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 8,
+      "latency_ms": 1904,
+      "error": ""
+    },
+    {
+      "id": "ot-labs-watch",
+      "name": "OT Research Labs Watch",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://www.dragos.com/blog/",
+      "status": "ok",
+      "raw_count": 7,
+      "ot_count": 7,
+      "latency_ms": 633,
+      "error": ""
+    },
+    {
+      "id": "kaspersky-ics-cert",
+      "name": "Kaspersky ICS CERT",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://ics-cert.kaspersky.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 6,
+      "latency_ms": 2881,
+      "error": ""
+    },
+    {
+      "id": "cisa-ics-csaf",
+      "name": "CISA ICS Advisories (CSAF)",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://www.cisa.gov/news-events/cybersecurity-advisories?f%5B0%5D=advisory_type%3A95",
+      "status": "ok",
+      "raw_count": 5,
+      "ot_count": 5,
+      "latency_ms": 2066,
+      "error": ""
+    },
+    {
+      "id": "dale-peterson",
+      "name": "Dale Peterson (ICS Catalyst)",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://dale-peterson.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 5,
+      "latency_ms": 1897,
+      "error": ""
+    },
+    {
+      "id": "ot-policy-wire",
+      "name": "OT Cyber Policy & Incidents Wire",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://news.google.com/",
+      "status": "ok",
+      "raw_count": 8,
+      "ot_count": 4,
+      "latency_ms": 461,
+      "error": ""
+    },
+    {
+      "id": "dark-reading",
+      "name": "Dark Reading",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.darkreading.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 3,
+      "latency_ms": 1375,
+      "error": ""
+    },
+    {
+      "id": "bleepingcomputer-ot",
+      "name": "BleepingComputer OT & Infra",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.bleepingcomputer.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 2,
+      "latency_ms": 718,
+      "error": ""
+    },
+    {
+      "id": "cyberscoop",
+      "name": "CyberScoop",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://cyberscoop.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 615,
+      "error": ""
+    },
+    {
+      "id": "cybersecurity-dive",
+      "name": "Cybersecurity Dive",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.cybersecuritydive.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 388,
+      "error": ""
+    },
+    {
+      "id": "google-threat-intel",
+      "name": "Google Threat Intel (Mandiant)",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://cloud.google.com/blog/topics/threat-intelligence",
+      "status": "ok",
+      "raw_count": 20,
+      "ot_count": 1,
+      "latency_ms": 2824,
+      "error": ""
+    },
+    {
+      "id": "help-net-security",
+      "name": "Help Net Security",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.helpnetsecurity.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 535,
+      "error": ""
+    },
+    {
+      "id": "cisco-talos",
+      "name": "Cisco Talos",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://blog.talosintelligence.com/",
+      "status": "ok",
+      "raw_count": 15,
+      "ot_count": 0,
+      "latency_ms": 1878,
+      "error": ""
+    },
+    {
+      "id": "claroty-team82",
+      "name": "Claroty Team82",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://claroty.com/team82/disclosure-dashboard",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 1411,
+      "error": ""
+    },
+    {
+      "id": "infosecurity-mag",
+      "name": "Infosecurity Magazine",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.infosecurity-magazine.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 1213,
+      "error": ""
+    },
+    {
+      "id": "microsoft-security",
+      "name": "Microsoft Security Blog",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.microsoft.com/en-us/security/blog/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 0,
+      "latency_ms": 2013,
+      "error": ""
+    },
+    {
+      "id": "nist-cyber-insights",
+      "name": "NIST Cybersecurity Insights",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.nist.gov/blogs/cybersecurity-insights",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 551,
+      "error": ""
+    },
+    {
+      "id": "palo-alto-unit42",
+      "name": "Palo Alto Unit 42",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://unit42.paloaltonetworks.com/",
+      "status": "ok",
+      "raw_count": 15,
+      "ot_count": 0,
+      "latency_ms": 547,
+      "error": ""
+    },
+    {
+      "id": "sans-isc",
+      "name": "SANS Internet Storm Center",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://isc.sans.edu/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 0,
+      "latency_ms": 546,
+      "error": ""
+    },
+    {
+      "id": "the-hacker-news",
+      "name": "The Hacker News",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://thehackernews.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 731,
+      "error": ""
+    },
+    {
+      "id": "the-record",
+      "name": "The Record",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://therecord.media/",
+      "status": "ok",
+      "raw_count": 5,
+      "ot_count": 0,
+      "latency_ms": 279,
+      "error": ""
+    },
+    {
+      "id": "utility-dive",
+      "name": "Utility Dive",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.utilitydive.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 0,
+      "latency_ms": 346,
+      "error": ""
+    }
+  ],
+  "stories": [
+    {
+      "id": "3041ca69d694",
+      "kind": "story",
+      "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+      "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+      "source": "SecurityWeek ICS/OT",
+      "source_id": "securityweek-ics",
+      "feed_name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity appeared first on SecurityWeek .",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T16:00:00Z",
+      "published_ct": "Dec 8, 2026 10:00 CST",
+      "published_ct_short": "Dec 8, 10:00 CST",
+      "published_date_ct": "2026-12-08",
+      "age_hours": 578.7,
+      "category": "research",
+      "severity": "info",
+      "score": 60,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "6572ee228502",
+      "kind": "story",
+      "title": "Our Cybersecurity Predictions for 2027",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXSDNSUlp1Y295V0NOcVZKTE51Mk9TbFNTMTlGWFg0bDF0NlhfNlkyblBnNDBqdldxSVlXenJETDJ3Zl9KZ2JyT3ZiU2ZNcWw2ck1YeVd6VFF5QzFQWmJRUjBVYzZhYUM0bTRYdVluZ3ExZ1dqbWZlWmdn?oc=5",
+      "source": "Forescout",
+      "source_id": "ot-labs-watch",
+      "feed_name": "OT Research Labs Watch",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "Reported by Forescout. Open the article for full coverage.",
+      "read_minutes": 1,
+      "published_iso": "2026-12-08T08:00:00Z",
+      "published_ct": "Dec 8, 2026 2:00 CST",
+      "published_ct_short": "Dec 8, 2:00 CST",
+      "published_date_ct": "2026-12-08",
+      "age_hours": 586.7,
+      "category": "research",
+      "severity": "info",
+      "score": 46,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    }
+  ],
+  "advisories": [
+    {
+      "id": "506ac7830297",
+      "kind": "advisory",
+      "title": "KEV: CVE-2026-131530 Cisco Secure Email Gateway: Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in... Federal remediation due date: 2026-12-12. Known ransomware use: Unknown.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-09T00:00:00Z",
+      "published_ct": "Dec 8, 2026 6:00 CST",
+      "published_ct_short": "Dec 8, 6:00 CST",
+      "published_date_ct": "2026-12-08",
+      "age_hours": 570.7,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 83,
+      "advisory_id": "CVE-2026-131530",
+      "cves": [
+        "CVE-2026-131530"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "kev_due": "2026-12-12",
+      "kev_ransomware": "Unknown",
+      "vendors": [
+        "Cisco"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3.5",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Execution",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "3537a9f9c420",
+      "kind": "advisory",
+      "title": "KEV: CVE-2026-144435 F5 AI Guardrails and Red Team: Server-Side Request Forgery Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network. Federal remediation due date: 2026-12-23. Known ransomware use: Unknown.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-09T00:00:00Z",
+      "published_ct": "Dec 8, 2026 6:00 CST",
+      "published_ct_short": "Dec 8, 6:00 CST",
+      "published_date_ct": "2026-12-08",
+      "age_hours": 570.7,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 82,
+      "advisory_id": "CVE-2026-144435",
+      "cves": [
+        "CVE-2026-144435"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "kev_due": "2026-12-23",
+      "kev_ransomware": "Unknown",
+      "vendors": [],
+      "protocols": [
+        "HTTP/HTTPS API"
+      ],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "f050e8c860c8",
+      "kind": "advisory",
+      "title": "KEV: CVE-2026-145717 F5 BIG-IP APM: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM)... Federal remediation due date: 2026-12-12. Known ransomware use: Unknown.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-09T00:00:00Z",
+      "published_ct": "Dec 8, 2026 6:00 CST",
+      "published_ct_short": "Dec 8, 6:00 CST",
+      "published_date_ct": "2026-12-08",
+      "age_hours": 570.7,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 78,
+      "advisory_id": "CVE-2026-145717",
+      "cves": [
+        "CVE-2026-145717"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "kev_due": "2026-12-12",
+      "kev_ransomware": "Unknown",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "948ddca393dd",
+      "kind": "advisory",
+      "title": "WAGO: Multiple Devices Affected by Linux TCP Flaw",
+      "url": "https://certvde.com/en/advisories/VDE-2026-179/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-179] A use-after-free vulnerability has been identified in the IPv4 TCP implementation of the Linux kernel. The vulnerability is caused by improper memory handling during the processing of TCP connection requests.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T10:00:00Z",
+      "published_ct": "Dec 8, 2026 4:00 CST",
+      "published_ct_short": "Dec 8, 4:00 CST",
+      "published_date_ct": "2026-12-08",
+      "age_hours": 584.7,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 73,
+      "advisory_id": "VDE-2026-179",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "WAGO"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "4e55bf1f4f51",
+      "kind": "advisory",
+      "title": "METZ CONNECT: Multiple security vulnerabilities in EWIO2 firmware",
+      "url": "https://certvde.com/en/advisories/VDE-2026-115/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-115] Eight security vulnerabilities affect the EWIO2 firmware in the products listed in this advisory. An unauthenticated remote attacker may exploit the most severe issue to bypass authentication on websocket control interfaces. Other findings concern the API authentication and transport, password handling, token generation and comparison, and the default SSH configuration. METZ CONNECT has addressed all eight findings in...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T11:00:00Z",
+      "published_ct": "Dec 8, 2026 5:00 CST",
+      "published_ct_short": "Dec 8, 5:00 CST",
+      "published_date_ct": "2026-12-08",
+      "age_hours": 583.7,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 58,
+      "advisory_id": "VDE-2026-115",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [
+        "SSH / Telnet / RDP"
+      ],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "8bbaffacf7dd",
+      "kind": "advisory",
+      "title": "Wiesemann & Theis GmbH: Multiple Vulnerabilities in MariaDB",
+      "url": "https://certvde.com/en/advisories/VDE-2026-136/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-136] Critical vulnerabilities in MariaDB that allow users privilege escalation and code execution. Wiesemann & Theis GmbH controllers with installed MariaDB are exposed to these vulnerabilities.",
+      "read_minutes": 1,
+      "published_iso": "2026-12-08T10:00:00Z",
+      "published_ct": "Dec 8, 2026 4:00 CST",
+      "published_ct_short": "Dec 8, 4:00 CST",
+      "published_date_ct": "2026-12-08",
+      "age_hours": 584.7,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 54,
+      "advisory_id": "VDE-2026-136",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Execution",
+        "Privilege Escalation"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "c74780daee3d",
+      "kind": "advisory",
+      "title": "Harman: Unauthenticated firmware update in HEOS (AIOS-6) devices",
+      "url": "https://certvde.com/en/advisories/VDE-2026-194/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-194] HEOS devices based on the AIOS-6 platform accept firmware update packages through an update interface without authentication, and the root filesystem contained in these packages is not verified for authenticity. An unauthenticated attacker with network access to the device can install a modified firmware image and execute arbitrary code with root privileges on the device. The modification persists across reboots.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T10:00:00Z",
+      "published_ct": "Dec 8, 2026 4:00 CST",
+      "published_ct_short": "Dec 8, 4:00 CST",
+      "published_date_ct": "2026-12-08",
+      "age_hours": 584.7,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 54,
+      "advisory_id": "VDE-2026-194",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [
+        "Execution"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "244c2d77e064",
+      "kind": "advisory",
+      "title": "METTLER TOLEDO: Java4Shell in FreshX Suite",
+      "url": "https://certvde.com/en/advisories/VDE-2026-190/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-190] FreshX Suite contains a vulnerable version of Java affected by Java4Shell (CVE-2026-114938). Customers are advised to apply a temporary patch unless the vulnerability is permanently resolved by upgrading to a fixed version of FreshX Suite.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T07:20:00Z",
+      "published_ct": "Dec 8, 2026 1:20 CST",
+      "published_ct_short": "Dec 8, 1:20 CST",
+      "published_date_ct": "2026-12-08",
+      "age_hours": 587.4,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 54,
+      "advisory_id": "VDE-2026-190",
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "0365501b5712",
+      "kind": "advisory",
+      "title": "METTLER TOLEDO: Java4Shell in Store Server Pack (SSP)",
+      "url": "https://certvde.com/en/advisories/VDE-2026-191/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-191] Store Server Pack contains a vulnerable version of Java affected by Java4Shell (CVE-2026-114938). Customers are advised to upgrade Store Server Pack (SSP) versions 5.7.0 through 5.7.3 to Store Server Pack version 5.7.4-1.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T07:10:00Z",
+      "published_ct": "Dec 8, 2026 1:10 CST",
+      "published_ct_short": "Dec 8, 1:10 CST",
+      "published_date_ct": "2026-12-08",
+      "age_hours": 587.5,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 54,
+      "advisory_id": "VDE-2026-191",
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    }
+  ]
+}

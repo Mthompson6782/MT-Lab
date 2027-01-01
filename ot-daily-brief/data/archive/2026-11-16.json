@@ -1,0 +1,585 @@
+{
+  "schema_version": "2.0",
+  "is_rolling_latest": false,
+  "brief_date_ct": "2026-11-16",
+  "latest_story_date_ct": "2026-11-16",
+  "generated_at_iso": "2027-01-01T18:41:34Z",
+  "generated_at_ct": "Jan 1, 2027 12:41 CST",
+  "timezone": "America/Chicago (CST)",
+  "threat_level": "GUARDED",
+  "threat_index": 22,
+  "headline": "Nov 16, 2026 archive: 1 OT/ICS news stories and 0 advisories (0 KEV matches).",
+  "takeaways": [
+    "Top headline: Hackers Probe Newly Disclosed Flaws in Copeland Refrigeration Controllers (SecurityWeek ICS/OT).",
+    "Primary sector focus: Cross-Sector OT. Primary Purdue zone: L1.",
+    "Key vendors mentioned: major industrial vendors."
+  ],
+  "stats": {
+    "total_signals": 1,
+    "story_count": 1,
+    "advisories_count": 0,
+    "kev_count": 0,
+    "critical_count": 0,
+    "high_count": 0,
+    "sources_online": 27,
+    "sources_total": 27,
+    "unique_cves": 0
+  },
+  "velocity_14d": [
+    {
+      "date": "2026-11-03",
+      "label": "Nov 3",
+      "stories": 0,
+      "advisories": 0,
+      "total": 0,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-11-04",
+      "label": "Nov 4",
+      "stories": 2,
+      "advisories": 0,
+      "total": 2,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-11-05",
+      "label": "Nov 5",
+      "stories": 1,
+      "advisories": 0,
+      "total": 1,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-11-06",
+      "label": "Nov 6",
+      "stories": 0,
+      "advisories": 0,
+      "total": 0,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-11-07",
+      "label": "Nov 7",
+      "stories": 0,
+      "advisories": 0,
+      "total": 0,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-11-08",
+      "label": "Nov 8",
+      "stories": 0,
+      "advisories": 0,
+      "total": 0,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-11-09",
+      "label": "Nov 9",
+      "stories": 0,
+      "advisories": 0,
+      "total": 0,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-11-10",
+      "label": "Nov 10",
+      "stories": 2,
+      "advisories": 0,
+      "total": 2,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-11-11",
+      "label": "Nov 11",
+      "stories": 0,
+      "advisories": 0,
+      "total": 0,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-11-12",
+      "label": "Nov 12",
+      "stories": 0,
+      "advisories": 0,
+      "total": 0,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-11-13",
+      "label": "Nov 13",
+      "stories": 0,
+      "advisories": 0,
+      "total": 0,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-11-14",
+      "label": "Nov 14",
+      "stories": 1,
+      "advisories": 0,
+      "total": 1,
+      "critical_high": 1
+    },
+    {
+      "date": "2026-11-15",
+      "label": "Nov 15",
+      "stories": 0,
+      "advisories": 0,
+      "total": 0,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-11-16",
+      "label": "Nov 16",
+      "stories": 1,
+      "advisories": 0,
+      "total": 1,
+      "critical_high": 0
+    }
+  ],
+  "purdue_counts": [
+    {
+      "level": "L4/5",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L3.5",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L3",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L2",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L1",
+      "count": 1,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L0",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    }
+  ],
+  "sector_counts": [
+    {
+      "name": "Cross-Sector OT",
+      "count": 1
+    }
+  ],
+  "protocol_counts": [],
+  "mitre_counts": [],
+  "category_counts": {
+    "research": 1
+  },
+  "vendors": [],
+  "source_health": [
+    {
+      "id": "cert-vde",
+      "name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://certvde.com/en/advisories/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 30,
+      "latency_ms": 3305,
+      "error": ""
+    },
+    {
+      "id": "cisa-kev",
+      "name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 2,
+      "kind": "advisory",
+      "homepage": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "status": "ok",
+      "raw_count": 20,
+      "ot_count": 20,
+      "latency_ms": 3084,
+      "error": ""
+    },
+    {
+      "id": "siemens-productcert",
+      "name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://cert-portal.siemens.com/",
+      "status": "ok",
+      "raw_count": 15,
+      "ot_count": 15,
+      "latency_ms": 4094,
+      "error": ""
+    },
+    {
+      "id": "securityweek-ics",
+      "name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://www.securityweek.com/category/ics-ot/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 10,
+      "latency_ms": 1450,
+      "error": ""
+    },
+    {
+      "id": "industrial-cyber",
+      "name": "Industrial Cyber",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://industrialcyber.co/",
+      "status": "ok",
+      "raw_count": 9,
+      "ot_count": 9,
+      "latency_ms": 3136,
+      "error": ""
+    },
+    {
+      "id": "waterfall-security",
+      "name": "Waterfall Security",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://waterfall-security.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 8,
+      "latency_ms": 1904,
+      "error": ""
+    },
+    {
+      "id": "ot-labs-watch",
+      "name": "OT Research Labs Watch",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://www.dragos.com/blog/",
+      "status": "ok",
+      "raw_count": 7,
+      "ot_count": 7,
+      "latency_ms": 633,
+      "error": ""
+    },
+    {
+      "id": "kaspersky-ics-cert",
+      "name": "Kaspersky ICS CERT",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://ics-cert.kaspersky.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 6,
+      "latency_ms": 2881,
+      "error": ""
+    },
+    {
+      "id": "cisa-ics-csaf",
+      "name": "CISA ICS Advisories (CSAF)",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://www.cisa.gov/news-events/cybersecurity-advisories?f%5B0%5D=advisory_type%3A95",
+      "status": "ok",
+      "raw_count": 5,
+      "ot_count": 5,
+      "latency_ms": 2066,
+      "error": ""
+    },
+    {
+      "id": "dale-peterson",
+      "name": "Dale Peterson (ICS Catalyst)",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://dale-peterson.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 5,
+      "latency_ms": 1897,
+      "error": ""
+    },
+    {
+      "id": "ot-policy-wire",
+      "name": "OT Cyber Policy & Incidents Wire",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://news.google.com/",
+      "status": "ok",
+      "raw_count": 8,
+      "ot_count": 4,
+      "latency_ms": 461,
+      "error": ""
+    },
+    {
+      "id": "dark-reading",
+      "name": "Dark Reading",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.darkreading.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 3,
+      "latency_ms": 1375,
+      "error": ""
+    },
+    {
+      "id": "bleepingcomputer-ot",
+      "name": "BleepingComputer OT & Infra",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.bleepingcomputer.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 2,
+      "latency_ms": 718,
+      "error": ""
+    },
+    {
+      "id": "cyberscoop",
+      "name": "CyberScoop",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://cyberscoop.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 615,
+      "error": ""
+    },
+    {
+      "id": "cybersecurity-dive",
+      "name": "Cybersecurity Dive",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.cybersecuritydive.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 388,
+      "error": ""
+    },
+    {
+      "id": "google-threat-intel",
+      "name": "Google Threat Intel (Mandiant)",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://cloud.google.com/blog/topics/threat-intelligence",
+      "status": "ok",
+      "raw_count": 20,
+      "ot_count": 1,
+      "latency_ms": 2824,
+      "error": ""
+    },
+    {
+      "id": "help-net-security",
+      "name": "Help Net Security",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.helpnetsecurity.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 535,
+      "error": ""
+    },
+    {
+      "id": "cisco-talos",
+      "name": "Cisco Talos",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://blog.talosintelligence.com/",
+      "status": "ok",
+      "raw_count": 15,
+      "ot_count": 0,
+      "latency_ms": 1878,
+      "error": ""
+    },
+    {
+      "id": "claroty-team82",
+      "name": "Claroty Team82",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://claroty.com/team82/disclosure-dashboard",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 1411,
+      "error": ""
+    },
+    {
+      "id": "infosecurity-mag",
+      "name": "Infosecurity Magazine",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.infosecurity-magazine.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 1213,
+      "error": ""
+    },
+    {
+      "id": "microsoft-security",
+      "name": "Microsoft Security Blog",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.microsoft.com/en-us/security/blog/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 0,
+      "latency_ms": 2013,
+      "error": ""
+    },
+    {
+      "id": "nist-cyber-insights",
+      "name": "NIST Cybersecurity Insights",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.nist.gov/blogs/cybersecurity-insights",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 551,
+      "error": ""
+    },
+    {
+      "id": "palo-alto-unit42",
+      "name": "Palo Alto Unit 42",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://unit42.paloaltonetworks.com/",
+      "status": "ok",
+      "raw_count": 15,
+      "ot_count": 0,
+      "latency_ms": 547,
+      "error": ""
+    },
+    {
+      "id": "sans-isc",
+      "name": "SANS Internet Storm Center",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://isc.sans.edu/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 0,
+      "latency_ms": 546,
+      "error": ""
+    },
+    {
+      "id": "the-hacker-news",
+      "name": "The Hacker News",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://thehackernews.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 731,
+      "error": ""
+    },
+    {
+      "id": "the-record",
+      "name": "The Record",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://therecord.media/",
+      "status": "ok",
+      "raw_count": 5,
+      "ot_count": 0,
+      "latency_ms": 279,
+      "error": ""
+    },
+    {
+      "id": "utility-dive",
+      "name": "Utility Dive",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.utilitydive.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 0,
+      "latency_ms": 346,
+      "error": ""
+    }
+  ],
+  "stories": [
+    {
+      "id": "45dbeeb61d28",
+      "kind": "story",
+      "title": "Hackers Probe Newly Disclosed Flaws in Copeland Refrigeration Controllers",
+      "url": "https://www.securityweek.com/hackers-probe-newly-disclosed-flaws-in-copeland-refrigeration-controllers/",
+      "source": "SecurityWeek ICS/OT",
+      "source_id": "securityweek-ics",
+      "feed_name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "Vulncheck disclosed 14 vulnerabilities affecting Copeland XWEB EVO controllers, including two that threat actors quickly targeted. The post Hackers Probe Newly Disclosed Flaws in Copeland Refrigeration Controllers appeared first on SecurityWeek .",
+      "read_minutes": 2,
+      "published_iso": "2026-11-16T11:05:42Z",
+      "published_ct": "Nov 16, 2026 5:05 CST",
+      "published_ct_short": "Nov 16, 5:05 CST",
+      "published_date_ct": "2026-11-16",
+      "age_hours": 1111.6,
+      "category": "research",
+      "severity": "info",
+      "score": 60,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    }
+  ],
+  "advisories": []
+}

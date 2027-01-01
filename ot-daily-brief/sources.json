@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "timezone": "America/Chicago",
   "sources": [
     {
@@ -7,15 +7,17 @@
       "name": "CISA ICS Advisories (CSAF)",
       "type": "cisa_csaf",
       "tier": 1,
+      "kind": "advisory",
       "pillar": "Advisories & KEVs",
       "homepage": "https://www.cisa.gov/news-events/cybersecurity-advisories?f%5B0%5D=advisory_type%3A95",
-      "url": "https://api.github.com/repos/cisagov/CSAF/commits?path=csaf_files/OT/white&per_page=15"
+      "url": "https://api.github.com/repos/cisagov/CSAF/commits?path=csaf_files/OT/white&per_page=20"
     },
     {
       "id": "cert-vde",
       "name": "CERT@VDE",
       "type": "rss",
       "tier": 1,
+      "kind": "advisory",
       "pillar": "Advisories & KEVs",
       "homepage": "https://certvde.com/en/advisories/",
       "url": "https://cert.vde.com/en/advisories/feeds/rss/"
@@ -25,6 +27,7 @@
       "name": "Siemens ProductCERT",
       "type": "siemens_csaf",
       "tier": 1,
+      "kind": "advisory",
       "pillar": "Advisories & KEVs",
       "homepage": "https://cert-portal.siemens.com/",
       "url": "https://cert-portal.siemens.com/productcert/csaf/ssa-feed-tlp-white.json"
@@ -34,15 +37,27 @@
       "name": "Claroty Team82",
       "type": "rss",
       "tier": 1,
+      "kind": "advisory",
       "pillar": "Threat Research Labs",
       "homepage": "https://claroty.com/team82/disclosure-dashboard",
       "url": "https://claroty.com/team82/disclosure-dashboard/feed"
+    },
+    {
+      "id": "cisa-kev",
+      "name": "CISA KEV Catalog",
+      "type": "cisa_kev",
+      "tier": 2,
+      "kind": "advisory",
+      "pillar": "Advisories & KEVs",
+      "homepage": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
     },
     {
       "id": "industrial-cyber",
       "name": "Industrial Cyber",
       "type": "rss",
       "tier": 1,
+      "kind": "story",
       "pillar": "Dedicated OT Press",
       "homepage": "https://industrialcyber.co/",
       "url": "https://industrialcyber.co/feed/"
@@ -52,6 +67,7 @@
       "name": "SecurityWeek ICS/OT",
       "type": "rss",
       "tier": 1,
+      "kind": "story",
       "pillar": "Dedicated OT Press",
       "homepage": "https://www.securityweek.com/category/ics-ot/",
       "url": "https://www.securityweek.com/category/ics-ot/feed/"
@@ -61,6 +77,7 @@
       "name": "Kaspersky ICS CERT",
       "type": "rss",
       "tier": 1,
+      "kind": "story",
       "pillar": "Threat Research Labs",
       "homepage": "https://ics-cert.kaspersky.com/",
       "url": "https://ics-cert.kaspersky.com/feed/"
@@ -70,6 +87,7 @@
       "name": "Waterfall Security",
       "type": "rss",
       "tier": 1,
+      "kind": "story",
       "pillar": "Threat Research Labs",
       "homepage": "https://waterfall-security.com/",
       "url": "https://waterfall-security.com/feed/"
@@ -79,24 +97,18 @@
       "name": "Dale Peterson (ICS Catalyst)",
       "type": "rss",
       "tier": 1,
+      "kind": "story",
       "pillar": "Standards & Practitioners",
       "homepage": "https://dale-peterson.com/",
       "url": "https://dale-peterson.com/feed/"
-    },
-    {
-      "id": "cisa-kev",
-      "name": "CISA KEV Catalog",
-      "type": "cisa_kev",
-      "tier": 2,
-      "pillar": "Advisories & KEVs",
-      "homepage": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
     },
     {
       "id": "ot-labs-watch",
       "name": "OT Research Labs Watch",
       "type": "rss",
       "tier": 1,
+      "kind": "story",
+      "google_news": true,
       "pillar": "Threat Research Labs",
       "homepage": "https://www.dragos.com/blog/",
       "url": "https://news.google.com/rss/search?q=(site:dragos.com/blog+OR+site:nozominetworks.com/blog+OR+site:txone.com/blog+OR+site:forescout.com/blog+OR+site:armis.com/blog)+when:30d&hl=en-US&gl=US&ceid=US:en"
@@ -106,15 +118,29 @@
       "name": "OT Cyber Policy & Incidents Wire",
       "type": "rss",
       "tier": 1,
+      "kind": "story",
+      "google_news": true,
       "pillar": "Standards & Practitioners",
       "homepage": "https://news.google.com/",
-      "url": "https://news.google.com/rss/search?q=(%22OT+cybersecurity%22+OR+%22ICS+security%22+OR+%22IEC+62443%22+OR+%22NERC+CIP%22+OR+%22SCADA+vulnerability%22)+when:7d&hl=en-US&gl=US&ceid=US:en"
+      "url": "https://news.google.com/rss/search?q=(%22OT+cybersecurity%22+OR+%22ICS+security%22+OR+%22IEC+62443%22+OR+%22NERC+CIP%22+OR+%22SCADA+vulnerability%22)+when:14d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "id": "bleepingcomputer-ot",
+      "name": "BleepingComputer OT & Infra",
+      "type": "rss",
+      "tier": 2,
+      "kind": "story",
+      "google_news": true,
+      "pillar": "Critical Infra News",
+      "homepage": "https://www.bleepingcomputer.com/",
+      "url": "https://news.google.com/rss/search?q=site:bleepingcomputer.com+(ICS+OR+SCADA+OR+PLC+OR+Siemens+OR+Rockwell+OR+ransomware+OR+energy+OR+water+OR+manufacturing)+when:30d&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "id": "google-threat-intel",
       "name": "Google Threat Intel (Mandiant)",
       "type": "rss",
       "tier": 2,
+      "kind": "story",
       "pillar": "Threat Research Labs",
       "homepage": "https://cloud.google.com/blog/topics/threat-intelligence",
       "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/"
@@ -124,6 +150,7 @@
       "name": "Palo Alto Unit 42",
       "type": "rss",
       "tier": 2,
+      "kind": "story",
       "pillar": "Threat Research Labs",
       "homepage": "https://unit42.paloaltonetworks.com/",
       "url": "https://unit42.paloaltonetworks.com/feed/"
@@ -133,6 +160,7 @@
       "name": "Cisco Talos",
       "type": "rss",
       "tier": 2,
+      "kind": "story",
       "pillar": "Threat Research Labs",
       "homepage": "https://blog.talosintelligence.com/",
       "url": "https://blog.talosintelligence.com/rss/"
@@ -142,6 +170,7 @@
       "name": "Microsoft Security Blog",
       "type": "rss",
       "tier": 2,
+      "kind": "story",
       "pillar": "Threat Research Labs",
       "homepage": "https://www.microsoft.com/en-us/security/blog/",
       "url": "https://www.microsoft.com/en-us/security/blog/feed/"
@@ -151,24 +180,47 @@
       "name": "The Record",
       "type": "rss",
       "tier": 2,
+      "kind": "story",
       "pillar": "Critical Infra News",
       "homepage": "https://therecord.media/",
       "url": "https://therecord.media/feed"
     },
     {
-      "id": "bleepingcomputer",
-      "name": "BleepingComputer",
+      "id": "help-net-security",
+      "name": "Help Net Security",
       "type": "rss",
       "tier": 2,
+      "kind": "story",
       "pillar": "Critical Infra News",
-      "homepage": "https://www.bleepingcomputer.com/",
-      "url": "https://www.bleepingcomputer.com/feed/"
+      "homepage": "https://www.helpnetsecurity.com/",
+      "url": "https://www.helpnetsecurity.com/feed/"
+    },
+    {
+      "id": "infosecurity-mag",
+      "name": "Infosecurity Magazine",
+      "type": "rss",
+      "tier": 2,
+      "kind": "story",
+      "pillar": "Critical Infra News",
+      "homepage": "https://www.infosecurity-magazine.com/",
+      "url": "https://www.infosecurity-magazine.com/rss/news/"
+    },
+    {
+      "id": "cybersecurity-dive",
+      "name": "Cybersecurity Dive",
+      "type": "rss",
+      "tier": 2,
+      "kind": "story",
+      "pillar": "Critical Infra News",
+      "homepage": "https://www.cybersecuritydive.com/",
+      "url": "https://www.cybersecuritydive.com/feeds/news/"
     },
     {
       "id": "dark-reading",
       "name": "Dark Reading",
       "type": "rss",
       "tier": 2,
+      "kind": "story",
       "pillar": "Critical Infra News",
       "homepage": "https://www.darkreading.com/",
       "url": "https://www.darkreading.com/rss.xml"
@@ -178,6 +230,7 @@
       "name": "CyberScoop",
       "type": "rss",
       "tier": 2,
+      "kind": "story",
       "pillar": "Critical Infra News",
       "homepage": "https://cyberscoop.com/",
       "url": "https://cyberscoop.com/feed/"
@@ -187,6 +240,7 @@
       "name": "The Hacker News",
       "type": "rss",
       "tier": 2,
+      "kind": "story",
       "pillar": "Critical Infra News",
       "homepage": "https://thehackernews.com/",
       "url": "https://feeds.feedburner.com/TheHackersNews"
@@ -196,6 +250,7 @@
       "name": "SANS Internet Storm Center",
       "type": "rss",
       "tier": 2,
+      "kind": "story",
       "pillar": "Standards & Practitioners",
       "homepage": "https://isc.sans.edu/",
       "url": "https://isc.sans.edu/rssfeed.xml"
@@ -205,6 +260,7 @@
       "name": "NIST Cybersecurity Insights",
       "type": "rss",
       "tier": 2,
+      "kind": "story",
       "pillar": "Standards & Practitioners",
       "homepage": "https://www.nist.gov/blogs/cybersecurity-insights",
       "url": "https://www.nist.gov/blogs/cybersecurity-insights/rss.xml"
@@ -214,6 +270,7 @@
       "name": "Utility Dive",
       "type": "rss",
       "tier": 2,
+      "kind": "story",
       "pillar": "Standards & Practitioners",
       "homepage": "https://www.utilitydive.com/",
       "url": "https://www.utilitydive.com/feeds/news/"

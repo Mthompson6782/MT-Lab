@@ -1,0 +1,604 @@
+{
+  "schema_version": "2.0",
+  "is_rolling_latest": false,
+  "brief_date_ct": "2026-12-23",
+  "latest_story_date_ct": "2026-12-23",
+  "generated_at_iso": "2027-01-01T18:41:34Z",
+  "generated_at_ct": "Jan 1, 2027 12:41 CST",
+  "timezone": "America/Chicago (CST)",
+  "threat_level": "GUARDED",
+  "threat_index": 23,
+  "headline": "Dec 23, 2026 archive: 0 OT/ICS news stories and 1 advisories (0 KEV matches).",
+  "takeaways": [
+    "Top headline: ICSA-26-349-02: Mitsubishi Electric GX Works3 (CISA ICS Advisories (CSAF)).",
+    "Primary sector focus: Energy & Grid. Primary Purdue zone: L2.",
+    "Key vendors mentioned: Mitsubishi Electric."
+  ],
+  "stats": {
+    "total_signals": 1,
+    "story_count": 0,
+    "advisories_count": 1,
+    "kev_count": 0,
+    "critical_count": 0,
+    "high_count": 1,
+    "sources_online": 27,
+    "sources_total": 27,
+    "unique_cves": 1
+  },
+  "velocity_14d": [
+    {
+      "date": "2026-12-10",
+      "label": "Dec 10",
+      "stories": 3,
+      "advisories": 9,
+      "total": 12,
+      "critical_high": 1
+    },
+    {
+      "date": "2026-12-11",
+      "label": "Dec 11",
+      "stories": 0,
+      "advisories": 0,
+      "total": 0,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-12-12",
+      "label": "Dec 12",
+      "stories": 0,
+      "advisories": 0,
+      "total": 0,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-12-13",
+      "label": "Dec 13",
+      "stories": 0,
+      "advisories": 1,
+      "total": 1,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-12-14",
+      "label": "Dec 14",
+      "stories": 0,
+      "advisories": 2,
+      "total": 2,
+      "critical_high": 1
+    },
+    {
+      "date": "2026-12-15",
+      "label": "Dec 15",
+      "stories": 2,
+      "advisories": 10,
+      "total": 12,
+      "critical_high": 9
+    },
+    {
+      "date": "2026-12-16",
+      "label": "Dec 16",
+      "stories": 1,
+      "advisories": 3,
+      "total": 4,
+      "critical_high": 2
+    },
+    {
+      "date": "2026-12-17",
+      "label": "Dec 17",
+      "stories": 3,
+      "advisories": 3,
+      "total": 6,
+      "critical_high": 4
+    },
+    {
+      "date": "2026-12-18",
+      "label": "Dec 18",
+      "stories": 7,
+      "advisories": 0,
+      "total": 7,
+      "critical_high": 3
+    },
+    {
+      "date": "2026-12-19",
+      "label": "Dec 19",
+      "stories": 1,
+      "advisories": 0,
+      "total": 1,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-12-20",
+      "label": "Dec 20",
+      "stories": 1,
+      "advisories": 1,
+      "total": 2,
+      "critical_high": 1
+    },
+    {
+      "date": "2026-12-21",
+      "label": "Dec 21",
+      "stories": 6,
+      "advisories": 0,
+      "total": 6,
+      "critical_high": 2
+    },
+    {
+      "date": "2026-12-22",
+      "label": "Dec 22",
+      "stories": 0,
+      "advisories": 0,
+      "total": 0,
+      "critical_high": 0
+    },
+    {
+      "date": "2026-12-23",
+      "label": "Dec 23",
+      "stories": 0,
+      "advisories": 1,
+      "total": 1,
+      "critical_high": 1
+    }
+  ],
+  "purdue_counts": [
+    {
+      "level": "L4/5",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L3.5",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L3",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L2",
+      "count": 1,
+      "critical": 0,
+      "high": 1
+    },
+    {
+      "level": "L1",
+      "count": 1,
+      "critical": 0,
+      "high": 1
+    },
+    {
+      "level": "L0",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    }
+  ],
+  "sector_counts": [
+    {
+      "name": "Energy & Grid",
+      "count": 1
+    }
+  ],
+  "protocol_counts": [],
+  "mitre_counts": [
+    {
+      "name": "Initial Access",
+      "count": 1
+    },
+    {
+      "name": "Inhibit Response Function",
+      "count": 1
+    }
+  ],
+  "category_counts": {
+    "advisories": 1
+  },
+  "vendors": [
+    "Mitsubishi Electric"
+  ],
+  "source_health": [
+    {
+      "id": "cert-vde",
+      "name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://certvde.com/en/advisories/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 30,
+      "latency_ms": 3305,
+      "error": ""
+    },
+    {
+      "id": "cisa-kev",
+      "name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 2,
+      "kind": "advisory",
+      "homepage": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "status": "ok",
+      "raw_count": 20,
+      "ot_count": 20,
+      "latency_ms": 3084,
+      "error": ""
+    },
+    {
+      "id": "siemens-productcert",
+      "name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://cert-portal.siemens.com/",
+      "status": "ok",
+      "raw_count": 15,
+      "ot_count": 15,
+      "latency_ms": 4094,
+      "error": ""
+    },
+    {
+      "id": "securityweek-ics",
+      "name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://www.securityweek.com/category/ics-ot/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 10,
+      "latency_ms": 1450,
+      "error": ""
+    },
+    {
+      "id": "industrial-cyber",
+      "name": "Industrial Cyber",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://industrialcyber.co/",
+      "status": "ok",
+      "raw_count": 9,
+      "ot_count": 9,
+      "latency_ms": 3136,
+      "error": ""
+    },
+    {
+      "id": "waterfall-security",
+      "name": "Waterfall Security",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://waterfall-security.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 8,
+      "latency_ms": 1904,
+      "error": ""
+    },
+    {
+      "id": "ot-labs-watch",
+      "name": "OT Research Labs Watch",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://www.dragos.com/blog/",
+      "status": "ok",
+      "raw_count": 7,
+      "ot_count": 7,
+      "latency_ms": 633,
+      "error": ""
+    },
+    {
+      "id": "kaspersky-ics-cert",
+      "name": "Kaspersky ICS CERT",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://ics-cert.kaspersky.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 6,
+      "latency_ms": 2881,
+      "error": ""
+    },
+    {
+      "id": "cisa-ics-csaf",
+      "name": "CISA ICS Advisories (CSAF)",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://www.cisa.gov/news-events/cybersecurity-advisories?f%5B0%5D=advisory_type%3A95",
+      "status": "ok",
+      "raw_count": 5,
+      "ot_count": 5,
+      "latency_ms": 2066,
+      "error": ""
+    },
+    {
+      "id": "dale-peterson",
+      "name": "Dale Peterson (ICS Catalyst)",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://dale-peterson.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 5,
+      "latency_ms": 1897,
+      "error": ""
+    },
+    {
+      "id": "ot-policy-wire",
+      "name": "OT Cyber Policy & Incidents Wire",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://news.google.com/",
+      "status": "ok",
+      "raw_count": 8,
+      "ot_count": 4,
+      "latency_ms": 461,
+      "error": ""
+    },
+    {
+      "id": "dark-reading",
+      "name": "Dark Reading",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.darkreading.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 3,
+      "latency_ms": 1375,
+      "error": ""
+    },
+    {
+      "id": "bleepingcomputer-ot",
+      "name": "BleepingComputer OT & Infra",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.bleepingcomputer.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 2,
+      "latency_ms": 718,
+      "error": ""
+    },
+    {
+      "id": "cyberscoop",
+      "name": "CyberScoop",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://cyberscoop.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 615,
+      "error": ""
+    },
+    {
+      "id": "cybersecurity-dive",
+      "name": "Cybersecurity Dive",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.cybersecuritydive.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 388,
+      "error": ""
+    },
+    {
+      "id": "google-threat-intel",
+      "name": "Google Threat Intel (Mandiant)",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://cloud.google.com/blog/topics/threat-intelligence",
+      "status": "ok",
+      "raw_count": 20,
+      "ot_count": 1,
+      "latency_ms": 2824,
+      "error": ""
+    },
+    {
+      "id": "help-net-security",
+      "name": "Help Net Security",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.helpnetsecurity.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 535,
+      "error": ""
+    },
+    {
+      "id": "cisco-talos",
+      "name": "Cisco Talos",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://blog.talosintelligence.com/",
+      "status": "ok",
+      "raw_count": 15,
+      "ot_count": 0,
+      "latency_ms": 1878,
+      "error": ""
+    },
+    {
+      "id": "claroty-team82",
+      "name": "Claroty Team82",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://claroty.com/team82/disclosure-dashboard",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 1411,
+      "error": ""
+    },
+    {
+      "id": "infosecurity-mag",
+      "name": "Infosecurity Magazine",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.infosecurity-magazine.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 1213,
+      "error": ""
+    },
+    {
+      "id": "microsoft-security",
+      "name": "Microsoft Security Blog",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.microsoft.com/en-us/security/blog/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 0,
+      "latency_ms": 2013,
+      "error": ""
+    },
+    {
+      "id": "nist-cyber-insights",
+      "name": "NIST Cybersecurity Insights",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.nist.gov/blogs/cybersecurity-insights",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 551,
+      "error": ""
+    },
+    {
+      "id": "palo-alto-unit42",
+      "name": "Palo Alto Unit 42",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://unit42.paloaltonetworks.com/",
+      "status": "ok",
+      "raw_count": 15,
+      "ot_count": 0,
+      "latency_ms": 547,
+      "error": ""
+    },
+    {
+      "id": "sans-isc",
+      "name": "SANS Internet Storm Center",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://isc.sans.edu/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 0,
+      "latency_ms": 546,
+      "error": ""
+    },
+    {
+      "id": "the-hacker-news",
+      "name": "The Hacker News",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://thehackernews.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 731,
+      "error": ""
+    },
+    {
+      "id": "the-record",
+      "name": "The Record",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://therecord.media/",
+      "status": "ok",
+      "raw_count": 5,
+      "ot_count": 0,
+      "latency_ms": 279,
+      "error": ""
+    },
+    {
+      "id": "utility-dive",
+      "name": "Utility Dive",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.utilitydive.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 0,
+      "latency_ms": 346,
+      "error": ""
+    }
+  ],
+  "stories": [],
+  "advisories": [
+    {
+      "id": "4299f90a0be2",
+      "kind": "advisory",
+      "title": "ICSA-26-349-02: Mitsubishi Electric GX Works3",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
+      "source": "CISA ICS Advisories (CSAF)",
+      "source_id": "cisa-ics-csaf",
+      "feed_name": "CISA ICS Advisories (CSAF)",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Authentication Bypass Using an Alternate Path or Channel (CWE-288) vulnerability in GX Works3 allows a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view, tamper with, destroy, or delete the protected control programs information.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-23T18:18:00Z",
+      "published_ct": "Dec 23, 2026 12:18 CST",
+      "published_ct_short": "Dec 23, 12:18 CST",
+      "published_date_ct": "2026-12-23",
+      "age_hours": 216.4,
+      "category": "advisories",
+      "severity": "high",
+      "score": 87,
+      "advisory_id": "ICSA-26-349-02",
+      "cves": [
+        "CVE-2026-128787"
+      ],
+      "cvss": 8.8,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Mitsubishi Electric"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Energy & Grid"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Inhibit Response Function"
+      ],
+      "corroborated_by": []
+    }
+  ]
+}

@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""MT-Lab OT Daily Brief collector, enricher, and archive builder.
+"""MT-Lab OT Daily Brief collector, enricher, and multi-day calendar archive builder.
 
 Standard-library Python 3 only (zero third-party dependencies).
-Fetches 24 live-verified OT/ICS cybersecurity feeds, scores and filters
-for operational technology relevance, enriches with CVEs, vendors, protocols,
-Purdue layers, critical infrastructure sectors, and MITRE ATT&CK for ICS
-tactics, deduplicates stories, and writes static JSON/JS/Markdown outputs.
+Fetches 27 live-verified OT/ICS cybersecurity feeds (staggering Google News
+queries politely to avoid HTTP 429), filters spam/PR-wires/vendor docs,
+separates news stories (kind="story") from technical advisories (kind="advisory"),
+merges historical daily archives non-destructively by Central Time date, and
+generates latest.json, latest.js, calendar-index.json, search-index.json,
+archive/YYYY-MM-DD.json, and brief-latest.md.
 """
 
 from __future__ import annotations
@@ -15,6 +17,7 @@ import email.utils
 import hashlib
 import html
 import json
+import math
 import os
 import re
 import ssl
@@ -44,9 +47,23 @@ USER_AGENT = (
 )
 REQUEST_TIMEOUT = 14
 MAX_WORKERS = 10
-MAX_ITEMS_PER_RSS = 25
-MAX_STORIES_IN_BRIEF = 90
+MAX_ITEMS_PER_RSS = 30
+MAX_STORIES_LATEST = 120
+MAX_ADVISORIES_LATEST = 60
+MAX_ARCHIVE_AGE_DAYS = 60
 SSL_CTX = ssl.create_default_context()
+
+SPAM_DOMAIN_RE = re.compile(
+    r"biggo|marketscreener|globenewswire|prnewswire|businesswire|openpr|einpresswire|"
+    r"benzinga|stocktitan|marketwatch|yahoo finance|seekingalpha|accesswire|newswire|"
+    r"technicaldocs\.|help\.txone\.com|/docs/",
+    re.I,
+)
+SPAM_TITLE_RE = re.compile(
+    r"technical documentation|^release notes$|^reset a sensor token$|^glossary$|^user guide$|"
+    r"market size|market forecast|cagr|stock price|earnings report|shares jump",
+    re.I,
+)
 
 
 # ---------------------------------------------------------------------------
@@ -55,13 +72,11 @@ SSL_CTX = ssl.create_default_context()
 
 def _nth_sunday(year: int, month: int, n: int) -> int:
     first = datetime(year, month, 1)
-    # weekday(): Monday=0 ... Sunday=6
     offset = (6 - first.weekday()) % 7
     return 1 + offset + 7 * (n - 1)
 
 
 def _central_tz_for_utc(dt_utc: datetime) -> timezone:
-    """Fallback US Central DST rule (2nd Sun Mar 08:00 UTC -> 1st Sun Nov 07:00 UTC)."""
     year = dt_utc.year
     dst_start = datetime(year, 3, _nth_sunday(year, 3, 2), 8, 0, tzinfo=timezone.utc)
     dst_end = datetime(year, 11, _nth_sunday(year, 11, 1), 7, 0, tzinfo=timezone.utc)
@@ -104,7 +119,6 @@ def parse_date(raw: str | None) -> datetime:
     if not raw:
         return now_utc()
     text = raw.strip()
-    # RFC 2822
     try:
         parsed = email.utils.parsedate_to_datetime(text)
         if parsed.tzinfo is None:
@@ -112,7 +126,6 @@ def parse_date(raw: str | None) -> datetime:
         return parsed.astimezone(timezone.utc)
     except Exception:
         pass
-    # ISO 8601
     iso = text.replace("Z", "+00:00")
     try:
         parsed = datetime.fromisoformat(iso)
@@ -121,7 +134,6 @@ def parse_date(raw: str | None) -> datetime:
         return parsed.astimezone(timezone.utc)
     except Exception:
         pass
-    # YYYY-MM-DD
     m = re.search(r"(\d{4})-(\d{2})-(\d{2})", text)
     if m:
         return datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), 12, 0, tzinfo=timezone.utc)
@@ -144,7 +156,7 @@ def http_get(url: str, extra_headers: dict[str, str] | None = None, timeout: int
         return resp.read()
 
 
-def clean_text(raw: str | None, max_len: int = 420) -> str:
+def clean_text(raw: str | None, max_len: int = 440) -> str:
     if not raw:
         return ""
     text = html.unescape(raw)
@@ -152,7 +164,7 @@ def clean_text(raw: str | None, max_len: int = 420) -> str:
     text = re.sub(r"<style[^>]*>.*?</style>", " ", text, flags=re.S | re.I)
     text = re.sub(r"<[^>]+>", " ", text)
     text = html.unescape(text)
-    # Replace em-dashes and spaced en-dashes with clean punctuation for UI hygiene
+    # Remove em-dashes and spaced en-dashes for clean UI typography
     text = text.replace("\u2014", ", ").replace(" \u2013 ", ", ").replace("\xa0", " ")
     text = re.sub(r"\s+", " ", text).strip()
     if len(text) > max_len:
@@ -166,8 +178,7 @@ def local_tag(tag: str) -> str:
 
 
 def strip_source_suffix(title: str) -> str:
-    # Google News titles append " - Publisher Name"
-    return re.sub(r"\s+-\s+[^-]{2,45}$", "", title).strip()
+    return re.sub(r"\s+-\s+[^-]{2,55}$", "", title).strip()
 
 
 # ---------------------------------------------------------------------------
@@ -192,16 +203,15 @@ OT_STRONG_TERMS = [
     r"\bhoneywell\b", r"\babb\b", r"\bemerson\b", r"\byokogawa\b", r"\bmissubishi electric\b",
     r"\bomron\b", r"\bmoxa\b", r"\bwago\b", r"\bphoenix contact\b", r"\bhirschmann\b",
     r"\bbeckhoff\b", r"\bbelden\b", r"\bge vernova\b", r"\bge digital\b", r"\bjohnson controls\b",
-    r"\btrane\b", r"\bunitronics\b", r"\bhitachi energy\b", r"\bschweitzer\b", r"\bsel\b",
+    r"\btrane\b", r"\bunitronics\b", r"\bhitachi energy\b", r"\bschweitzer\b",
     r"\bdragos\b", r"\bclaroty\b", r"\bnozomi\b", r"\btxone\b", r"\bwaterfall security\b",
     r"\barmis\b", r"\bforescout\b", r"\benergy sector\b", r"\butility\b", r"\butilities\b",
     r"\bgrid\b", r"\bnuclear\b", r"\blng\b", r"\baviation\b", r"\bmaritime\b", r"\brail\b",
-    r"\bwarehouse\b", r"\bdistribution center\b", r"\bautomated material\b", r"\bfreight\b",
-    r"\biot\b", r"\bedge device\b", r"\brouter\b", r"\bmedical device\b", r"\binfusion pump\b",
+    r"\bwarehouse\b", r"\bdistribution center\b", r"\bfreight\b", r"\bedge device\b",
+    r"\bmedical device\b", r"\binfusion pump\b",
 ]
 OT_STRONG_RE = re.compile("|".join(OT_STRONG_TERMS), re.I)
 
-# Weak terms alone shouldn't drag in generic enterprise IT news (only used for Utility Dive / scoring)
 OT_CYBER_RE = re.compile(
     r"\b(cyber|hack|hacked|hacking|hacker|malware|ransomware|vulnerabilit|exploit|breach|"
     r"attack|threat|cve-\d{4}|advisory|patch|zero-day|0-day|botnet|apt|espionage|security|"
@@ -209,7 +219,6 @@ OT_CYBER_RE = re.compile(
     re.I,
 )
 
-# High-value core OT keywords (strong signal even without explicit "cyber" word for Tier 1)
 CORE_ICS_RE = re.compile(
     r"\b(plc|scada|rtu|dcs|hmi|ics|operational technology|ot cybersecurity|icsa-|icsma-|"
     r"modbus|dnp3|profinet|s7comm|opc ua|bacnet|iec\s*62443|nerc\s*cip|800-82|purdue|"
@@ -221,28 +230,29 @@ CORE_ICS_RE = re.compile(
 )
 
 VENDORS = {
-    "Siemens": r"\bsiemens\b|\bsimatic\b|\bsinema\b|\bscalance\b|\bwincc\b|\bspectrum power\b|\btia portal\b",
-    "Schneider Electric": r"\bschneider electric\b|\bmodicon\b|\becostruxure\b|\btricorex\b|\btriconex\b|\bapc\b",
+    "Siemens": r"\bsiemens\b|\bsimatic\b|\bsinema\b|\bscalance\b|\bwincc\b|\bspectrum power\b|\btia portal\b|\bruggedcom\b",
+    "Schneider Electric": r"\bschneider electric\b|\bmodicon\b|\becostruxure\b|\btriconex\b|\bapc\b",
     "Rockwell Automation": r"\brockwell\b|\ballen[- ]bradley\b|\bcontrollogix\b|\bfactorytalk\b|\bcompactlogix\b|\bstratix\b",
-    "Honeywell": r"\bhoneywell\b|\bexperion\b|\bfield device manager\b|\bforge\b|\bsafety manager\b",
-    "ABB": r"\babb\b|\bability\b|\bsymphony\b|\b800xa\b|\baspect\b",
+    "Honeywell": r"\bhoneywell\b|\bexperion\b|\bfield device manager\b|\bsafety manager\b",
+    "ABB": r"\babb\b|\bability\b|\bsymphony\b|\b800xa\b",
     "Emerson": r"\bemerson\b|\bdeltav\b|\bovation\b|\brosemount\b",
     "Yokogawa": r"\byokogawa\b|\bcentum\b|\bprosafe\b",
     "GE Vernova": r"\bge vernova\b|\bge digital\b|\bifix\b|\bproficy\b|\bcimplicity\b|\bmark vi",
     "Mitsubishi Electric": r"\bmitsubishi electric\b|\bmelsec\b|\bgx works\b",
-    "Omron": r"\bomron\b|\bsysmac\b|\bnj\d\b|\bnx\d\b",
-    "Moxa": r"\bmoxa\b|\bedr-\b|\bmggate\b|\bnport\b",
+    "Omron": r"\bomron\b|\bsysmac\b",
+    "Moxa": r"\bmoxa\b|\bedr-\b|\bmgate\b|\bnport\b",
     "WAGO": r"\bwago\b|\bpfc200\b|\bpfc100\b",
     "Phoenix Contact": r"\bphoenix contact\b|\bplcnext\b|\bfl mguard\b",
     "Johnson Controls": r"\bjohnson controls\b|\bmetasys\b|\bfacility explorer\b",
     "Hitachi Energy": r"\bhitachi energy\b|\brelion\b|\bmicroscada\b",
     "Unitronics": r"\bunitronics\b|\bvision\s*plc\b|\bunistream\b",
     "Beckhoff": r"\bbeckhoff\b|\btwincat\b",
-    "Advantech": r"\badvantech\b|\bwebaccess\b|\beci\b",
-    "Baxter / Medical": r"\bbaxter\b|\bbd\s+pyxis\b|\bmedtronic\b|\bphilips\b|\bicsma-\b",
+    "Advantech": r"\badvantech\b|\bwebaccess\b",
+    "Baxter / Medical": r"\bbaxter\b|\bmedtronic\b|\bphilips\b|\bicsma-\b",
     "Cisco": r"\bcisco\b|\bcatalyst ie\b|\bfirepower\b|\basa\b|\bmeraki\b",
     "Fortinet": r"\bfortinet\b|\bfortigate\b|\bfortios\b|\bfortisiem\b",
     "Palo Alto": r"\bpalo alto\b|\bpan-os\b",
+    "Broadcom / VMware": r"\bvmware\b|\bvcenter\b|\besxi\b",
     "Ivanti": r"\bivanti\b",
     "Dragos": r"\bdragos\b",
     "Claroty": r"\bclaroty\b|\bteam82\b",
@@ -274,7 +284,7 @@ SECTORS = {
     "Oil, Gas & Chemical": r"\boil\b|\bgas\b|\bpipeline\b|\brefiner|\bpetrochem|\bchemical\b|\blng\b|\bupstream\b|\bdownstream\b",
     "Logistics & Cold-Chain": r"\blogistics\b|\bsupply chain\b|\bwarehouse\b|\bdistribution center\b|\bcold[- ]chain\b|\bmaritime\b|\bport\b|\brail\b|\baviation\b|\bfreight\b|\btransportation\b",
     "Healthcare & Pharma": r"\bhealthcare\b|\bhospital\b|\bmedical\b|\bpharma|\bicsma-\b|\binfusion\b|\biomt\b|\bbiotech\b",
-    "Building Automation": r"\bbms\b|\bbas\b|\bhvac\b|\bbuilding automation\b|\bbuilding management\b|\bsmart building\b|\bbacnet\b|\baccess control\b|\bphysical security\b",
+    "Building Automation": r"\bbms\b|\bbas\b|\bhvac\b|\bbuilding automation\b|\bbuilding management\b|\bsmart building\b|\bbacnet\b|\baccess control\b",
 }
 
 PURDUE_RULES = {
@@ -282,8 +292,8 @@ PURDUE_RULES = {
     "L1": r"\bplc\b|\bplcs\b|\brtu\b|\bcontroller|\brelay\b|\bfirmware\b|\bdcs\b|\bied\b|\bdrive\b|\bsimatic\b|\bmodicon\b|\bcontrollogix\b|\bunitronics\b|\bwago\b|\bplcnext\b|\bpac\b",
     "L2": r"\bhmi\b|\bscada\b|\bsupervisory\b|\boperator workstation\b|\bengineering workstation\b|\bwincc\b|\bfactorytalk\b|\bifix\b|\bignition\b|\bdeltav\b|\bovation\b|\bexperion\b",
     "L3": r"\bhistorian\b|\bmes\b|\bplant network\b|\bsite operations\b|\basset inventory\b|\bpassive monitoring\b|\bjump host\b|\bactive directory\b|\bpatch management\b|\bmanufacturing execution\b|\bmanagement console\b|\bedge management\b",
-    "L3.5": r"\bdmz\b|\bfirewall\b|\bvpn\b|\bremote access\b|\bdata diode\b|\bunidirectional\b|\bconduit\b|\bgateway\b|\brouter\b|\bswitch\b|\bedge device\b|\bfortigate\b|\bmguard\b|\bproxy\b|\bssl-vpn\b",
-    "L4/5": r"\benterprise\b|\bit/ot\b|\bit network\b|\bransomware\b|\bsupply chain\b|\bcloud\b|\berp\b|\bpolicy\b|\bregulation\b|\bdirective\b|\bcompliance\b|\bgovernance\b|\b62443\b|\b800-82\b|\bnerc cip\b|\bsec\b|\bbudget\b|\bstrategy\b|\bstandard",
+    "L3.5": r"\bdmz\b|\bfirewall\b|\bvpn\b|\bremote access\b|\bdata diode\b|\bunidirectional\b|\bconduit\b|\bgateway\b|\brouter\b|\bswitch\b|\bedge device\b|\bfortigate\b|\bmguard\b|\bproxy\b|\bssl-vpn\b|\bruggedcom\b",
+    "L4/5": r"\benterprise\b|\bit/ot\b|\bit network\b|\bransomware\b|\bsupply chain\b|\bcloud\b|\berp\b|\bpolicy\b|\bregulation\b|\bdirective\b|\bcompliance\b|\bgovernance\b|\b62443\b|\b800-82\b|\bnerc cip\b|\bbudget\b|\bstrategy\b|\bstandards?\b",
 }
 
 MITRE_ICS_RULES = {
@@ -298,19 +308,21 @@ MITRE_ICS_RULES = {
     "Impact": r"\boutage\b|\bdowntime\b|\bdisruption\b|\bshutdown\b|\bblackout\b|\bloss of view\b|\bloss of control\b|\bdata leak\b|\bextortion\b",
 }
 
+ADVISORY_SOURCE_IDS = {"cisa-ics-csaf", "cert-vde", "siemens-productcert", "claroty-team82", "cisa-kev"}
+
 
 # ---------------------------------------------------------------------------
 # Feed Collectors
 # ---------------------------------------------------------------------------
 
 def parse_rss_or_atom(xml_bytes: bytes, source: dict[str, Any]) -> list[dict[str, Any]]:
-    # Strip invalid XML control chars that occasionally appear in feeds
     cleaned = re.sub(rb"[\x00-\x08\x0b\x0c\x0e-\x1f]", b"", xml_bytes)
     root = ET.fromstring(cleaned)
     items: list[dict[str, Any]] = []
+    is_gn = bool(source.get("google_news"))
 
     root_name = local_tag(root.tag)
-    if root_name == "rss" or root_name == "rdf":
+    if root_name in ("rss", "rdf"):
         nodes = [el for el in root.iter() if local_tag(el.tag) == "item"]
         for node in nodes[:MAX_ITEMS_PER_RSS]:
             title = ""
@@ -318,6 +330,7 @@ def parse_rss_or_atom(xml_bytes: bytes, source: dict[str, Any]) -> list[dict[str
             desc = ""
             pub = ""
             categories: list[str] = []
+            gn_pub = ""
             for ch in node:
                 t = local_tag(ch.tag)
                 val = "".join(ch.itertext()).strip()
@@ -331,24 +344,34 @@ def parse_rss_or_atom(xml_bytes: bytes, source: dict[str, Any]) -> list[dict[str
                     pub = val
                 elif t == "category" and val:
                     categories.append(val)
+                elif t == "source" and val:
+                    gn_pub = val
             title = clean_text(title, 220)
-            if source["id"] in ("ot-labs-watch", "ot-policy-wire"):
-                pub_match = re.search(r"\s+-\s+([^-]{2,45})$", title)
-                pub_label = pub_match.group(1).strip() if pub_match else source["name"]
+            if is_gn:
+                if not gn_pub:
+                    pub_match = re.search(r"\s+-\s+([^-]{2,55})$", title)
+                    gn_pub = pub_match.group(1).strip() if pub_match else source["name"]
                 title = strip_source_suffix(title)
+                pub_label = gn_pub
+                # Google News descriptions often just repeat the title; clean it cleanly
+                summary_clean = clean_text(desc, 440)
+                if summary_clean.lower().startswith(title.lower()[:40]):
+                    summary_clean = f"Reported by {pub_label}. Open the article for full coverage."
             else:
                 pub_label = source["name"]
+                summary_clean = clean_text(desc, 440)
             if not title or not link:
                 continue
             items.append({
                 "source_id": source["id"],
-                "source_name": pub_label if source["id"] in ("ot-labs-watch", "ot-policy-wire") else source["name"],
+                "source_name": pub_label,
                 "feed_name": source["name"],
                 "pillar": source["pillar"],
                 "tier": source["tier"],
+                "kind_hint": source.get("kind", "story"),
                 "title": title,
                 "url": link.strip(),
-                "summary": clean_text(desc, 420),
+                "summary": summary_clean,
                 "published_dt": parse_date(pub),
                 "raw_tags": categories,
                 "extra": {},
@@ -383,9 +406,10 @@ def parse_rss_or_atom(xml_bytes: bytes, source: dict[str, Any]) -> list[dict[str
                 "feed_name": source["name"],
                 "pillar": source["pillar"],
                 "tier": source["tier"],
+                "kind_hint": source.get("kind", "story"),
                 "title": title,
                 "url": link,
-                "summary": clean_text(desc, 420),
+                "summary": clean_text(desc, 440),
                 "published_dt": parse_date(pub),
                 "raw_tags": [],
                 "extra": {},
@@ -441,10 +465,8 @@ def fetch_cisa_csaf(source: dict[str, Any]) -> list[dict[str, Any]]:
             if up not in seen_set:
                 seen_set.add(up)
                 seen_ids.append((up, dt))
-        if len(seen_ids) >= 12:
+        if len(seen_ids) >= 14:
             break
-
-    items: list[dict[str, Any]] = []
 
     def _pull_one(pair: tuple[str, datetime]) -> dict[str, Any] | None:
         adv_id, commit_dt = pair
@@ -460,7 +482,8 @@ def fetch_cisa_csaf(source: dict[str, Any]) -> list[dict[str, Any]]:
             doc = csaf.get("document", {}) or {}
             title = clean_text(doc.get("title") or adv_id, 220)
             tracking = doc.get("tracking", {}) or {}
-            pub_dt = parse_date(tracking.get("current_release_date") or tracking.get("initial_release_date")) if (tracking.get("current_release_date") or tracking.get("initial_release_date")) else commit_dt
+            raw_pub = tracking.get("current_release_date") or tracking.get("initial_release_date")
+            pub_dt = parse_date(raw_pub) if raw_pub else commit_dt
             cves, max_cvss, summary = _extract_csaf_cvss_and_cves(csaf)
             if not summary:
                 summary = f"Official CISA ICS advisory {adv_id} affecting industrial control equipment."
@@ -470,6 +493,7 @@ def fetch_cisa_csaf(source: dict[str, Any]) -> list[dict[str, Any]]:
                 "feed_name": source["name"],
                 "pillar": source["pillar"],
                 "tier": source["tier"],
+                "kind_hint": "advisory",
                 "title": f"{adv_id}: {title}" if adv_id not in title else title,
                 "url": web_url,
                 "summary": summary,
@@ -484,6 +508,7 @@ def fetch_cisa_csaf(source: dict[str, Any]) -> list[dict[str, Any]]:
                 "feed_name": source["name"],
                 "pillar": source["pillar"],
                 "tier": source["tier"],
+                "kind_hint": "advisory",
                 "title": f"{adv_id} Industrial Control Systems Advisory",
                 "url": web_url,
                 "summary": f"Updated CISA ICS CSAF advisory {adv_id}. Open advisory page for affected products and mitigations.",
@@ -492,6 +517,7 @@ def fetch_cisa_csaf(source: dict[str, Any]) -> list[dict[str, Any]]:
                 "extra": {"advisory_id": adv_id, "cves": [], "cvss": None, "is_advisory": True},
             }
 
+    items: list[dict[str, Any]] = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
         for res in ex.map(_pull_one, seen_ids):
             if res:
@@ -502,9 +528,8 @@ def fetch_cisa_csaf(source: dict[str, Any]) -> list[dict[str, Any]]:
 def fetch_siemens_csaf(source: dict[str, Any]) -> list[dict[str, Any]]:
     data = json.loads(http_get(source["url"]).decode("utf-8"))
     entries = (data.get("feed", {}) or {}).get("entry", []) or []
-    # Sort newest first by updated date
     entries.sort(key=lambda e: e.get("updated", ""), reverse=True)
-    top_entries = entries[:12]
+    top_entries = entries[:15]
 
     def _pull_one(idx_entry: tuple[int, dict[str, Any]]) -> dict[str, Any] | None:
         idx, entry = idx_entry
@@ -520,7 +545,7 @@ def fetch_siemens_csaf(source: dict[str, Any]) -> list[dict[str, Any]]:
         cves: list[str] = []
         max_cvss: float | None = None
         summary = f"Siemens ProductCERT security advisory {adv_id} covering industrial automation and OT systems."
-        if idx < 8 and csaf_url:
+        if idx < 10 and csaf_url:
             try:
                 csaf = json.loads(http_get(csaf_url, timeout=8).decode("utf-8"))
                 cves, max_cvss, c_sum = _extract_csaf_cvss_and_cves(csaf)
@@ -534,6 +559,7 @@ def fetch_siemens_csaf(source: dict[str, Any]) -> list[dict[str, Any]]:
             "feed_name": source["name"],
             "pillar": source["pillar"],
             "tier": source["tier"],
+            "kind_hint": "advisory",
             "title": f"{adv_id}: {raw_title}" if adv_id and adv_id not in raw_title else raw_title,
             "url": web_url,
             "summary": summary,
@@ -556,7 +582,7 @@ def fetch_cisa_kev(source: dict[str, Any]) -> tuple[list[dict[str, Any]], set[st
     kev_cve_set = {str(v.get("cveID", "")).upper() for v in vulns if v.get("cveID")}
     vulns.sort(key=lambda v: v.get("dateAdded", ""), reverse=True)
 
-    cutoff = (now_utc() - timedelta(days=45)).strftime("%Y-%m-%d")
+    cutoff = (now_utc() - timedelta(days=MAX_ARCHIVE_AGE_DAYS)).strftime("%Y-%m-%d")
     ot_kev_re = re.compile(
         r"\b(siemens|schneider|rockwell|honeywell|abb|emerson|yokogawa|moxa|unitronics|"
         r"cisco|fortinet|palo alto|ivanti|f5|juniper|citrix|vmware|netgear|d-link|tp-link|"
@@ -581,14 +607,18 @@ def fetch_cisa_kev(source: dict[str, Any]) -> tuple[list[dict[str, Any]], set[st
             ransom = str(v.get("knownRansomwareCampaignUse", "Unknown"))
             prefix_re = re.compile(r"^\s*" + re.escape(vendor) + r"\s*(?:" + re.escape(product) + r")?\s*", re.I)
             clean_vname = prefix_re.sub("", vuln_name).strip(" -:") or vuln_name
-            title_str = f"KEV: {cve_id} {vendor} {product} - {clean_vname}" if clean_vname.lower() != product.lower() else f"KEV: {cve_id} {vendor} {product}"
-            title_str = title_str.replace(" - ", ": ", 1)
+            title_str = (
+                f"KEV: {cve_id} {vendor} {product}: {clean_vname}"
+                if clean_vname.lower() != product.lower()
+                else f"KEV: {cve_id} {vendor} {product}"
+            )
             items.append({
                 "source_id": source["id"],
                 "source_name": source["name"],
                 "feed_name": source["name"],
                 "pillar": source["pillar"],
                 "tier": 1 if is_ot_edge else 2,
+                "kind_hint": "advisory",
                 "title": clean_text(title_str, 220),
                 "url": f"https://nvd.nist.gov/vuln/detail/{cve_id}",
                 "summary": f"{desc} Federal remediation due date: {due}. Known ransomware use: {ransom}.",
@@ -604,7 +634,7 @@ def fetch_cisa_kev(source: dict[str, Any]) -> tuple[list[dict[str, Any]], set[st
                     "kev_ransomware": ransom,
                 },
             })
-        if len(items) >= 15:
+        if len(items) >= 20:
             break
     return items, kev_cve_set
 
@@ -631,6 +661,7 @@ def fetch_source(source: dict[str, Any]) -> tuple[dict[str, Any], list[dict[str,
             "name": source["name"],
             "pillar": source["pillar"],
             "tier": source["tier"],
+            "kind": source.get("kind", "story"),
             "homepage": source["homepage"],
             "status": "ok",
             "raw_count": len(items),
@@ -646,6 +677,7 @@ def fetch_source(source: dict[str, Any]) -> tuple[dict[str, Any], list[dict[str,
             "name": source["name"],
             "pillar": source["pillar"],
             "tier": source["tier"],
+            "kind": source.get("kind", "story"),
             "homepage": source["homepage"],
             "status": "error",
             "raw_count": 0,
@@ -657,45 +689,34 @@ def fetch_source(source: dict[str, Any]) -> tuple[dict[str, Any], list[dict[str,
 
 
 # ---------------------------------------------------------------------------
-# Enrichment, Filtering & Scoring
+# Enrichment, Filtering & Deduplication
 # ---------------------------------------------------------------------------
 
 def match_dict(patterns: dict[str, str], text: str) -> list[str]:
-    found: list[str] = []
-    for label, pat in patterns.items():
-        if re.search(pat, text, re.I):
-            found.append(label)
-    return found
+    return [label for label, pat in patterns.items() if re.search(pat, text, re.I)]
 
 
-def classify_category(item: dict[str, Any], text: str) -> str:
-    extra = item.get("extra", {})
-    if extra.get("is_advisory") or extra.get("is_kev"):
+def classify_category(item: dict[str, Any], kind: str, text: str) -> str:
+    if kind == "advisory":
         return "advisories"
-    if re.search(r"\b(icsa-|icsma-|ssa-\d|cve-\d{4}-\d{4,7}|advisory|vulnerability|patch|zero-day|flaw|disclosure)\b", text, re.I):
-        if item["source_id"] in ("cisa-ics-csaf", "cert-vde", "siemens-productcert", "claroty-team82", "cisa-kev"):
-            return "advisories"
-    if re.search(r"\b(ransomware|breach|hacked|attack on|outage|disruption|cyberattack|compromised|extortion|sabotage|wiper)\b", text, re.I):
+    if re.search(r"\b(ransomware|breach|hacked|hit by|cyberattack|attack on|outage|disruption|compromised|extortion|sabotage|wiper)\b", text, re.I):
         return "incidents"
-    if re.search(r"\b(62443|800-82|nerc\s*cip|oscal|cisa cpg|regulation|directive|nis2|mandate|standard|policy|framework|governance|compliance|risk assessment|purdue)\b", text, re.I):
+    if re.search(r"\b(62443|800-82|nerc\s*cip|oscal|cisa cpg|regulation|directive|nis2|mandate|standards?|policy|framework|governance|compliance|risk assessment|purdue)\b", text, re.I):
         return "standards"
-    if re.search(r"\b(apt|sandworm|volt typhoon|chernovite|electrum|cyberav3ngers|malware|campaign|threat actor|threat group|frostygoop|pipedream|botnet|telemetry)\b", text, re.I):
+    if re.search(r"\b(apt|sandworm|volt typhoon|chernovite|electrum|cyberav3ngers|malware|campaign|threat actor|threat group|frostygoop|pipedream|botnet|telemetry|ot cyber threats)\b", text, re.I):
         return "threat-intel"
     return "research"
 
 
 def enrich_and_filter(item: dict[str, Any], kev_cve_set: set[str], ref_now: datetime) -> dict[str, Any] | None:
+    src_url_blob = f"{item.get('source_name', '')} {item.get('url', '')}"
+    if SPAM_DOMAIN_RE.search(src_url_blob) or SPAM_TITLE_RE.search(item.get("title", "")):
+        return None
+
     text = f"{item['title']} {item['summary']} {' '.join(item.get('raw_tags', []))}"
     extra = item.get("extra", {})
     tier = item["tier"]
 
-    # Drop vendor help docs / generic release notes that slip into site searches
-    if re.search(r"technical documentation|release notes|^reset a sensor token$|^glossary$|^user guide$", text, re.I):
-        return None
-    if re.search(r"technicaldocs\.|help\.txone\.com|/docs/", item["url"], re.I):
-        return None
-
-    # Tier 2 filtering: keep only genuine OT/ICS/critical-infrastructure/OT-vendor cyber signals
     if tier == 2 and not extra.get("is_kev"):
         has_ot = bool(OT_STRONG_RE.search(text))
         has_cyber = bool(OT_CYBER_RE.search(text))
@@ -703,14 +724,20 @@ def enrich_and_filter(item: dict[str, Any], kev_cve_set: set[str], ref_now: date
         if item["source_id"] == "utility-dive":
             if not has_cyber:
                 return None
-        else:
-            if not (has_core or (has_ot and has_cyber)):
-                return None
+        elif not (has_core or (has_ot and has_cyber)):
+            return None
 
-    # Drop items older than 60 days so archive stays tight and current
     age_days = max(0.0, (ref_now - item["published_dt"]).total_seconds() / 86400.0)
-    if age_days > 60 and not extra.get("is_kev"):
+    if age_days > MAX_ARCHIVE_AGE_DAYS and not extra.get("is_kev"):
         return None
+
+    is_advisory = (
+        item["source_id"] in ADVISORY_SOURCE_IDS
+        or bool(extra.get("is_advisory"))
+        or bool(extra.get("is_kev"))
+        or item.get("kind_hint") == "advisory"
+    )
+    kind = "advisory" if is_advisory else "story"
 
     cves = list(dict.fromkeys(
         list(extra.get("cves", [])) + [c.upper() for c in re.findall(r"\bCVE-\d{4}-\d{4,7}\b", text, re.I)]
@@ -730,24 +757,16 @@ def enrich_and_filter(item: dict[str, Any], kev_cve_set: set[str], ref_now: date
 
     vendors = match_dict(VENDORS, text)
     protocols = match_dict(PROTOCOLS, text)
-    sectors = match_dict(SECTORS, text)
-    if not sectors:
-        sectors = ["Cross-Sector OT"]
-
+    sectors = match_dict(SECTORS, text) or ["Cross-Sector OT"]
     purdue = match_dict(PURDUE_RULES, text)
     if not purdue:
-        if extra.get("is_advisory") or vendors:
-            purdue = ["L1", "L2"]
-        else:
-            purdue = ["L3", "L4/5"]
-
+        purdue = ["L1", "L2"] if (kind == "advisory" or vendors) else ["L3", "L4/5"]
     mitre_ics = match_dict(MITRE_ICS_RULES, text)
-    category = classify_category(item, text)
+    category = classify_category(item, kind, text)
 
-    # Relevance & Priority Score (0-100)
     score = 32
     if tier == 1:
-        score += 22
+        score += 20
     if CORE_ICS_RE.search(text):
         score += 14
     if is_kev:
@@ -762,37 +781,40 @@ def enrich_and_filter(item: dict[str, Any], kev_cve_set: set[str], ref_now: date
     elif cves or advisory_id:
         score += 8
     if category == "incidents":
-        score += 10
+        score += 12
     if category == "threat-intel":
-        score += 8
+        score += 9
     if protocols:
-        score += 5
+        score += 4
     if vendors:
         score += 5
     if age_days <= 2:
-        score += 12
+        score += 14
     elif age_days <= 7:
-        score += 8
+        score += 9
     elif age_days <= 14:
-        score += 3
+        score += 4
     else:
-        score -= 8
+        score -= 6
     score = max(15, min(100, int(round(score))))
 
     if is_kev or (cvss is not None and cvss >= 9.0) or re.search(r"\b(active exploitation|actively exploited|critical zero-day|mass exploit|power outage|blackout|water plant hack)\b", text, re.I):
         severity = "critical"
-    elif (cvss is not None and cvss >= 7.0) or (category == "incidents" and CORE_ICS_RE.search(text)) or score >= 80:
+    elif (cvss is not None and cvss >= 7.0) or (category == "incidents" and CORE_ICS_RE.search(text)) or score >= 82:
         severity = "high"
-    elif category in ("advisories", "threat-intel", "incidents") or score >= 60:
+    elif category in ("advisories", "threat-intel", "incidents") or score >= 62:
         severity = "elevated"
     else:
         severity = "info"
 
-    uid_seed = f"{item['url']}|{item['title']}"
-    uid = hashlib.sha1(uid_seed.encode("utf-8")).hexdigest()[:12]
+    uid = hashlib.sha1(f"{item['url']}|{item['title']}".encode("utf-8")).hexdigest()[:12]
+    summary = item["summary"] or f"Published by {item['source_name']}. Open the article for full details."
+    word_count = len((item["title"] + " " + summary).split())
+    read_minutes = max(1, min(4, math.ceil(word_count / 35)))
 
     return {
         "id": uid,
+        "kind": kind,
         "title": item["title"],
         "url": item["url"],
         "source": item["source_name"],
@@ -800,7 +822,8 @@ def enrich_and_filter(item: dict[str, Any], kev_cve_set: set[str], ref_now: date
         "feed_name": item["feed_name"],
         "pillar": item["pillar"],
         "tier": tier,
-        "summary": item["summary"] or f"Published by {item['source_name']}. Open the source article for full technical details.",
+        "summary": summary,
+        "read_minutes": read_minutes,
         "published_iso": item["published_dt"].strftime("%Y-%m-%dT%H:%M:%SZ"),
         "published_ct": format_ct(item["published_dt"]),
         "published_ct_short": format_ct_short(item["published_dt"]),
@@ -830,17 +853,18 @@ def normalize_title_key(title: str) -> str:
     return " ".join(words[:10])
 
 
-def deduplicate(stories: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    stories.sort(key=lambda s: (s["score"], s["published_iso"]), reverse=True)
+def deduplicate(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    # Sort stories with fresh recency + score priority
+    items.sort(key=lambda s: (s["published_date_ct"], s["score"], s["published_iso"]), reverse=True)
     kept: list[dict[str, Any]] = []
     seen_urls: dict[str, dict[str, Any]] = {}
     seen_adv: dict[str, dict[str, Any]] = {}
     seen_titles: dict[str, dict[str, Any]] = {}
 
-    for st in stories:
+    for st in items:
         url_key = st["url"].split("?")[0].rstrip("/").lower()
         t_key = normalize_title_key(st["title"])
-        adv_key = st["advisory_id"].upper() if st["advisory_id"] else ""
+        adv_key = st["advisory_id"].upper() if st.get("advisory_id") else ""
 
         match: dict[str, Any] | None = None
         if url_key in seen_urls:
@@ -851,14 +875,14 @@ def deduplicate(stories: list[dict[str, Any]]) -> list[dict[str, Any]]:
             match = seen_titles[t_key]
 
         if match is not None:
-            if st["source"] != match["source"] and st["source"] not in match["corroborated_by"]:
-                match["corroborated_by"].append(st["source"])
-            if st["is_kev"]:
+            if st["source"] != match["source"] and st["source"] not in match.get("corroborated_by", []):
+                match.setdefault("corroborated_by", []).append(st["source"])
+            if st.get("is_kev"):
                 match["is_kev"] = True
-            if st["cvss"] is not None and (match["cvss"] is None or st["cvss"] > match["cvss"]):
+            if st.get("cvss") is not None and (match.get("cvss") is None or st["cvss"] > match["cvss"]):
                 match["cvss"] = st["cvss"]
-            for cve in st["cves"]:
-                if cve not in match["cves"] and len(match["cves"]) < 8:
+            for cve in st.get("cves", []):
+                if cve not in match.setdefault("cves", []) and len(match["cves"]) < 8:
                     match["cves"].append(cve)
             continue
 
@@ -873,33 +897,71 @@ def deduplicate(stories: list[dict[str, Any]]) -> list[dict[str, Any]]:
 
 
 # ---------------------------------------------------------------------------
-# Analytics & Executive Brief Synthesis
+# Edition / Day Payload Synthesis
 # ---------------------------------------------------------------------------
 
-def build_brief_payload(
+def _build_velocity(items: list[dict[str, Any]], anchor_date_str: str, days: int = 14) -> list[dict[str, Any]]:
+    anchor = datetime.strptime(anchor_date_str, "%Y-%m-%d")
+    day_keys = [(anchor - timedelta(days=offset)).strftime("%Y-%m-%d") for offset in range(days - 1, -1, -1)]
+    vmap = {
+        k: {
+            "date": k,
+            "label": datetime.strptime(k, "%Y-%m-%d").strftime("%b %d").replace(" 0", " "),
+            "stories": 0,
+            "advisories": 0,
+            "total": 0,
+            "critical_high": 0,
+        }
+        for k in day_keys
+    }
+    for it in items:
+        dk = it.get("published_date_ct", "")
+        if dk in vmap:
+            vmap[dk]["total"] += 1
+            if it.get("kind") == "story":
+                vmap[dk]["stories"] += 1
+            else:
+                vmap[dk]["advisories"] += 1
+            if it.get("severity") in ("critical", "high"):
+                vmap[dk]["critical_high"] += 1
+    return [vmap[k] for k in day_keys]
+
+
+def build_edition_payload(
     stories: list[dict[str, Any]],
+    advisories: list[dict[str, Any]],
     source_health: list[dict[str, Any]],
     ref_now: datetime,
+    edition_date_ct: str,
+    is_rolling_latest: bool,
+    velocity_pool: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     local_now, tz_abbr = to_central(ref_now)
-    date_ct = local_now.strftime("%Y-%m-%d")
+    combined = list(stories) + list(advisories)
 
-    # Metrics
-    advisories = [s for s in stories if s["category"] == "advisories" or s["advisory_id"] or s["cves"]]
-    kev_hits = [s for s in stories if s["is_kev"]]
-    critical_items = [s for s in stories if s["severity"] == "critical"]
-    high_items = [s for s in stories if s["severity"] == "high"]
+    # Sort stories newest-day-aware and high score first; advisories by severity/score/date
+    stories_sorted = sorted(
+        stories,
+        key=lambda s: (s["published_date_ct"] if is_rolling_latest else "", s["score"], s["published_iso"]),
+        reverse=True,
+    )
+    advisories_sorted = sorted(
+        advisories,
+        key=lambda s: (1 if s.get("is_kev") else 0, s.get("cvss") or 0, s["published_date_ct"], s["score"]),
+        reverse=True,
+    )
+
+    kev_hits = [s for s in combined if s.get("is_kev")]
+    critical_items = [s for s in combined if s.get("severity") == "critical"]
+    high_items = [s for s in combined if s.get("severity") == "high"]
     online_sources = [h for h in source_health if h["status"] == "ok"]
-    recent_24h = [s for s in stories if s["age_hours"] <= 24]
-    recent_7d = [s for s in stories if s["age_hours"] <= 168]
 
-    # Threat Condition Index (0-100)
     raw_index = (
-        20
-        + min(28, len(critical_items) * 4)
+        22
+        + min(26, len(critical_items) * 5)
         + min(22, len(kev_hits) * 5)
-        + min(18, len(high_items) * 1.2)
-        + min(12, len(recent_24h) * 0.6)
+        + min(16, len(high_items) * 1.4)
+        + min(12, len(stories_sorted) * 0.4)
     )
     threat_index = int(max(18, min(98, round(raw_index))))
     if threat_index >= 78:
@@ -911,87 +973,76 @@ def build_brief_payload(
     else:
         threat_level = "GUARDED"
 
-    # 7-Day velocity series (CT calendar days)
-    day_keys = [(local_now - timedelta(days=offset)).strftime("%Y-%m-%d") for offset in range(6, -1, -1)]
-    velocity_map = {k: {"date": k, "label": (local_now - timedelta(days=6 - i)).strftime("%b %d").replace(" 0", " "), "total": 0, "critical_high": 0, "advisories": 0} for i, k in enumerate(day_keys)}
-    for st in stories:
-        dk = st["published_date_ct"]
-        if dk in velocity_map:
-            velocity_map[dk]["total"] += 1
-            if st["severity"] in ("critical", "high"):
-                velocity_map[dk]["critical_high"] += 1
-            if st["category"] == "advisories":
-                velocity_map[dk]["advisories"] += 1
-    velocity_7d = [velocity_map[k] for k in day_keys]
-
-    # Purdue model hit counts
     purdue_order = ["L4/5", "L3.5", "L3", "L2", "L1", "L0"]
     purdue_counts: dict[str, dict[str, Any]] = {
         lvl: {"level": lvl, "count": 0, "critical": 0, "high": 0} for lvl in purdue_order
     }
-    for st in stories:
-        for lvl in st["purdue_levels"]:
+    sector_counter: dict[str, int] = {}
+    proto_counter: dict[str, int] = {}
+    mitre_counter: dict[str, int] = {}
+    vendor_counter: dict[str, int] = {}
+    category_counter: dict[str, int] = {}
+
+    for st in combined:
+        category_counter[st["category"]] = category_counter.get(st["category"], 0) + 1
+        for lvl in st.get("purdue_levels", []):
             if lvl in purdue_counts:
                 purdue_counts[lvl]["count"] += 1
                 if st["severity"] == "critical":
                     purdue_counts[lvl]["critical"] += 1
                 elif st["severity"] == "high":
                     purdue_counts[lvl]["high"] += 1
-
-    # Sector exposure counts
-    sector_counter: dict[str, int] = {}
-    for st in stories:
-        for sec in st["sectors"]:
+        for sec in st.get("sectors", []):
             sector_counter[sec] = sector_counter.get(sec, 0) + 1
-    sector_counts = sorted(
-        [{"name": k, "count": v} for k, v in sector_counter.items()],
-        key=lambda x: x["count"],
-        reverse=True,
-    )
-
-    # Protocol & MITRE ICS tactic counts
-    proto_counter: dict[str, int] = {}
-    mitre_counter: dict[str, int] = {}
-    vendor_counter: dict[str, int] = {}
-    category_counter: dict[str, int] = {}
-    for st in stories:
-        category_counter[st["category"]] = category_counter.get(st["category"], 0) + 1
-        for p in st["protocols"]:
+        for p in st.get("protocols", []):
             proto_counter[p] = proto_counter.get(p, 0) + 1
-        for m in st["mitre_ics_tactics"]:
+        for m in st.get("mitre_ics_tactics", []):
             mitre_counter[m] = mitre_counter.get(m, 0) + 1
-        for v in st["vendors"]:
+        for v in st.get("vendors", []):
             vendor_counter[v] = vendor_counter.get(v, 0) + 1
 
+    sector_counts = sorted([{"name": k, "count": v} for k, v in sector_counter.items()], key=lambda x: x["count"], reverse=True)
     protocol_counts = sorted([{"name": k, "count": v} for k, v in proto_counter.items()], key=lambda x: x["count"], reverse=True)[:8]
     mitre_counts = sorted([{"name": k, "count": v} for k, v in mitre_counter.items()], key=lambda x: x["count"], reverse=True)[:8]
     vendor_list = [k for k, _ in sorted(vendor_counter.items(), key=lambda x: x[1], reverse=True)]
 
-    # Executive Takeaways (grounded strictly in real fetched items)
-    top_vendor_str = ", ".join(vendor_list[:3]) if vendor_list else "major industrial vendors"
+    top_story = stories_sorted[0] if stories_sorted else (advisories_sorted[0] if advisories_sorted else None)
     top_sector = sector_counts[0]["name"] if sector_counts else "Cross-Sector OT"
-    top_purdue = max(purdue_counts.values(), key=lambda x: x["count"])["level"] if stories else "L3"
-    top_adv = next((s for s in stories if s["is_kev"] or (s["cvss"] or 0) >= 8.0), advisories[0] if advisories else None)
+    top_purdue = max(purdue_counts.values(), key=lambda x: x["count"])["level"] if combined else "L3"
+    top_vendors_str = ", ".join(vendor_list[:3]) if vendor_list else "major industrial vendors"
+    latest_story_date = max((s["published_date_ct"] for s in combined), default=edition_date_ct)
 
-    takeaways = [
-        f"Tracking {len(stories)} verified OT/ICS signals ({len(recent_7d)} in the past 7 days) across {len(online_sources)} of {len(source_health)} live intelligence feeds.",
-        f"{len(advisories)} vendor and government advisories are active in this cycle, including {len(kev_hits)} CISA Known Exploited Vulnerability matches requiring triage.",
-        f"Highest exposure clusters sit in {top_sector} and Purdue {top_purdue}, led by mentions of {top_vendor_str}.",
-    ]
-    if top_adv:
-        tag = f"CVSS {top_adv['cvss']:.1f}" if top_adv["cvss"] is not None else ("KEV" if top_adv["is_kev"] else top_adv["source"])
-        takeaways.append(f"Priority watch item: {top_adv['title']} ({tag}).")
+    if is_rolling_latest:
+        headline = (
+            f"{len(stories_sorted)} OT/ICS news stories and {len(advisories_sorted)} technical advisories "
+            f"across {len(online_sources)} active feeds, led by {top_sector} coverage."
+        )
+        takeaways = [
+            f"Lead story ({top_story['published_ct_short']}): {top_story['title']} ({top_story['source']})." if top_story else "No stories available.",
+            f"{len(stories_sorted)} news reports cover incidents, threat groups, and policy; {len(advisories_sorted)} advisories track CVEs and {len(kev_hits)} CISA KEV matches.",
+            f"Highest activity clusters sit in {top_sector} and Purdue {top_purdue}, referencing {top_vendors_str}.",
+            f"Most recent item published {latest_story_date}. Use the calendar to jump back to any prior day's brief.",
+        ]
     else:
-        takeaways.append("No high-severity KEV or CVSS 8.0+ ICS advisories triggered in this snapshot.")
+        dt_label = datetime.strptime(edition_date_ct, "%Y-%m-%d").strftime("%b %d, %Y").replace(" 0", " ")
+        headline = (
+            f"{dt_label} archive: {len(stories_sorted)} OT/ICS news stories and "
+            f"{len(advisories_sorted)} advisories ({len(kev_hits)} KEV matches)."
+        )
+        takeaways = [
+            f"Top headline: {top_story['title']} ({top_story['source']})." if top_story else f"No headline captured for {dt_label}.",
+            f"Primary sector focus: {top_sector}. Primary Purdue zone: {top_purdue}.",
+            f"Key vendors mentioned: {top_vendors_str}.",
+        ]
 
-    headline = (
-        f"{len(critical_items)} critical and {len(high_items)} high-priority OT signals across "
-        f"{top_sector}, with {len(kev_hits)} KEV alerts and {len(advisories)} advisories tracked."
-    )
+    vel_items = velocity_pool if velocity_pool is not None else combined
+    vel_anchor = edition_date_ct if not is_rolling_latest else local_now.strftime("%Y-%m-%d")
 
     return {
-        "schema_version": "1.0",
-        "brief_date_ct": date_ct,
+        "schema_version": "2.0",
+        "is_rolling_latest": is_rolling_latest,
+        "brief_date_ct": edition_date_ct,
+        "latest_story_date_ct": latest_story_date,
         "generated_at_iso": ref_now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "generated_at_ct": format_ct(ref_now),
         "timezone": f"America/Chicago ({tz_abbr})",
@@ -1000,42 +1051,41 @@ def build_brief_payload(
         "headline": headline,
         "takeaways": takeaways,
         "stats": {
-            "total_signals": len(stories),
-            "last_24h": len(recent_24h),
-            "last_7d": len(recent_7d),
-            "advisories_count": len(advisories),
+            "total_signals": len(combined),
+            "story_count": len(stories_sorted),
+            "advisories_count": len(advisories_sorted),
             "kev_count": len(kev_hits),
             "critical_count": len(critical_items),
             "high_count": len(high_items),
             "sources_online": len(online_sources),
             "sources_total": len(source_health),
-            "unique_cves": len({c for s in stories for c in s["cves"]}),
+            "unique_cves": len({c for s in combined for c in s.get("cves", [])}),
         },
-        "velocity_7d": velocity_7d,
+        "velocity_14d": _build_velocity(vel_items, vel_anchor, days=14),
         "purdue_counts": [purdue_counts[lvl] for lvl in purdue_order],
         "sector_counts": sector_counts,
         "protocol_counts": protocol_counts,
         "mitre_counts": mitre_counts,
         "category_counts": category_counter,
-        "vendors": vendor_list[:20],
+        "vendors": vendor_list[:25],
         "source_health": sorted(source_health, key=lambda h: (h["status"] != "ok", -h["ot_count"], h["name"])),
-        "stories": stories,
+        "stories": stories_sorted,
+        "advisories": advisories_sorted,
     }
 
 
 def render_markdown(payload: dict[str, Any]) -> str:
     st = payload["stats"]
     lines = [
-        f"# MT-Lab OT Daily Brief ({payload['brief_date_ct']})",
+        f"# MT-Lab OT Daily News Brief ({payload['brief_date_ct']})",
         "",
         f"Generated: {payload['generated_at_ct']} | Threat Condition: **{payload['threat_level']} ({payload['threat_index']}/100)**",
         "",
         f"> {payload['headline']}",
         "",
         "## Snapshot",
-        f"- Active OT/ICS signals: **{st['total_signals']}** ({st['last_7d']} in past 7 days)",
-        f"- Advisories & CVEs: **{st['advisories_count']}** ({st['unique_cves']} unique CVEs, **{st['kev_count']}** CISA KEV matches)",
-        f"- Severity split: **{st['critical_count']}** critical, **{st['high_count']}** high",
+        f"- OT/ICS news stories: **{st['story_count']}**",
+        f"- Technical advisories: **{st['advisories_count']}** ({st['unique_cves']} unique CVEs, **{st['kev_count']}** CISA KEV matches)",
         f"- Feed health: **{st['sources_online']}/{st['sources_total']}** sources online",
         "",
         "## Executive Takeaways",
@@ -1043,25 +1093,19 @@ def render_markdown(payload: dict[str, Any]) -> str:
     for tk in payload["takeaways"]:
         lines.append(f"- {tk}")
 
-    lines.extend(["", "## Top 12 Priority Briefings"])
-    for item in payload["stories"][:12]:
-        meta = [item["source"], item["published_ct_short"], item["severity"].upper()]
-        if item["cvss"] is not None:
-            meta.append(f"CVSS {item['cvss']:.1f}")
-        if item["is_kev"]:
-            meta.append("KEV")
-        lines.append(f"- **[{item['title']}]({item['url']})** ({', '.join(meta)})")
+    lines.extend(["", "## Top OT Cybersecurity News Stories"])
+    for item in payload["stories"][:15]:
+        lines.append(f"- **[{item['title']}]({item['url']})** ({item['source']}, {item['published_ct_short']}, {item['category']})")
         lines.append(f"  {item['summary']}")
 
-    advs = [s for s in payload["stories"] if s["category"] == "advisories" or s["advisory_id"]][:15]
-    if advs:
+    if payload["advisories"]:
         lines.extend([
             "",
             "## ICS Advisory & KEV Watchlist",
             "| ID / CVE | Title | Vendor | CVSS | KEV | Purdue |",
             "| :--- | :--- | :--- | :--- | :--- | :--- |",
         ])
-        for a in advs:
+        for a in payload["advisories"][:15]:
             aid = a["advisory_id"] or (a["cves"][0] if a["cves"] else "Advisory")
             vendor = ", ".join(a["vendors"][:2]) if a["vendors"] else "Multiple / ICS"
             cvss = f"{a['cvss']:.1f}" if a["cvss"] is not None else "N/A"
@@ -1077,23 +1121,87 @@ def render_markdown(payload: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
+def _compact_search_entry(item: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "id": item["id"],
+        "kind": item["kind"],
+        "title": item["title"],
+        "summary": item["summary"],
+        "url": item["url"],
+        "source": item["source"],
+        "pillar": item["pillar"],
+        "category": item["category"],
+        "severity": item["severity"],
+        "score": item["score"],
+        "read_minutes": item.get("read_minutes", 1),
+        "published_date_ct": item["published_date_ct"],
+        "published_ct_short": item["published_ct_short"],
+        "published_iso": item["published_iso"],
+        "advisory_id": item.get("advisory_id", ""),
+        "cves": item.get("cves", []),
+        "cvss": item.get("cvss"),
+        "is_kev": bool(item.get("is_kev")),
+        "vendors": item.get("vendors", []),
+        "protocols": item.get("protocols", []),
+        "sectors": item.get("sectors", []),
+        "purdue_levels": item.get("purdue_levels", []),
+        "mitre_ics_tactics": item.get("mitre_ics_tactics", []),
+        "corroborated_by": item.get("corroborated_by", []),
+    }
+
+
+def _load_existing_archive_items(path: Path) -> list[dict[str, Any]]:
+    if not path.exists():
+        return []
+    try:
+        old = json.loads(path.read_text(encoding="utf-8"))
+        out: list[dict[str, Any]] = []
+        if isinstance(old.get("stories"), list):
+            for s in old["stories"]:
+                # Skip pre-v2 advisories that lived inside stories before kind existed
+                if "kind" not in s:
+                    src_id = s.get("source_id", "")
+                    s["kind"] = "advisory" if src_id in ADVISORY_SOURCE_IDS else "story"
+                out.append(s)
+        if isinstance(old.get("advisories"), list):
+            for a in old["advisories"]:
+                a.setdefault("kind", "advisory")
+                out.append(a)
+        return out
+    except Exception:
+        return []
+
+
 def main() -> int:
     t_start = time.monotonic()
     ref_now = now_utc()
+    today_ct = to_central(ref_now)[0].strftime("%Y-%m-%d")
+
     cfg = json.loads(SOURCES_PATH.read_text(encoding="utf-8"))
     sources = cfg["sources"]
+    parallel_sources = [s for s in sources if not s.get("google_news")]
+    gn_sources = [s for s in sources if s.get("google_news")]
 
     source_health: list[dict[str, Any]] = []
     raw_items: list[dict[str, Any]] = []
     kev_cve_set: set[str] = set()
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as ex:
-        futures = [ex.submit(fetch_source, s) for s in sources]
+        futures = [ex.submit(fetch_source, s) for s in parallel_sources]
         for fut in concurrent.futures.as_completed(futures):
             health, items, kset = fut.result()
             source_health.append(health)
             raw_items.extend(items)
             kev_cve_set.update(kset)
+
+    # Fetch Google News queries politely one at a time to avoid 429 rate limits
+    for idx, s in enumerate(gn_sources):
+        if idx > 0:
+            time.sleep(0.75)
+        health, items, kset = fetch_source(s)
+        source_health.append(health)
+        raw_items.extend(items)
+        kev_cve_set.update(kset)
 
     health_by_id = {h["id"]: h for h in source_health}
     enriched: list[dict[str, Any]] = []
@@ -1104,55 +1212,112 @@ def main() -> int:
             if item["source_id"] in health_by_id:
                 health_by_id[item["source_id"]]["ot_count"] += 1
 
-    deduped = deduplicate(enriched)[:MAX_STORIES_IN_BRIEF]
-    payload = build_brief_payload(deduped, source_health, ref_now)
+    deduped_all = deduplicate(enriched)
 
+    # Merge every date in the fetched pool with existing archive files on disk
     ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
-    archive_file = ARCHIVE_DIR / f"{payload['brief_date_ct']}.json"
-    archive_file.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
+    by_date: dict[str, list[dict[str, Any]]] = {}
 
-    # Build archive index sorted newest first
-    archive_index: list[dict[str, Any]] = []
-    for p in sorted(ARCHIVE_DIR.glob("*.json"), reverse=True)[:90]:
-        try:
-            d = json.loads(p.read_text(encoding="utf-8"))
-            archive_index.append({
-                "date": d.get("brief_date_ct", p.stem),
-                "generated_at_ct": d.get("generated_at_ct", ""),
-                "threat_level": d.get("threat_level", "ELEVATED"),
-                "threat_index": d.get("threat_index", 0),
-                "total_signals": d.get("stats", {}).get("total_signals", 0),
-                "kev_count": d.get("stats", {}).get("kev_count", 0),
-                "advisories_count": d.get("stats", {}).get("advisories_count", 0),
-            })
-        except Exception:
+    # Seed from existing archive files (clean out spam domains if any slipped into old v1 archives)
+    for arch_path in ARCHIVE_DIR.glob("*.json"):
+        dk = arch_path.stem
+        if not re.match(r"^\d{4}-\d{2}-\d{2}$", dk):
             continue
+        existing = _load_existing_archive_items(arch_path)
+        for it in existing:
+            if SPAM_DOMAIN_RE.search(f"{it.get('source', '')} {it.get('url', '')}") or SPAM_TITLE_RE.search(it.get("title", "")):
+                continue
+            item_date = it.get("published_date_ct") or dk
+            by_date.setdefault(item_date, []).append(it)
 
-    (DATA_DIR / "latest.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
-    (DATA_DIR / "index.json").write_text(json.dumps(archive_index, indent=2, ensure_ascii=False), encoding="utf-8")
-    (DATA_DIR / "brief-latest.md").write_text(render_markdown(payload), encoding="utf-8")
+    for it in deduped_all:
+        by_date.setdefault(it["published_date_ct"], []).append(it)
+
+    # Deduplicate each day and rebuild clean all-archive pool
+    all_archive_items: list[dict[str, Any]] = []
+    for dk in sorted(by_date.keys()):
+        day_items = deduplicate(by_date[dk])
+        by_date[dk] = day_items
+        all_archive_items.extend(day_items)
+
+    all_archive_items = deduplicate(all_archive_items)
+
+    # Write per-day archive JSON files + build calendar index
+    calendar_index: list[dict[str, Any]] = []
+    for dk in sorted(by_date.keys(), reverse=True):
+        day_items = by_date[dk]
+        if not day_items:
+            continue
+        day_stories = [i for i in day_items if i.get("kind") == "story"]
+        day_advs = [i for i in day_items if i.get("kind") == "advisory"]
+        day_payload = build_edition_payload(
+            day_stories,
+            day_advs,
+            source_health,
+            ref_now,
+            edition_date_ct=dk,
+            is_rolling_latest=False,
+            velocity_pool=all_archive_items,
+        )
+        (ARCHIVE_DIR / f"{dk}.json").write_text(json.dumps(day_payload, indent=2, ensure_ascii=False), encoding="utf-8")
+
+        top_item = day_stories[0] if day_stories else day_advs[0]
+        calendar_index.append({
+            "date": dk,
+            "story_count": len(day_stories),
+            "advisory_count": len(day_advs),
+            "total_count": len(day_items),
+            "critical_count": day_payload["stats"]["critical_count"],
+            "kev_count": day_payload["stats"]["kev_count"],
+            "threat_level": day_payload["threat_level"],
+            "threat_index": day_payload["threat_index"],
+            "top_story_title": top_item["title"] if top_item else "",
+        })
+
+    # Rolling Latest Edition: up to 120 stories + 60 advisories
+    latest_stories = [i for i in all_archive_items if i.get("kind") == "story"][:MAX_STORIES_LATEST]
+    latest_advs = [i for i in all_archive_items if i.get("kind") == "advisory"][:MAX_ADVISORIES_LATEST]
+    latest_payload = build_edition_payload(
+        latest_stories,
+        latest_advs,
+        source_health,
+        ref_now,
+        edition_date_ct=today_ct,
+        is_rolling_latest=True,
+        velocity_pool=all_archive_items,
+    )
+
+    search_index = [_compact_search_entry(i) for i in all_archive_items]
+
+    (DATA_DIR / "latest.json").write_text(json.dumps(latest_payload, indent=2, ensure_ascii=False), encoding="utf-8")
+    (DATA_DIR / "calendar-index.json").write_text(json.dumps(calendar_index, indent=2, ensure_ascii=False), encoding="utf-8")
+    (DATA_DIR / "index.json").write_text(json.dumps(calendar_index, indent=2, ensure_ascii=False), encoding="utf-8")
+    (DATA_DIR / "search-index.json").write_text(json.dumps(search_index, ensure_ascii=False), encoding="utf-8")
+    (DATA_DIR / "brief-latest.md").write_text(render_markdown(latest_payload), encoding="utf-8")
 
     js_bundle = (
         "window.__OT_BRIEF_DATA__ = "
-        + json.dumps(payload, ensure_ascii=False)
-        + ";\nwindow.__OT_ARCHIVE_INDEX__ = "
-        + json.dumps(archive_index, ensure_ascii=False)
+        + json.dumps(latest_payload, ensure_ascii=False)
+        + ";\nwindow.__OT_CALENDAR_INDEX__ = "
+        + json.dumps(calendar_index, ensure_ascii=False)
+        + ";\nwindow.__OT_SEARCH_INDEX__ = "
+        + json.dumps(search_index, ensure_ascii=False)
         + ";\n"
     )
     (DATA_DIR / "latest.js").write_text(js_bundle, encoding="utf-8")
 
     elapsed = time.monotonic() - t_start
-    st = payload["stats"]
-    print(f"[OT Daily Brief] Date: {payload['brief_date_ct']} | Generated: {payload['generated_at_ct']} | Elapsed: {elapsed:.1f}s")
-    print(f"[OT Daily Brief] Sources online: {st['sources_online']}/{st['sources_total']} | Raw items: {len(raw_items)} | Enriched: {len(enriched)} | Final deduped: {st['total_signals']}")
-    print(f"[OT Daily Brief] Threat Condition: {payload['threat_level']} ({payload['threat_index']}/100) | Advisories: {st['advisories_count']} | KEVs: {st['kev_count']} | CVEs: {st['unique_cves']}")
+    st = latest_payload["stats"]
+    print(f"[OT Daily Brief v2] Date: {today_ct} | Generated: {latest_payload['generated_at_ct']} | Elapsed: {elapsed:.1f}s")
+    print(f"[OT Daily Brief v2] Sources online: {st['sources_online']}/{st['sources_total']} | Raw: {len(raw_items)} | Enriched: {len(enriched)} | Archive dates: {len(calendar_index)} | Search index: {len(search_index)}")
+    print(f"[OT Daily Brief v2] Latest edition: {st['story_count']} news stories | {st['advisories_count']} advisories | {st['kev_count']} KEVs | Threat: {latest_payload['threat_level']} ({latest_payload['threat_index']}/100)")
     print("\n--- Feed Health ---")
-    for h in payload["source_health"]:
+    for h in latest_payload["source_health"]:
         err = f" ({h['error']})" if h["error"] else ""
-        print(f"  {h['status'].upper():5s} | {h['name'][:36]:36s} | OT:{h['ot_count']:2d} / Raw:{h['raw_count']:2d} | {h['latency_ms']:4d}ms{err}")
-    print("\n--- Top 10 Briefings ---")
-    for i, item in enumerate(deduped[:10], 1):
-        print(f"  {i:2d}. [{item['score']:2d}|{item['severity'].upper():8s}|{item['category']:12s}] {item['title'][:92]} ({item['source']})")
+        print(f"  {h['status'].upper():5s} | {h['kind'][:4]:4s} | {h['name'][:34]:34s} | OT:{h['ot_count']:2d} / Raw:{h['raw_count']:2d} | {h['latency_ms']:4d}ms{err}")
+    print("\n--- Top 10 News Stories ---")
+    for i, item in enumerate(latest_stories[:10], 1):
+        print(f"  {i:2d}. [{item['published_date_ct']}|{item['score']:2d}|{item['category']:12s}] {item['title'][:80]} ({item['source']})")
     return 0
 
 
