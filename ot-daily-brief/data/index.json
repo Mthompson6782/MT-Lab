@@ -1,90 +1,90 @@
 [
   {
     "date": "2026-12-31",
-    "story_count": 3,
+    "story_count": 4,
     "advisory_count": 1,
-    "total_count": 4,
-    "critical_count": 1,
-    "kev_count": 0,
-    "threat_level": "GUARDED",
-    "threat_index": 28,
-    "top_story_title": "After NSA’s December 30 PQC Update: Choose Vendors That Help You Avoid Delays"
-  },
-  {
-    "date": "2026-12-30",
-    "story_count": 1,
-    "advisory_count": 1,
-    "total_count": 2,
-    "critical_count": 1,
+    "total_count": 5,
+    "critical_count": 2,
     "kev_count": 1,
     "threat_level": "GUARDED",
     "threat_index": 32,
-    "top_story_title": "Taiwan robot maker targets cybersecurity risks in AI manufacturing"
+    "top_story_title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut"
+  },
+  {
+    "date": "2026-12-30",
+    "story_count": 2,
+    "advisory_count": 1,
+    "total_count": 3,
+    "critical_count": 2,
+    "kev_count": 2,
+    "threat_level": "GUARDED",
+    "threat_index": 26,
+    "top_story_title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds"
   },
   {
     "date": "2026-12-29",
-    "story_count": 2,
-    "advisory_count": 8,
-    "total_count": 10,
-    "critical_count": 6,
-    "kev_count": 5,
-    "threat_level": "HIGH",
-    "threat_index": 75,
-    "top_story_title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack"
+    "story_count": 3,
+    "advisory_count": 5,
+    "total_count": 8,
+    "critical_count": 4,
+    "kev_count": 3,
+    "threat_level": "ELEVATED",
+    "threat_index": 38,
+    "top_story_title": "Hackers breached Citrix’s cloud service for managing work devices"
   },
   {
     "date": "2026-12-28",
-    "story_count": 1,
-    "advisory_count": 0,
-    "total_count": 1,
-    "critical_count": 0,
-    "kev_count": 0,
-    "threat_level": "GUARDED",
-    "threat_index": 22,
-    "top_story_title": "Rockwell Automation FactoryTalk Services Platform. Privilege escalation"
-  },
-  {
-    "date": "2026-12-25",
-    "story_count": 1,
-    "advisory_count": 0,
-    "total_count": 1,
-    "critical_count": 0,
-    "kev_count": 0,
-    "threat_level": "GUARDED",
-    "threat_index": 22,
-    "top_story_title": "JISEC-Protection Profiles | Enhancing information security | IPA Innovation Platform Agency, Japan"
-  },
-  {
-    "date": "2026-12-24",
-    "story_count": 2,
-    "advisory_count": 0,
-    "total_count": 2,
-    "critical_count": 0,
-    "kev_count": 0,
-    "threat_level": "GUARDED",
-    "threat_index": 23,
-    "top_story_title": "Infographic: Top 10 OT Cyber Attacks of 2026"
-  },
-  {
-    "date": "2026-12-23",
     "story_count": 0,
     "advisory_count": 1,
     "total_count": 1,
     "critical_count": 0,
     "kev_count": 0,
     "threat_level": "GUARDED",
-    "threat_index": 23,
-    "top_story_title": "ICSA-26-349-02: Mitsubishi Electric GX Works3"
+    "threat_index": 16,
+    "top_story_title": "Rockwell Automation FactoryTalk Services Platform. Privilege escalation"
   },
   {
-    "date": "2026-12-21",
-    "story_count": 6,
-    "advisory_count": 0,
-    "total_count": 6,
+    "date": "2026-12-24",
+    "story_count": 2,
+    "advisory_count": 1,
+    "total_count": 3,
     "critical_count": 0,
     "kev_count": 0,
     "threat_level": "GUARDED",
-    "threat_index": 27,
+    "threat_index": 16,
+    "top_story_title": "Infographic: Top 10 OT Cyber Attacks of 2026"
+  },
+  {
+    "date": "2026-12-23",
+    "story_count": 2,
+    "advisory_count": 1,
+    "total_count": 3,
+    "critical_count": 0,
+    "kev_count": 0,
+    "threat_level": "GUARDED",
+    "threat_index": 16,
+    "top_story_title": "Congress tees up cybersecurity help for water utilities in 2 major bills"
+  },
+  {
+    "date": "2026-12-22",
+    "story_count": 1,
+    "advisory_count": 2,
+    "total_count": 3,
+    "critical_count": 2,
+    "kev_count": 2,
+    "threat_level": "GUARDED",
+    "threat_index": 16,
+    "top_story_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access"
+  },
+  {
+    "date": "2026-12-21",
+    "story_count": 5,
+    "advisory_count": 0,
+    "total_count": 5,
+    "critical_count": 0,
+    "kev_count": 0,
+    "threat_level": "GUARDED",
+    "threat_index": 16,
     "top_story_title": "Dragos outlines four eras of OT cyber threats, as AI is lowering barriers for attackers raising critical infrastructure exposure"
   },
   {
@@ -95,7 +95,7 @@
     "critical_count": 0,
     "kev_count": 0,
     "threat_level": "GUARDED",
-    "threat_index": 24,
+    "threat_index": 16,
     "top_story_title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector"
   },
   {
@@ -106,51 +106,51 @@
     "critical_count": 0,
     "kev_count": 0,
     "threat_level": "GUARDED",
-    "threat_index": 22,
+    "threat_index": 16,
     "top_story_title": "Russian Jailed in US for Role in ICS Hacking Spree"
   },
   {
     "date": "2026-12-18",
-    "story_count": 7,
+    "story_count": 6,
     "advisory_count": 0,
-    "total_count": 7,
+    "total_count": 6,
     "critical_count": 0,
     "kev_count": 0,
     "threat_level": "GUARDED",
-    "threat_index": 29,
-    "top_story_title": "Global cyber agencies urge cautious adoption of agentic AI services, warn of privilege and supply chain risks"
+    "threat_index": 16,
+    "top_story_title": "Canada identifies AI-enabled cyber operations, foreign technology dependence, state-backed attacks as national security risks"
   },
   {
     "date": "2026-12-17",
-    "story_count": 3,
-    "advisory_count": 3,
-    "total_count": 6,
-    "critical_count": 2,
-    "kev_count": 1,
-    "threat_level": "ELEVATED",
-    "threat_index": 41,
+    "story_count": 2,
+    "advisory_count": 13,
+    "total_count": 15,
+    "critical_count": 6,
+    "kev_count": 0,
+    "threat_level": "GUARDED",
+    "threat_index": 16,
     "top_story_title": "RadNet finds three cybersecurity incidents affecting DeepHealth and eRAD systems, cites rise in AI-driven intrusion attempts"
   },
   {
     "date": "2026-12-16",
     "story_count": 1,
-    "advisory_count": 3,
-    "total_count": 4,
-    "critical_count": 2,
-    "kev_count": 2,
-    "threat_level": "ELEVATED",
-    "threat_index": 42,
+    "advisory_count": 4,
+    "total_count": 5,
+    "critical_count": 3,
+    "kev_count": 3,
+    "threat_level": "GUARDED",
+    "threat_index": 16,
     "top_story_title": "NTPilot: An Agent-Driven Lab for Windows Driver Analysis"
   },
   {
     "date": "2026-12-15",
     "story_count": 2,
-    "advisory_count": 10,
-    "total_count": 12,
-    "critical_count": 8,
+    "advisory_count": 29,
+    "total_count": 31,
+    "critical_count": 13,
     "kev_count": 7,
-    "threat_level": "HIGH",
-    "threat_index": 72,
+    "threat_level": "GUARDED",
+    "threat_index": 16,
     "top_story_title": "Inbound OT Data: 13 Ways Attackers Use It Against You"
   },
   {
@@ -161,62 +161,62 @@
     "critical_count": 1,
     "kev_count": 1,
     "threat_level": "GUARDED",
-    "threat_index": 32,
+    "threat_index": 16,
     "top_story_title": "KEV: CVE-2026-123903 Broadcom VMware vCenter Server: Improper Authentication Vulnerability"
   },
   {
     "date": "2026-12-13",
     "story_count": 0,
-    "advisory_count": 1,
-    "total_count": 1,
-    "critical_count": 0,
-    "kev_count": 0,
+    "advisory_count": 3,
+    "total_count": 3,
+    "critical_count": 2,
+    "kev_count": 2,
     "threat_level": "GUARDED",
-    "threat_index": 22,
+    "threat_index": 16,
     "top_story_title": "SSA-774070: NemesIIS and iis2bleed Vulnerabilities in Siemens Products"
   },
   {
     "date": "2026-12-10",
-    "story_count": 3,
-    "advisory_count": 9,
-    "total_count": 12,
-    "critical_count": 1,
+    "story_count": 2,
+    "advisory_count": 18,
+    "total_count": 20,
+    "critical_count": 7,
     "kev_count": 0,
     "threat_level": "GUARDED",
-    "threat_index": 28,
+    "threat_index": 16,
     "top_story_title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs"
   },
   {
     "date": "2026-12-09",
     "story_count": 2,
-    "advisory_count": 6,
-    "total_count": 8,
+    "advisory_count": 10,
+    "total_count": 12,
     "critical_count": 2,
     "kev_count": 2,
-    "threat_level": "ELEVATED",
-    "threat_index": 43,
+    "threat_level": "GUARDED",
+    "threat_index": 16,
     "top_story_title": "TURNTAG ICS Malware: What Asset Owners Should Do"
   },
   {
     "date": "2026-12-08",
-    "story_count": 2,
-    "advisory_count": 9,
-    "total_count": 11,
-    "critical_count": 3,
-    "kev_count": 3,
-    "threat_level": "ELEVATED",
-    "threat_index": 53,
-    "top_story_title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity"
+    "story_count": 1,
+    "advisory_count": 23,
+    "total_count": 24,
+    "critical_count": 9,
+    "kev_count": 8,
+    "threat_level": "GUARDED",
+    "threat_index": 16,
+    "top_story_title": "Our Cybersecurity Predictions for 2027"
   },
   {
     "date": "2026-12-07",
     "story_count": 1,
-    "advisory_count": 1,
-    "total_count": 2,
-    "critical_count": 0,
-    "kev_count": 0,
+    "advisory_count": 4,
+    "total_count": 5,
+    "critical_count": 1,
+    "kev_count": 1,
     "threat_level": "GUARDED",
-    "threat_index": 22,
+    "threat_index": 16,
     "top_story_title": "NSA Says Move to Post-Quantum Cryptography Now. Here’s What That Means for OT"
   },
   {
@@ -227,8 +227,8 @@
     "critical_count": 0,
     "kev_count": 0,
     "threat_level": "GUARDED",
-    "threat_index": 22,
-    "top_story_title": "Helmholz: Multiple Vulnerabilities in myREX24V2/myREX24V2.virtual"
+    "threat_index": 16,
+    "top_story_title": "MB connect line: Multiple Vulnerabilities in mbCONNECT24/mymbCONNECT24"
   },
   {
     "date": "2026-12-03",
@@ -238,7 +238,7 @@
     "critical_count": 0,
     "kev_count": 0,
     "threat_level": "GUARDED",
-    "threat_index": 23,
+    "threat_index": 16,
     "top_story_title": "AI-Enabled Attacks Against Switzerland: What Agentic Tools Like ARTEX Mean for Critical Infrastructure"
   },
   {
@@ -249,18 +249,18 @@
     "critical_count": 0,
     "kev_count": 0,
     "threat_level": "GUARDED",
-    "threat_index": 22,
+    "threat_index": 16,
     "top_story_title": "Phoenix Contact: PHP2Shell in TC ROUTER 4xxx, FL TIMESERVER NTP, TC EXTENDER 6004, TC EXTENDER 4001 and SCX xPOE devices"
   },
   {
     "date": "2026-12-01",
-    "story_count": 2,
-    "advisory_count": 5,
-    "total_count": 7,
+    "story_count": 1,
+    "advisory_count": 8,
+    "total_count": 9,
     "critical_count": 0,
     "kev_count": 0,
     "threat_level": "GUARDED",
-    "threat_index": 23,
+    "threat_index": 16,
     "top_story_title": "13 Ways to Break Secure OT Remote Access"
   },
   {
@@ -271,7 +271,7 @@
     "critical_count": 0,
     "kev_count": 0,
     "threat_level": "GUARDED",
-    "threat_index": 22,
+    "threat_index": 16,
     "top_story_title": "MBS: Multiple security vulnerabilities in the UBR"
   },
   {
@@ -282,7 +282,7 @@
     "critical_count": 0,
     "kev_count": 0,
     "threat_level": "GUARDED",
-    "threat_index": 22,
+    "threat_index": 16,
     "top_story_title": "What a Week of Outages Teaches Us"
   },
   {
@@ -293,19 +293,19 @@
     "critical_count": 0,
     "kev_count": 0,
     "threat_level": "GUARDED",
-    "threat_index": 22,
+    "threat_index": 16,
     "top_story_title": "Top 10 OT Cyber Attacks of 2026"
   },
   {
     "date": "2026-11-24",
-    "story_count": 3,
-    "advisory_count": 0,
-    "total_count": 3,
-    "critical_count": 0,
+    "story_count": 0,
+    "advisory_count": 6,
+    "total_count": 6,
+    "critical_count": 1,
     "kev_count": 0,
     "threat_level": "GUARDED",
-    "threat_index": 25,
-    "top_story_title": "Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine"
+    "threat_index": 16,
+    "top_story_title": "ICSA-26-328-03: Danfoss AK-SM 8xxA Series"
   },
   {
     "date": "2026-11-23",
@@ -315,52 +315,52 @@
     "critical_count": 0,
     "kev_count": 0,
     "threat_level": "GUARDED",
-    "threat_index": 22,
+    "threat_index": 16,
     "top_story_title": "An Operator’s Guide to OT Islanding/Isolation"
   },
   {
+    "date": "2026-11-19",
+    "story_count": 0,
+    "advisory_count": 3,
+    "total_count": 3,
+    "critical_count": 1,
+    "kev_count": 0,
+    "threat_level": "GUARDED",
+    "threat_index": 16,
+    "top_story_title": "ICSA-26-323-02: Elecbrakes EB2, VM1, ELBC2000"
+  },
+  {
     "date": "2026-11-18",
-    "story_count": 1,
+    "story_count": 0,
     "advisory_count": 1,
-    "total_count": 2,
+    "total_count": 1,
     "critical_count": 1,
     "kev_count": 1,
     "threat_level": "GUARDED",
-    "threat_index": 32,
-    "top_story_title": "Is Mathematics This Generation’s Car Repair?"
+    "threat_index": 16,
+    "top_story_title": "ICSA-25-140-03: Danfoss AK-SM 8xxA Series (Update A)"
   },
   {
     "date": "2026-11-17",
-    "story_count": 1,
-    "advisory_count": 0,
-    "total_count": 1,
-    "critical_count": 0,
-    "kev_count": 0,
+    "story_count": 0,
+    "advisory_count": 9,
+    "total_count": 9,
+    "critical_count": 1,
+    "kev_count": 1,
     "threat_level": "GUARDED",
-    "threat_index": 22,
-    "top_story_title": "COLD RELIC: A Case Study in Impersonation and Compromise"
+    "threat_index": 16,
+    "top_story_title": "ICSA-26-321-04: Siemens Industrial Software Products"
   },
   {
-    "date": "2026-11-16",
-    "story_count": 1,
-    "advisory_count": 0,
-    "total_count": 1,
+    "date": "2026-11-11",
+    "story_count": 0,
+    "advisory_count": 6,
+    "total_count": 6,
     "critical_count": 0,
     "kev_count": 0,
     "threat_level": "GUARDED",
-    "threat_index": 22,
-    "top_story_title": "Hackers Probe Newly Disclosed Flaws in Copeland Refrigeration Controllers"
-  },
-  {
-    "date": "2026-11-14",
-    "story_count": 1,
-    "advisory_count": 0,
-    "total_count": 1,
-    "critical_count": 0,
-    "kev_count": 0,
-    "threat_level": "GUARDED",
-    "threat_index": 24,
-    "top_story_title": "No Signs of Hacking in FAA Ground Stop as FBI Reportedly Probes Software Update"
+    "threat_index": 16,
+    "top_story_title": "CVE-2026-0331 PAN-OS: Sensitive Information Disclosure Vulnerability (Severity: MEDIUM)"
   },
   {
     "date": "2026-11-10",
@@ -370,19 +370,8 @@
     "critical_count": 0,
     "kev_count": 0,
     "threat_level": "GUARDED",
-    "threat_index": 23,
-    "top_story_title": "What Happened To SBOMs In OT?"
-  },
-  {
-    "date": "2026-11-05",
-    "story_count": 1,
-    "advisory_count": 0,
-    "total_count": 1,
-    "critical_count": 0,
-    "kev_count": 0,
-    "threat_level": "GUARDED",
-    "threat_index": 22,
-    "top_story_title": "Supply chain attack: BO Team in a software developer's infrastructure"
+    "threat_index": 16,
+    "top_story_title": "TrueConf Server (Linux). Incorrect Default Permissions"
   },
   {
     "date": "2026-11-04",
@@ -392,7 +381,18 @@
     "critical_count": 0,
     "kev_count": 0,
     "threat_level": "GUARDED",
-    "threat_index": 23,
+    "threat_index": 16,
     "top_story_title": "IEC 62443 at the IT/OT Interface"
+  },
+  {
+    "date": "2026-11-03",
+    "story_count": 0,
+    "advisory_count": 1,
+    "total_count": 1,
+    "critical_count": 1,
+    "kev_count": 0,
+    "threat_level": "GUARDED",
+    "threat_index": 16,
+    "top_story_title": "ICSA-26-307-01: Subnet Solutions PowerSYSTEM Center"
   }
 ]

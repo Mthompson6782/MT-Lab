@@ -1,37 +1,37 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "3.0",
   "is_rolling_latest": false,
+  "is_daily_brief": false,
   "brief_date_ct": "2026-11-18",
-  "latest_story_date_ct": "2026-11-18",
-  "generated_at_iso": "2027-01-01T18:41:34Z",
-  "generated_at_ct": "Jan 1, 2027 12:41 CST",
-  "timezone": "America/Chicago (CST)",
+  "generated_at_iso": "2027-01-01T22:22:34Z",
+  "generated_at_ct": "Jan 1, 2027 4:22 PM CST",
   "threat_level": "GUARDED",
-  "threat_index": 32,
-  "headline": "Nov 18, 2026 archive: 1 OT/ICS news stories and 1 advisories (1 KEV matches).",
+  "threat_index": 16,
+  "threat_delta": null,
+  "threat_drivers": [],
+  "headline": "Nov 18, 2026: 0 stories and 1 advisory.",
+  "summary": "ICSA-25-140-03: Danfoss AK-SM 8xxA Series (Update A)",
   "takeaways": [
-    "Top headline: Is Mathematics This Generation’s Car Repair? (Dale Peterson (ICS Catalyst)).",
-    "Primary sector focus: Cross-Sector OT. Primary Purdue zone: L4/5.",
-    "Key vendors mentioned: major industrial vendors."
+    "ICSA-25-140-03: Danfoss AK-SM 8xxA Series (Update A) — "
   ],
   "stats": {
-    "total_signals": 2,
-    "story_count": 1,
+    "total_signals": 1,
+    "story_count": 0,
     "advisories_count": 1,
     "kev_count": 1,
     "critical_count": 1,
     "high_count": 0,
-    "sources_online": 27,
-    "sources_total": 27,
+    "sources_online": 28,
+    "sources_total": 31,
     "unique_cves": 3
   },
   "velocity_14d": [
     {
       "date": "2026-11-05",
       "label": "Nov 5",
-      "stories": 1,
+      "stories": 0,
       "advisories": 0,
-      "total": 1,
+      "total": 0,
       "critical_high": 0
     },
     {
@@ -78,8 +78,8 @@
       "date": "2026-11-11",
       "label": "Nov 11",
       "stories": 0,
-      "advisories": 0,
-      "total": 0,
+      "advisories": 6,
+      "total": 6,
       "critical_high": 0
     },
     {
@@ -101,10 +101,10 @@
     {
       "date": "2026-11-14",
       "label": "Nov 14",
-      "stories": 1,
+      "stories": 0,
       "advisories": 0,
-      "total": 1,
-      "critical_high": 1
+      "total": 0,
+      "critical_high": 0
     },
     {
       "date": "2026-11-15",
@@ -117,101 +117,79 @@
     {
       "date": "2026-11-16",
       "label": "Nov 16",
-      "stories": 1,
+      "stories": 0,
       "advisories": 0,
-      "total": 1,
+      "total": 0,
       "critical_high": 0
     },
     {
       "date": "2026-11-17",
       "label": "Nov 17",
-      "stories": 1,
-      "advisories": 0,
-      "total": 1,
-      "critical_high": 0
+      "stories": 0,
+      "advisories": 9,
+      "total": 9,
+      "critical_high": 9
     },
     {
       "date": "2026-11-18",
       "label": "Nov 18",
-      "stories": 1,
+      "stories": 0,
       "advisories": 1,
-      "total": 2,
+      "total": 1,
       "critical_high": 1
     }
   ],
-  "purdue_counts": [
-    {
-      "level": "L4/5",
-      "count": 1,
-      "critical": 0,
-      "high": 0
-    },
-    {
-      "level": "L3.5",
-      "count": 0,
-      "critical": 0,
-      "high": 0
-    },
-    {
-      "level": "L3",
-      "count": 1,
-      "critical": 0,
-      "high": 0
-    },
-    {
-      "level": "L2",
-      "count": 1,
-      "critical": 1,
-      "high": 0
-    },
-    {
-      "level": "L1",
-      "count": 1,
-      "critical": 1,
-      "high": 0
-    },
-    {
-      "level": "L0",
-      "count": 0,
-      "critical": 0,
-      "high": 0
-    }
-  ],
-  "sector_counts": [
-    {
-      "name": "Cross-Sector OT",
-      "count": 2
-    }
-  ],
-  "protocol_counts": [],
-  "mitre_counts": [
-    {
-      "name": "Initial Access",
-      "count": 1
-    },
-    {
-      "name": "Execution",
-      "count": 1
-    }
-  ],
-  "category_counts": {
-    "research": 1,
-    "advisories": 1
-  },
-  "vendors": [],
   "source_health": [
     {
-      "id": "cert-vde",
-      "name": "CERT@VDE",
+      "id": "claroty-team82",
+      "name": "Claroty Team82",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://claroty.com/team82/disclosure-dashboard",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 77,
+      "error": "",
+      "newest_item_iso": "2026-03-12T13:38:00Z",
+      "newest_item_ct": "Mar 12, 2026",
+      "stale": true,
+      "required": false
+    },
+    {
+      "id": "paloalto-psirt",
+      "name": "Palo Alto Networks PSIRT",
       "pillar": "Advisories & KEVs",
       "tier": 1,
       "kind": "advisory",
-      "homepage": "https://certvde.com/en/advisories/",
+      "homepage": "https://security.paloaltonetworks.com/",
       "status": "ok",
-      "raw_count": 30,
-      "ot_count": 30,
-      "latency_ms": 3305,
-      "error": ""
+      "raw_count": 25,
+      "ot_count": 14,
+      "latency_ms": 250,
+      "error": "",
+      "newest_item_iso": "2026-12-24T10:14:00Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "siemens-productcert",
+      "name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://cert-portal.siemens.com/",
+      "status": "ok",
+      "raw_count": 18,
+      "ot_count": 18,
+      "latency_ms": 430,
+      "error": "",
+      "newest_item_iso": "2027-01-01T00:00:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "cisa-kev",
@@ -223,47 +201,46 @@
       "status": "ok",
       "raw_count": 20,
       "ot_count": 20,
-      "latency_ms": 3084,
-      "error": ""
+      "latency_ms": 293,
+      "error": "",
+      "newest_item_iso": "2026-12-30T18:00:00Z",
+      "newest_item_ct": "Dec 30, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "siemens-productcert",
-      "name": "Siemens ProductCERT",
+      "id": "fortinet-psirt",
+      "name": "Fortinet PSIRT",
       "pillar": "Advisories & KEVs",
       "tier": 1,
       "kind": "advisory",
-      "homepage": "https://cert-portal.siemens.com/",
+      "homepage": "https://www.fortiguard.com/psirt",
       "status": "ok",
-      "raw_count": 15,
-      "ot_count": 15,
-      "latency_ms": 4094,
-      "error": ""
+      "raw_count": 30,
+      "ot_count": 4,
+      "latency_ms": 565,
+      "error": "",
+      "newest_item_iso": "2026-12-14T07:00:00Z",
+      "newest_item_ct": "Dec 14, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "securityweek-ics",
-      "name": "SecurityWeek ICS/OT",
-      "pillar": "Dedicated OT Press",
+      "id": "cisco-psirt",
+      "name": "Cisco PSIRT",
+      "pillar": "Advisories & KEVs",
       "tier": 1,
-      "kind": "story",
-      "homepage": "https://www.securityweek.com/category/ics-ot/",
+      "kind": "advisory",
+      "homepage": "https://sec.cloudapps.cisco.com/security/center/publicationListing.x",
       "status": "ok",
-      "raw_count": 10,
-      "ot_count": 10,
-      "latency_ms": 1450,
-      "error": ""
-    },
-    {
-      "id": "industrial-cyber",
-      "name": "Industrial Cyber",
-      "pillar": "Dedicated OT Press",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://industrialcyber.co/",
-      "status": "ok",
-      "raw_count": 9,
-      "ot_count": 9,
-      "latency_ms": 3136,
-      "error": ""
+      "raw_count": 30,
+      "ot_count": 3,
+      "latency_ms": 607,
+      "error": "",
+      "newest_item_iso": "2026-12-21T21:31:42Z",
+      "newest_item_ct": "Dec 21, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "waterfall-security",
@@ -275,216 +252,29 @@
       "status": "ok",
       "raw_count": 10,
       "ot_count": 8,
-      "latency_ms": 1904,
-      "error": ""
+      "latency_ms": 132,
+      "error": "",
+      "newest_item_iso": "2026-12-24T09:12:22Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "ot-labs-watch",
-      "name": "OT Research Labs Watch",
-      "pillar": "Threat Research Labs",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://www.dragos.com/blog/",
-      "status": "ok",
-      "raw_count": 7,
-      "ot_count": 7,
-      "latency_ms": 633,
-      "error": ""
-    },
-    {
-      "id": "kaspersky-ics-cert",
-      "name": "Kaspersky ICS CERT",
-      "pillar": "Threat Research Labs",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://ics-cert.kaspersky.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 6,
-      "latency_ms": 2881,
-      "error": ""
-    },
-    {
-      "id": "cisa-ics-csaf",
-      "name": "CISA ICS Advisories (CSAF)",
+      "id": "cisa-ics-medical",
+      "name": "CISA ICS Medical Advisories",
       "pillar": "Advisories & KEVs",
       "tier": 1,
       "kind": "advisory",
-      "homepage": "https://www.cisa.gov/news-events/cybersecurity-advisories?f%5B0%5D=advisory_type%3A95",
+      "homepage": "https://www.cisa.gov/news-events/ics-medical-advisories",
       "status": "ok",
-      "raw_count": 5,
-      "ot_count": 5,
-      "latency_ms": 2066,
-      "error": ""
-    },
-    {
-      "id": "dale-peterson",
-      "name": "Dale Peterson (ICS Catalyst)",
-      "pillar": "Standards & Practitioners",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://dale-peterson.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 5,
-      "latency_ms": 1897,
-      "error": ""
-    },
-    {
-      "id": "ot-policy-wire",
-      "name": "OT Cyber Policy & Incidents Wire",
-      "pillar": "Standards & Practitioners",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://news.google.com/",
-      "status": "ok",
-      "raw_count": 8,
-      "ot_count": 4,
-      "latency_ms": 461,
-      "error": ""
-    },
-    {
-      "id": "dark-reading",
-      "name": "Dark Reading",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.darkreading.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 3,
-      "latency_ms": 1375,
-      "error": ""
-    },
-    {
-      "id": "bleepingcomputer-ot",
-      "name": "BleepingComputer OT & Infra",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.bleepingcomputer.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 2,
-      "latency_ms": 718,
-      "error": ""
-    },
-    {
-      "id": "cyberscoop",
-      "name": "CyberScoop",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://cyberscoop.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 1,
-      "latency_ms": 615,
-      "error": ""
-    },
-    {
-      "id": "cybersecurity-dive",
-      "name": "Cybersecurity Dive",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.cybersecuritydive.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 1,
-      "latency_ms": 388,
-      "error": ""
-    },
-    {
-      "id": "google-threat-intel",
-      "name": "Google Threat Intel (Mandiant)",
-      "pillar": "Threat Research Labs",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://cloud.google.com/blog/topics/threat-intelligence",
-      "status": "ok",
-      "raw_count": 20,
-      "ot_count": 1,
-      "latency_ms": 2824,
-      "error": ""
-    },
-    {
-      "id": "help-net-security",
-      "name": "Help Net Security",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.helpnetsecurity.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 1,
-      "latency_ms": 535,
-      "error": ""
-    },
-    {
-      "id": "cisco-talos",
-      "name": "Cisco Talos",
-      "pillar": "Threat Research Labs",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://blog.talosintelligence.com/",
-      "status": "ok",
-      "raw_count": 15,
-      "ot_count": 0,
-      "latency_ms": 1878,
-      "error": ""
-    },
-    {
-      "id": "claroty-team82",
-      "name": "Claroty Team82",
-      "pillar": "Threat Research Labs",
-      "tier": 1,
-      "kind": "advisory",
-      "homepage": "https://claroty.com/team82/disclosure-dashboard",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 0,
-      "latency_ms": 1411,
-      "error": ""
-    },
-    {
-      "id": "infosecurity-mag",
-      "name": "Infosecurity Magazine",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.infosecurity-magazine.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 0,
-      "latency_ms": 1213,
-      "error": ""
-    },
-    {
-      "id": "microsoft-security",
-      "name": "Microsoft Security Blog",
-      "pillar": "Threat Research Labs",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.microsoft.com/en-us/security/blog/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 0,
-      "latency_ms": 2013,
-      "error": ""
-    },
-    {
-      "id": "nist-cyber-insights",
-      "name": "NIST Cybersecurity Insights",
-      "pillar": "Standards & Practitioners",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.nist.gov/blogs/cybersecurity-insights",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 0,
-      "latency_ms": 551,
-      "error": ""
+      "raw_count": 6,
+      "ot_count": 6,
+      "latency_ms": 885,
+      "error": "",
+      "newest_item_iso": "2026-12-17T22:00:00Z",
+      "newest_item_ct": "Dec 17, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "palo-alto-unit42",
@@ -496,34 +286,46 @@
       "status": "ok",
       "raw_count": 15,
       "ot_count": 0,
-      "latency_ms": 547,
-      "error": ""
+      "latency_ms": 95,
+      "error": "",
+      "newest_item_iso": "2026-12-31T15:00:31Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "sans-isc",
-      "name": "SANS Internet Storm Center",
+      "id": "dale-peterson",
+      "name": "Dale Peterson (ICS Catalyst)",
       "pillar": "Standards & Practitioners",
-      "tier": 2,
+      "tier": 1,
       "kind": "story",
-      "homepage": "https://isc.sans.edu/",
+      "homepage": "https://dale-peterson.com/",
       "status": "ok",
       "raw_count": 10,
-      "ot_count": 0,
-      "latency_ms": 546,
-      "error": ""
+      "ot_count": 3,
+      "latency_ms": 413,
+      "error": "",
+      "newest_item_iso": "2026-12-16T04:20:11Z",
+      "newest_item_ct": "Dec 15, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "the-hacker-news",
-      "name": "The Hacker News",
-      "pillar": "Critical Infra News",
+      "id": "cisco-talos",
+      "name": "Cisco Talos",
+      "pillar": "Threat Research Labs",
       "tier": 2,
       "kind": "story",
-      "homepage": "https://thehackernews.com/",
+      "homepage": "https://blog.talosintelligence.com/",
       "status": "ok",
-      "raw_count": 30,
+      "raw_count": 15,
       "ot_count": 0,
-      "latency_ms": 731,
-      "error": ""
+      "latency_ms": 143,
+      "error": "",
+      "newest_item_iso": "2026-12-17T19:00:00Z",
+      "newest_item_ct": "Dec 17, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "the-record",
@@ -535,8 +337,148 @@
       "status": "ok",
       "raw_count": 5,
       "ot_count": 0,
-      "latency_ms": 279,
-      "error": ""
+      "latency_ms": 96,
+      "error": "",
+      "newest_item_iso": "2026-12-31T14:37:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "kaspersky-ics-cert",
+      "name": "Kaspersky ICS CERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://ics-cert.kaspersky.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 4,
+      "latency_ms": 1173,
+      "error": "",
+      "newest_item_iso": "2026-12-28T09:38:05Z",
+      "newest_item_ct": "Dec 28, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "help-net-security",
+      "name": "Help Net Security",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.helpnetsecurity.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 48,
+      "error": "",
+      "newest_item_iso": "2026-12-31T06:00:49Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cybersecurity-dive",
+      "name": "Cybersecurity Dive",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.cybersecuritydive.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 2,
+      "latency_ms": 104,
+      "error": "",
+      "newest_item_iso": "2026-12-31T13:27:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "infosecurity-mag",
+      "name": "Infosecurity Magazine",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.infosecurity-magazine.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 2,
+      "latency_ms": 199,
+      "error": "",
+      "newest_item_iso": "2026-12-24T11:15:00Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cyberscoop",
+      "name": "CyberScoop",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://cyberscoop.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 2,
+      "latency_ms": 38,
+      "error": "",
+      "newest_item_iso": "2026-12-31T18:34:16Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cert-vde",
+      "name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://certvde.com/en/advisories/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 30,
+      "latency_ms": 1636,
+      "error": "",
+      "newest_item_iso": "2026-12-10T11:00:00Z",
+      "newest_item_ct": "Dec 10, 2026",
+      "stale": true,
+      "required": false
+    },
+    {
+      "id": "the-hacker-news",
+      "name": "The Hacker News",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://thehackernews.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 2,
+      "latency_ms": 160,
+      "error": "",
+      "newest_item_iso": "2027-01-01T11:30:00Z",
+      "newest_item_ct": "Jan 1, 2027",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "nist-cyber-insights",
+      "name": "NIST Cybersecurity Insights",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.nist.gov/blogs/cybersecurity-insights",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 119,
+      "error": "",
+      "newest_item_iso": "2026-12-09T12:00:00Z",
+      "newest_item_ct": "Dec 9, 2026",
+      "stale": true,
+      "required": false
     },
     {
       "id": "utility-dive",
@@ -548,50 +490,185 @@
       "status": "ok",
       "raw_count": 10,
       "ot_count": 0,
-      "latency_ms": 346,
-      "error": ""
-    }
-  ],
-  "stories": [
+      "latency_ms": 95,
+      "error": "",
+      "newest_item_iso": "2026-12-24T14:52:44Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
+    },
     {
-      "id": "c42792d4ee6d",
+      "id": "industrial-cyber",
+      "name": "Industrial Cyber",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
       "kind": "story",
-      "title": "Is Mathematics This Generation’s Car Repair?",
-      "url": "https://dale-peterson.com/2026/11/18/is-mathematics-this-generations-car-repair/",
-      "source": "Dale Peterson (ICS Catalyst)",
-      "source_id": "dale-peterson",
-      "feed_name": "Dale Peterson (ICS Catalyst)",
+      "homepage": "https://industrialcyber.co/",
+      "status": "ok",
+      "raw_count": 9,
+      "ot_count": 8,
+      "latency_ms": 1474,
+      "error": "",
+      "newest_item_iso": "2026-12-21T08:17:02Z",
+      "newest_item_ct": "Dec 21, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "sans-isc",
+      "name": "SANS Internet Storm Center",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://isc.sans.edu/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 0,
+      "latency_ms": 270,
+      "error": "",
+      "newest_item_iso": "2027-01-01T13:20:57Z",
+      "newest_item_ct": "Jan 1, 2027",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cisa-ics-rss",
+      "name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://www.cisa.gov/news-events/ics-advisories",
+      "status": "ok",
+      "raw_count": 70,
+      "ot_count": 70,
+      "latency_ms": 2049,
+      "error": "",
+      "newest_item_iso": "2026-12-23T18:18:00Z",
+      "newest_item_ct": "Dec 23, 2026",
+      "stale": false,
+      "required": true
+    },
+    {
+      "id": "google-threat-intel",
+      "name": "Google Threat Intel (Mandiant)",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://cloud.google.com/blog/topics/threat-intelligence",
+      "status": "ok",
+      "raw_count": 20,
+      "ot_count": 0,
+      "latency_ms": 1511,
+      "error": "",
+      "newest_item_iso": "2026-12-10T10:00:00Z",
+      "newest_item_ct": "Dec 10, 2026",
+      "stale": true,
+      "required": false
+    },
+    {
+      "id": "microsoft-security",
+      "name": "Microsoft Security Blog",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.microsoft.com/en-us/security/blog/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 2085,
+      "error": "",
+      "newest_item_iso": "2026-12-31T20:00:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "dark-reading",
+      "name": "Dark Reading",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.darkreading.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 2,
+      "latency_ms": 1940,
+      "error": "",
+      "newest_item_iso": "2027-02-09T16:00:00Z",
+      "newest_item_ct": "Feb 9, 2027",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "securityweek-ics",
+      "name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://www.securityweek.com/category/ics-ot/",
+      "status": "error",
+      "raw_count": 0,
+      "ot_count": 0,
+      "latency_ms": 3282,
+      "error": "HTTP Error 403: Forbidden",
+      "newest_item_iso": "",
+      "newest_item_ct": "",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "ot-labs-watch",
+      "name": "OT Research Labs Watch",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://www.dragos.com/blog/",
+      "status": "error",
+      "raw_count": 0,
+      "ot_count": 0,
+      "latency_ms": 26461,
+      "error": "HTTP Error 503: Service Unavailable",
+      "newest_item_iso": "",
+      "newest_item_ct": "",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "ot-policy-wire",
+      "name": "OT Cyber Policy & Incidents Wire",
       "pillar": "Standards & Practitioners",
       "tier": 1,
-      "summary": "I’ve been helping my 13-year old daughter with her math homework. Basic algebra, geometry, and before long quadratic equations and trigonometry. You know the question I’m asked over and over again … why do I need to learn this? I’ll never use it. The knee jerk reaction is to explain how it’s important for numerous careers and fields of study, or try to come up with some real life situation where it’s needed. Taking a step back, I...",
-      "read_minutes": 3,
-      "published_iso": "2026-11-18T22:32:32Z",
-      "published_ct": "Nov 18, 2026 4:32 CST",
-      "published_ct_short": "Nov 18, 4:32 CST",
-      "published_date_ct": "2026-11-18",
-      "age_hours": 1052.2,
-      "category": "research",
-      "severity": "info",
-      "score": 46,
-      "advisory_id": "",
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "kev_due": "",
-      "kev_ransomware": "",
-      "vendors": [],
-      "protocols": [],
-      "sectors": [
-        "Cross-Sector OT"
-      ],
-      "purdue_levels": [
-        "L3",
-        "L4/5"
-      ],
-      "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "kind": "story",
+      "homepage": "https://news.google.com/",
+      "status": "ok",
+      "raw_count": 9,
+      "ot_count": 3,
+      "latency_ms": 9536,
+      "error": "",
+      "newest_item_iso": "2026-12-31T08:35:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "bleepingcomputer-ot",
+      "name": "BleepingComputer OT & Infra",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.bleepingcomputer.com/",
+      "status": "error",
+      "raw_count": 0,
+      "ot_count": 0,
+      "latency_ms": 26089,
+      "error": "HTTP Error 503: Service Unavailable",
+      "newest_item_iso": "",
+      "newest_item_ct": "",
+      "stale": false,
+      "required": false
     }
   ],
+  "stories": [],
   "advisories": [
     {
       "id": "02600b5fd776",
@@ -629,14 +706,138 @@
         "Cross-Sector OT"
       ],
       "purdue_levels": [
-        "L1",
-        "L2"
+        "Unknown"
       ],
       "mitre_ics_tactics": [
         "Initial Access",
         "Execution"
       ],
-      "corroborated_by": []
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": "",
+      "mitre_inferred": true,
+      "purdue_inferred": true,
+      "epss": 0.0707,
+      "epss_percentile": 0.9457
     }
-  ]
+  ],
+  "top_stories": [],
+  "priority_advisories": [
+    {
+      "id": "02600b5fd776",
+      "kind": "advisory",
+      "title": "ICSA-25-140-03: Danfoss AK-SM 8xxA Series (Update A)",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-25-140-03",
+      "source": "CISA ICS Advisories (CSAF)",
+      "source_id": "cisa-ics-csaf",
+      "feed_name": "CISA ICS Advisories (CSAF)",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "An unauthorized access vulnerability, caused by datetime-based password generation, could potentially result in an authenticaion bypass in Danfoss AK-SM8xxA Series, prior to version R4.2. Improper neutralization of alarm-to-mail configuration fields used in an OS shell command injection in Danfoss AK-SM8xxA Series, prior to version 4.3.1, may lead to post-authenticated remote code execution on...",
+      "read_minutes": 2,
+      "published_iso": "2026-11-18T15:34:03Z",
+      "published_ct": "Nov 18, 2026 9:34 CST",
+      "published_ct_short": "Nov 18, 9:34 CST",
+      "published_date_ct": "2026-11-18",
+      "age_hours": 1059.1,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 96,
+      "advisory_id": "ICSA-25-140-03",
+      "cves": [
+        "CVE-2025-41450",
+        "CVE-2025-41451",
+        "CVE-2025-41452"
+      ],
+      "cvss": 8.2,
+      "is_kev": true,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Execution"
+      ],
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": "",
+      "mitre_inferred": true,
+      "purdue_inferred": true,
+      "epss": 0.0707,
+      "epss_percentile": 0.9457
+    }
+  ],
+  "it_items": [],
+  "purdue_counts": [
+    {
+      "level": "L4/5",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L3.5",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L3",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L2",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L1",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L0",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "Unknown",
+      "count": 1,
+      "critical": 1,
+      "high": 0
+    }
+  ],
+  "sector_counts": [
+    {
+      "name": "Cross-Sector OT",
+      "count": 1
+    }
+  ],
+  "protocol_counts": [],
+  "mitre_counts": [
+    {
+      "name": "Initial Access",
+      "count": 1
+    },
+    {
+      "name": "Execution",
+      "count": 1
+    }
+  ],
+  "category_counts": {
+    "advisories": 1
+  },
+  "vendors": []
 }

@@ -1,16 +1,29 @@
 {
-  "version": "2.0.0",
+  "version": "3.0.0",
   "timezone": "America/Chicago",
   "sources": [
     {
-      "id": "cisa-ics-csaf",
-      "name": "CISA ICS Advisories (CSAF)",
-      "type": "cisa_csaf",
+      "id": "cisa-ics-rss",
+      "name": "CISA ICS Advisories",
+      "type": "cisa_ics_rss",
       "tier": 1,
       "kind": "advisory",
       "pillar": "Advisories & KEVs",
-      "homepage": "https://www.cisa.gov/news-events/cybersecurity-advisories?f%5B0%5D=advisory_type%3A95",
-      "url": "https://api.github.com/repos/cisagov/CSAF/commits?path=csaf_files/OT/white&per_page=20"
+      "homepage": "https://www.cisa.gov/news-events/ics-advisories",
+      "url": "https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml",
+      "csaf_index": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/index.txt",
+      "required": true
+    },
+    {
+      "id": "cisa-ics-medical",
+      "name": "CISA ICS Medical Advisories",
+      "type": "cisa_ics_rss",
+      "tier": 1,
+      "kind": "advisory",
+      "pillar": "Advisories & KEVs",
+      "homepage": "https://www.cisa.gov/news-events/ics-medical-advisories",
+      "url": "https://www.cisa.gov/cybersecurity-advisories/ics-medical-advisories.xml",
+      "medical": true
     },
     {
       "id": "cert-vde",
@@ -33,6 +46,39 @@
       "url": "https://cert-portal.siemens.com/productcert/csaf/ssa-feed-tlp-white.json"
     },
     {
+      "id": "cisco-psirt",
+      "name": "Cisco PSIRT",
+      "type": "rss",
+      "tier": 1,
+      "kind": "advisory",
+      "ot_filter": true,
+      "pillar": "Advisories & KEVs",
+      "homepage": "https://sec.cloudapps.cisco.com/security/center/publicationListing.x",
+      "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml"
+    },
+    {
+      "id": "paloalto-psirt",
+      "name": "Palo Alto Networks PSIRT",
+      "type": "rss",
+      "tier": 1,
+      "kind": "advisory",
+      "ot_filter": true,
+      "pillar": "Advisories & KEVs",
+      "homepage": "https://security.paloaltonetworks.com/",
+      "url": "https://security.paloaltonetworks.com/rss.xml"
+    },
+    {
+      "id": "fortinet-psirt",
+      "name": "Fortinet PSIRT",
+      "type": "rss",
+      "tier": 1,
+      "kind": "advisory",
+      "ot_filter": true,
+      "pillar": "Advisories & KEVs",
+      "homepage": "https://www.fortiguard.com/psirt",
+      "url": "https://www.fortiguard.com/rss/ir.xml"
+    },
+    {
       "id": "claroty-team82",
       "name": "Claroty Team82",
       "type": "rss",
@@ -41,6 +87,16 @@
       "pillar": "Threat Research Labs",
       "homepage": "https://claroty.com/team82/disclosure-dashboard",
       "url": "https://claroty.com/team82/disclosure-dashboard/feed"
+    },
+    {
+      "id": "kaspersky-ics-cert",
+      "name": "Kaspersky ICS CERT",
+      "type": "rss",
+      "tier": 1,
+      "kind": "advisory",
+      "pillar": "Advisories & KEVs",
+      "homepage": "https://ics-cert.kaspersky.com/",
+      "url": "https://ics-cert.kaspersky.com/feed/"
     },
     {
       "id": "cisa-kev",
@@ -71,16 +127,6 @@
       "pillar": "Dedicated OT Press",
       "homepage": "https://www.securityweek.com/category/ics-ot/",
       "url": "https://www.securityweek.com/category/ics-ot/feed/"
-    },
-    {
-      "id": "kaspersky-ics-cert",
-      "name": "Kaspersky ICS CERT",
-      "type": "rss",
-      "tier": 1,
-      "kind": "story",
-      "pillar": "Threat Research Labs",
-      "homepage": "https://ics-cert.kaspersky.com/",
-      "url": "https://ics-cert.kaspersky.com/feed/"
     },
     {
       "id": "waterfall-security",

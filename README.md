@@ -39,7 +39,7 @@ The laboratory currently hosts three flagship cyber-physical & OT risk platforms
 1. **[⚔️ CUTLASS™](#-cutlass---cyber-unified-threat-level-automated-site-survey)**: Automated ISA/IEC 62443-3-2 & 62443-3-3 risk assessment, Purdue Model zone/conduit partitioning, live Armis telemetry ingestion, multi-hop attack graphs, and supply chain blast radius modeling.
 2. **[🛡️ HALBERD™](#-halberd---happened-before-analytics--logic-baseline-for-edge-response--defense)**: Low-SWaP edge cybersecurity engine running at Purdue Levels 1 & 2, utilizing Lamport Happened-Before causal tracking to intercept unauthorized PLC commands, out-of-sequence logic, and setpoint anomalies without false trips.
 3. **[🧭 SLiCE™](#-slice---structured-likelihood-and-confidence-evaluation)**: Intelligence Community Directive (ICD 203) inspired `L : C : I` OT cybersecurity risk and analytic confidence framework that separates technical risk likelihood from evidentiary certainty, preventing the "low confidence = safe" fallacy across IEC 62443-3-2, NIST SP 800-82, and TSA directives.
-4. **[📡 OT Daily Brief](#-ot-daily-brief---automated-daily-ot-cybersecurity-intelligence)**: Automated 24-source daily OT/ICS news and advisory aggregator (`CISA ICS CSAF`, `CISA KEV`, `CERT@VDE`, `Siemens ProductCERT`, dedicated OT press, and threat labs) featuring an animated Purdue Model conduit map, telemetry charts, and daily GitHub Actions refresh at 7:30 AM CT.
+4. **[📡 OT Daily Brief](#-ot-daily-brief---automated-daily-ot-cybersecurity-intelligence)**: Daily OT/ICS cybersecurity brief built from CISA ICS RSS/CSAF, vendor PSIRT feeds, filtered KEVs, and OT press. The default view is what is new since the previous edition, with a 72-hour threat meter and GitHub Actions refresh by 7:30 AM CT.
 
 ---
 
@@ -124,10 +124,11 @@ Presented at the **AIChE 2026 Spring Meeting & 22nd Global Congress on Process S
 
 ## 📡 OT Daily Brief - Automated Daily OT Cybersecurity Intelligence
 
-Daily automated intelligence dashboard aggregating **24 live-verified OT/ICS cybersecurity sources** including CISA ICS Advisories (CSAF), CISA KEV Catalog, CERT@VDE, Siemens ProductCERT, Industrial Cyber, SecurityWeek ICS/OT, Claroty Team82, Kaspersky ICS CERT, Waterfall Security, and threat research labs.
+Daily OT/ICS brief for the operations team. The collector reads CISA’s official ICS RSS and CSAF files, vendor PSIRT feeds, a filtered KEV slice, and OT news. The page leads with what changed since the previous brief.
 
-- **Animated Briefing Interface**: Radial Threat Condition Gauge, interactive Purdue Model (`L4/5` through `L0`) conduit flow topology, 7-day signal velocity chart, sector exposure bars, and Protocols / MITRE ATT&CK for ICS matrix.
-- **Automated Daily Refresh**: Runs via `.github/workflows/ot-daily-brief.yml` every morning (`12:30 UTC`, ready by 7:30 AM CT year-round), archiving dated snapshots and triggering GitHub Pages deployment.
+- **Daily view**: Five top stories and five priority advisories, each with a short operational takeaway. Older items stay in the archive and search.
+- **Threat meter**: Last 72 hours, with drivers and the change from yesterday.
+- **Automated Daily Refresh**: Runs via `.github/workflows/ot-daily-brief.yml` at `12:30 UTC` (ready by 7:30 AM CT year-round).
 
 👉 **[Launch OT Daily Brief](https://mthompson6782.github.io/MT-Lab/ot-daily-brief/)** &nbsp;|&nbsp; **[Read Collector Docs](ot-daily-brief/README.md)** &nbsp;|&nbsp; **[Browse Source](ot-daily-brief/)**
 
@@ -175,7 +176,7 @@ Together, **CUTLASS** and **HALBERD** deliver comprehensive defense-in-depth acr
 | **HALBERD Technical Console** | Interactive Happened-Before edge threat simulator | [Open HALBERD UI](https://mthompson6782.github.io/MT-Lab/halberd-demo.html) |
 | **HALBERD Executive Briefing** | C-Suite & leadership narrative with interactive audio | [Open Briefing](https://mthompson6782.github.io/MT-Lab/halberd-executive.html) |
 | **SLiCE Risk & Confidence Console** | Interactive ICD 203 `L:C:I` calculator, 10-bias gate & Decision Matrix | [Open SLiCE UI](https://mthompson6782.github.io/MT-Lab/slice-demo.html) |
-| **OT Daily Brief** | Automated 24-source daily OT/ICS news, CSAF/KEV watchlist & animated Purdue map | [Open Daily Brief](https://mthompson6782.github.io/MT-Lab/ot-daily-brief/) |
+| **OT Daily Brief** | Daily OT/ICS brief with CISA ICS advisories, threat meter, and archive search | [Open Daily Brief](https://mthompson6782.github.io/MT-Lab/ot-daily-brief/) |
 | **SLiCE Methodology Guide** | Full mathematical model, likelihood/confidence/impact tables & safeguards | [Read Spec](slice-ot/docs/METHODOLOGY.md) |
 | **CUTLASS Codebase** | Python backend, models, risk engine, connectors | [Browse Code](cutlass-62443-platform/) |
 | **HALBERD Codebase** | Edge sensor modules, parsers, Lamport logic | [Browse Code](halberd-ot/) |

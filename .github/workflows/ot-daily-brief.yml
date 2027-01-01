@@ -25,9 +25,10 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Run 24-source OT Daily Brief collector
+      - name: Run OT Daily Brief collector
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
         run: python ot-daily-brief/scripts/build_brief.py
 
       - name: Commit updated briefing data
@@ -37,6 +38,7 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add ot-daily-brief/data
             git commit -m "chore(ot-daily-brief): daily refresh $(TZ=America/Chicago date +%Y-%m-%d)"
+            git pull --rebase origin main
             git push
           else
             echo "No data changes to commit."
