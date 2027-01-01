@@ -1,6 +1,6 @@
 @page { margin: 0.6in; }
 body { background: #fff !important; color: #111 !important; }
-.topbar, .section-nav, .search-section, .watch-panel, .site-footer, .drawer-backdrop, .inspector-drawer, .toast, .show-more-wrap, .fold, #health, .skip-link { display: none !important; }
+.topbar, .section-nav, .search-section, .watch-panel, .site-footer, .drawer-backdrop, .inspector-drawer, .toast, .show-more-wrap, .fold, #health, .skip-link, .comic-lightbox, .comic-controls, .comic-archive-toolbar, .comics-grid { display: none !important; }
 .shell { padding: 0; max-width: none; }
 .panel, .lead-feature, .lead-item, .story-card, .adv-card { background: #fff !important; border-color: #ccc !important; box-shadow: none !important; color: #111 !important; }
 .brief-title, .lead-feature-title, .story-title, .section-heading { color: #111 !important; }

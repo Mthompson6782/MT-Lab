@@ -27,6 +27,14 @@ Items are split into core OT, IT/OT boundary, and optional IT.
 python ot-daily-brief/scripts/build_brief.py
 ```
 
+## OT with MT Comics
+
+Includes all 29 web-optimized `OT with MT` comic strips plus the character cast under `ot-daily-brief/comics/`. The daily spotlight rotates deterministically with the brief's edition date, and the full gallery supports search, keyboard navigation, and shareable `#comic=N` links. To regenerate after adding new issues:
+
+```bash
+python ot-daily-brief/scripts/build_comics_manifest.py path/to/raw_comics_folder
+```
+
 Outputs under `ot-daily-brief/data/`:
 
 - `latest.json` / `latest.js` — today’s brief and calendar index

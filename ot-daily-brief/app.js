@@ -688,6 +688,9 @@
     renderAdvisoryTable();
     renderHealth();
     renderWatchlist();
+    window.dispatchEvent(new CustomEvent("otbrief:datechange", {
+      detail: { date: state.selectedDate || (state.activeData && state.activeData.brief_date_ct) || "" }
+    }));
   }
 
   function bindEvents() {

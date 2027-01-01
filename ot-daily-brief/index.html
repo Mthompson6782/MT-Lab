@@ -42,6 +42,7 @@
       <a href="#today">Today</a>
       <a href="#stories">Stories</a>
       <a href="#advisories">Advisories</a>
+      <a href="#comics">OT Comics</a>
       <a href="#archive">Archive</a>
       <a href="#health">Feeds</a>
     </nav>
@@ -188,6 +189,43 @@
       <div id="it-list" class="stream-grid"></div>
     </details>
 
+    <section class="panel comics-section" id="comics" aria-labelledby="comics-heading">
+      <div class="panel-header">
+        <div>
+          <h2 id="comics-heading" class="section-heading">OT with MT Comics</h2>
+          <p class="section-note">Daily comic spotlight synced to the brief date, plus the full searchable archive.</p>
+        </div>
+        <span class="results-count" id="comics-count">0 issues</span>
+      </div>
+
+      <article class="comic-spotlight" id="comic-spotlight" aria-label="Comic of the day">
+        <div class="comic-spotlight-media" id="comic-spotlight-media" role="button" tabindex="0" aria-label="Open comic in full-screen reader">
+          <img id="comic-spot-img" src="" alt="" decoding="async">
+        </div>
+        <div class="comic-spotlight-bar">
+          <div class="comic-spotlight-meta">
+            <span class="comic-spot-kicker" id="comic-spot-kicker">Strip of the day</span>
+            <h3 class="comic-spot-title" id="comic-spot-title">Loading comic...</h3>
+          </div>
+          <div class="comic-controls">
+            <button type="button" class="secondary-btn" id="comic-prev-btn">Prev</button>
+            <button type="button" class="secondary-btn" id="comic-next-btn">Next</button>
+            <button type="button" class="secondary-btn" id="comic-random-btn">Random</button>
+            <button type="button" class="secondary-btn" id="comic-cast-btn">Character cast</button>
+            <button type="button" class="primary-btn" id="comic-zoom-open-btn">Full screen</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="comic-archive-toolbar">
+        <label class="sr-only" for="comic-search-input">Search OT comics</label>
+        <input id="comic-search-input" class="comic-search-input" type="search" placeholder="Search comics by title, topic, or issue number..." autocomplete="off">
+        <span class="results-count" id="comic-filter-count">Showing all</span>
+      </div>
+
+      <div class="comics-grid" id="comics-grid"></div>
+    </section>
+
     <details class="panel fold" id="archive">
       <summary>Archive calendar and telemetry</summary>
       <div class="archive-grid">
@@ -282,8 +320,32 @@
     </div>
   </aside>
 
+  <div class="comic-lightbox hidden" id="comic-lightbox" role="dialog" aria-modal="true" aria-labelledby="comic-lb-title" aria-hidden="true">
+    <div class="comic-lb-backdrop" id="comic-lb-backdrop"></div>
+    <div class="comic-lb-dialog">
+      <div class="comic-lb-header">
+        <div>
+          <span class="comic-lb-kicker" id="comic-lb-kicker">Issue #01 of 29</span>
+          <h2 class="comic-lb-title" id="comic-lb-title">Comic Title</h2>
+        </div>
+        <div class="comic-lb-actions">
+          <button type="button" class="secondary-btn" id="comic-lb-zoom">Zoom</button>
+          <button type="button" class="secondary-btn" id="comic-lb-copy">Copy link</button>
+          <button type="button" class="drawer-close" id="comic-lb-close" aria-label="Close comic reader">Close</button>
+        </div>
+      </div>
+      <div class="comic-lb-stage" id="comic-lb-stage">
+        <button type="button" class="comic-lb-arrow comic-lb-prev" id="comic-lb-prev" aria-label="Previous comic">‹</button>
+        <img id="comic-lb-img" src="" alt="" decoding="async">
+        <button type="button" class="comic-lb-arrow comic-lb-next" id="comic-lb-next" aria-label="Next comic">›</button>
+      </div>
+    </div>
+  </div>
+
   <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
   <script src="data/latest.js"></script>
   <script src="app.js"></script>
+  <script src="comics/comics.js"></script>
+  <script src="comics-ui.js"></script>
 </body>
 </html>
