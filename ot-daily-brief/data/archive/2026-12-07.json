@@ -1,38 +1,38 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "3.0",
   "is_rolling_latest": false,
+  "is_daily_brief": false,
   "brief_date_ct": "2026-12-07",
-  "latest_story_date_ct": "2026-12-07",
-  "generated_at_iso": "2027-01-01T18:41:34Z",
-  "generated_at_ct": "Jan 1, 2027 12:41 CST",
-  "timezone": "America/Chicago (CST)",
+  "generated_at_iso": "2027-01-01T22:22:34Z",
+  "generated_at_ct": "Jan 1, 2027 4:22 PM CST",
   "threat_level": "GUARDED",
-  "threat_index": 22,
-  "headline": "Dec 7, 2026 archive: 1 OT/ICS news stories and 1 advisories (0 KEV matches).",
+  "threat_index": 16,
+  "threat_delta": null,
+  "threat_drivers": [],
+  "headline": "Dec 7, 2026: 1 story and 4 advisories.",
+  "summary": "NSA Says Move to Post-Quantum Cryptography Now. Here’s What That Means for OT",
   "takeaways": [
-    "Top headline: NSA Says Move to Post-Quantum Cryptography Now. Here’s What That Means for OT (Nozomi Networks).",
-    "Primary sector focus: Cross-Sector OT. Primary Purdue zone: L1.",
-    "Key vendors mentioned: Nozomi Networks."
+    "NSA Says Move to Post-Quantum Cryptography Now. Here’s What That Means for OT — "
   ],
   "stats": {
-    "total_signals": 2,
+    "total_signals": 5,
     "story_count": 1,
-    "advisories_count": 1,
-    "kev_count": 0,
-    "critical_count": 0,
-    "high_count": 0,
-    "sources_online": 27,
-    "sources_total": 27,
-    "unique_cves": 0
+    "advisories_count": 4,
+    "kev_count": 1,
+    "critical_count": 1,
+    "high_count": 1,
+    "sources_online": 28,
+    "sources_total": 31,
+    "unique_cves": 14
   },
   "velocity_14d": [
     {
       "date": "2026-11-24",
       "label": "Nov 24",
-      "stories": 3,
-      "advisories": 0,
-      "total": 3,
-      "critical_high": 1
+      "stories": 0,
+      "advisories": 6,
+      "total": 6,
+      "critical_high": 3
     },
     {
       "date": "2026-11-25",
@@ -85,10 +85,10 @@
     {
       "date": "2026-12-01",
       "label": "Dec 1",
-      "stories": 2,
-      "advisories": 5,
-      "total": 7,
-      "critical_high": 0
+      "stories": 1,
+      "advisories": 8,
+      "total": 9,
+      "critical_high": 2
     },
     {
       "date": "2026-12-02",
@@ -134,86 +134,62 @@
       "date": "2026-12-07",
       "label": "Dec 7",
       "stories": 1,
-      "advisories": 1,
-      "total": 2,
-      "critical_high": 0
+      "advisories": 4,
+      "total": 5,
+      "critical_high": 2
     }
-  ],
-  "purdue_counts": [
-    {
-      "level": "L4/5",
-      "count": 0,
-      "critical": 0,
-      "high": 0
-    },
-    {
-      "level": "L3.5",
-      "count": 0,
-      "critical": 0,
-      "high": 0
-    },
-    {
-      "level": "L3",
-      "count": 0,
-      "critical": 0,
-      "high": 0
-    },
-    {
-      "level": "L2",
-      "count": 1,
-      "critical": 0,
-      "high": 0
-    },
-    {
-      "level": "L1",
-      "count": 2,
-      "critical": 0,
-      "high": 0
-    },
-    {
-      "level": "L0",
-      "count": 0,
-      "critical": 0,
-      "high": 0
-    }
-  ],
-  "sector_counts": [
-    {
-      "name": "Cross-Sector OT",
-      "count": 1
-    },
-    {
-      "name": "Manufacturing",
-      "count": 1
-    }
-  ],
-  "protocol_counts": [
-    {
-      "name": "OPC UA",
-      "count": 1
-    }
-  ],
-  "mitre_counts": [],
-  "category_counts": {
-    "research": 1,
-    "advisories": 1
-  },
-  "vendors": [
-    "Nozomi Networks"
   ],
   "source_health": [
     {
-      "id": "cert-vde",
-      "name": "CERT@VDE",
+      "id": "claroty-team82",
+      "name": "Claroty Team82",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://claroty.com/team82/disclosure-dashboard",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 77,
+      "error": "",
+      "newest_item_iso": "2026-03-12T13:38:00Z",
+      "newest_item_ct": "Mar 12, 2026",
+      "stale": true,
+      "required": false
+    },
+    {
+      "id": "paloalto-psirt",
+      "name": "Palo Alto Networks PSIRT",
       "pillar": "Advisories & KEVs",
       "tier": 1,
       "kind": "advisory",
-      "homepage": "https://certvde.com/en/advisories/",
+      "homepage": "https://security.paloaltonetworks.com/",
       "status": "ok",
-      "raw_count": 30,
-      "ot_count": 30,
-      "latency_ms": 3305,
-      "error": ""
+      "raw_count": 25,
+      "ot_count": 14,
+      "latency_ms": 250,
+      "error": "",
+      "newest_item_iso": "2026-12-24T10:14:00Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "siemens-productcert",
+      "name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://cert-portal.siemens.com/",
+      "status": "ok",
+      "raw_count": 18,
+      "ot_count": 18,
+      "latency_ms": 430,
+      "error": "",
+      "newest_item_iso": "2027-01-01T00:00:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "cisa-kev",
@@ -225,47 +201,46 @@
       "status": "ok",
       "raw_count": 20,
       "ot_count": 20,
-      "latency_ms": 3084,
-      "error": ""
+      "latency_ms": 293,
+      "error": "",
+      "newest_item_iso": "2026-12-30T18:00:00Z",
+      "newest_item_ct": "Dec 30, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "siemens-productcert",
-      "name": "Siemens ProductCERT",
+      "id": "fortinet-psirt",
+      "name": "Fortinet PSIRT",
       "pillar": "Advisories & KEVs",
       "tier": 1,
       "kind": "advisory",
-      "homepage": "https://cert-portal.siemens.com/",
+      "homepage": "https://www.fortiguard.com/psirt",
       "status": "ok",
-      "raw_count": 15,
-      "ot_count": 15,
-      "latency_ms": 4094,
-      "error": ""
+      "raw_count": 30,
+      "ot_count": 4,
+      "latency_ms": 565,
+      "error": "",
+      "newest_item_iso": "2026-12-14T07:00:00Z",
+      "newest_item_ct": "Dec 14, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "securityweek-ics",
-      "name": "SecurityWeek ICS/OT",
-      "pillar": "Dedicated OT Press",
+      "id": "cisco-psirt",
+      "name": "Cisco PSIRT",
+      "pillar": "Advisories & KEVs",
       "tier": 1,
-      "kind": "story",
-      "homepage": "https://www.securityweek.com/category/ics-ot/",
+      "kind": "advisory",
+      "homepage": "https://sec.cloudapps.cisco.com/security/center/publicationListing.x",
       "status": "ok",
-      "raw_count": 10,
-      "ot_count": 10,
-      "latency_ms": 1450,
-      "error": ""
-    },
-    {
-      "id": "industrial-cyber",
-      "name": "Industrial Cyber",
-      "pillar": "Dedicated OT Press",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://industrialcyber.co/",
-      "status": "ok",
-      "raw_count": 9,
-      "ot_count": 9,
-      "latency_ms": 3136,
-      "error": ""
+      "raw_count": 30,
+      "ot_count": 3,
+      "latency_ms": 607,
+      "error": "",
+      "newest_item_iso": "2026-12-21T21:31:42Z",
+      "newest_item_ct": "Dec 21, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "waterfall-security",
@@ -277,216 +252,29 @@
       "status": "ok",
       "raw_count": 10,
       "ot_count": 8,
-      "latency_ms": 1904,
-      "error": ""
+      "latency_ms": 132,
+      "error": "",
+      "newest_item_iso": "2026-12-24T09:12:22Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "ot-labs-watch",
-      "name": "OT Research Labs Watch",
-      "pillar": "Threat Research Labs",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://www.dragos.com/blog/",
-      "status": "ok",
-      "raw_count": 7,
-      "ot_count": 7,
-      "latency_ms": 633,
-      "error": ""
-    },
-    {
-      "id": "kaspersky-ics-cert",
-      "name": "Kaspersky ICS CERT",
-      "pillar": "Threat Research Labs",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://ics-cert.kaspersky.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 6,
-      "latency_ms": 2881,
-      "error": ""
-    },
-    {
-      "id": "cisa-ics-csaf",
-      "name": "CISA ICS Advisories (CSAF)",
+      "id": "cisa-ics-medical",
+      "name": "CISA ICS Medical Advisories",
       "pillar": "Advisories & KEVs",
       "tier": 1,
       "kind": "advisory",
-      "homepage": "https://www.cisa.gov/news-events/cybersecurity-advisories?f%5B0%5D=advisory_type%3A95",
+      "homepage": "https://www.cisa.gov/news-events/ics-medical-advisories",
       "status": "ok",
-      "raw_count": 5,
-      "ot_count": 5,
-      "latency_ms": 2066,
-      "error": ""
-    },
-    {
-      "id": "dale-peterson",
-      "name": "Dale Peterson (ICS Catalyst)",
-      "pillar": "Standards & Practitioners",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://dale-peterson.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 5,
-      "latency_ms": 1897,
-      "error": ""
-    },
-    {
-      "id": "ot-policy-wire",
-      "name": "OT Cyber Policy & Incidents Wire",
-      "pillar": "Standards & Practitioners",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://news.google.com/",
-      "status": "ok",
-      "raw_count": 8,
-      "ot_count": 4,
-      "latency_ms": 461,
-      "error": ""
-    },
-    {
-      "id": "dark-reading",
-      "name": "Dark Reading",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.darkreading.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 3,
-      "latency_ms": 1375,
-      "error": ""
-    },
-    {
-      "id": "bleepingcomputer-ot",
-      "name": "BleepingComputer OT & Infra",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.bleepingcomputer.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 2,
-      "latency_ms": 718,
-      "error": ""
-    },
-    {
-      "id": "cyberscoop",
-      "name": "CyberScoop",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://cyberscoop.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 1,
-      "latency_ms": 615,
-      "error": ""
-    },
-    {
-      "id": "cybersecurity-dive",
-      "name": "Cybersecurity Dive",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.cybersecuritydive.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 1,
-      "latency_ms": 388,
-      "error": ""
-    },
-    {
-      "id": "google-threat-intel",
-      "name": "Google Threat Intel (Mandiant)",
-      "pillar": "Threat Research Labs",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://cloud.google.com/blog/topics/threat-intelligence",
-      "status": "ok",
-      "raw_count": 20,
-      "ot_count": 1,
-      "latency_ms": 2824,
-      "error": ""
-    },
-    {
-      "id": "help-net-security",
-      "name": "Help Net Security",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.helpnetsecurity.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 1,
-      "latency_ms": 535,
-      "error": ""
-    },
-    {
-      "id": "cisco-talos",
-      "name": "Cisco Talos",
-      "pillar": "Threat Research Labs",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://blog.talosintelligence.com/",
-      "status": "ok",
-      "raw_count": 15,
-      "ot_count": 0,
-      "latency_ms": 1878,
-      "error": ""
-    },
-    {
-      "id": "claroty-team82",
-      "name": "Claroty Team82",
-      "pillar": "Threat Research Labs",
-      "tier": 1,
-      "kind": "advisory",
-      "homepage": "https://claroty.com/team82/disclosure-dashboard",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 0,
-      "latency_ms": 1411,
-      "error": ""
-    },
-    {
-      "id": "infosecurity-mag",
-      "name": "Infosecurity Magazine",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.infosecurity-magazine.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 0,
-      "latency_ms": 1213,
-      "error": ""
-    },
-    {
-      "id": "microsoft-security",
-      "name": "Microsoft Security Blog",
-      "pillar": "Threat Research Labs",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.microsoft.com/en-us/security/blog/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 0,
-      "latency_ms": 2013,
-      "error": ""
-    },
-    {
-      "id": "nist-cyber-insights",
-      "name": "NIST Cybersecurity Insights",
-      "pillar": "Standards & Practitioners",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.nist.gov/blogs/cybersecurity-insights",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 0,
-      "latency_ms": 551,
-      "error": ""
+      "raw_count": 6,
+      "ot_count": 6,
+      "latency_ms": 885,
+      "error": "",
+      "newest_item_iso": "2026-12-17T22:00:00Z",
+      "newest_item_ct": "Dec 17, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "palo-alto-unit42",
@@ -498,34 +286,46 @@
       "status": "ok",
       "raw_count": 15,
       "ot_count": 0,
-      "latency_ms": 547,
-      "error": ""
+      "latency_ms": 95,
+      "error": "",
+      "newest_item_iso": "2026-12-31T15:00:31Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "sans-isc",
-      "name": "SANS Internet Storm Center",
+      "id": "dale-peterson",
+      "name": "Dale Peterson (ICS Catalyst)",
       "pillar": "Standards & Practitioners",
-      "tier": 2,
+      "tier": 1,
       "kind": "story",
-      "homepage": "https://isc.sans.edu/",
+      "homepage": "https://dale-peterson.com/",
       "status": "ok",
       "raw_count": 10,
-      "ot_count": 0,
-      "latency_ms": 546,
-      "error": ""
+      "ot_count": 3,
+      "latency_ms": 413,
+      "error": "",
+      "newest_item_iso": "2026-12-16T04:20:11Z",
+      "newest_item_ct": "Dec 15, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "the-hacker-news",
-      "name": "The Hacker News",
-      "pillar": "Critical Infra News",
+      "id": "cisco-talos",
+      "name": "Cisco Talos",
+      "pillar": "Threat Research Labs",
       "tier": 2,
       "kind": "story",
-      "homepage": "https://thehackernews.com/",
+      "homepage": "https://blog.talosintelligence.com/",
       "status": "ok",
-      "raw_count": 30,
+      "raw_count": 15,
       "ot_count": 0,
-      "latency_ms": 731,
-      "error": ""
+      "latency_ms": 143,
+      "error": "",
+      "newest_item_iso": "2026-12-17T19:00:00Z",
+      "newest_item_ct": "Dec 17, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "the-record",
@@ -537,8 +337,148 @@
       "status": "ok",
       "raw_count": 5,
       "ot_count": 0,
-      "latency_ms": 279,
-      "error": ""
+      "latency_ms": 96,
+      "error": "",
+      "newest_item_iso": "2026-12-31T14:37:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "kaspersky-ics-cert",
+      "name": "Kaspersky ICS CERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://ics-cert.kaspersky.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 4,
+      "latency_ms": 1173,
+      "error": "",
+      "newest_item_iso": "2026-12-28T09:38:05Z",
+      "newest_item_ct": "Dec 28, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "help-net-security",
+      "name": "Help Net Security",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.helpnetsecurity.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 48,
+      "error": "",
+      "newest_item_iso": "2026-12-31T06:00:49Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cybersecurity-dive",
+      "name": "Cybersecurity Dive",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.cybersecuritydive.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 2,
+      "latency_ms": 104,
+      "error": "",
+      "newest_item_iso": "2026-12-31T13:27:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "infosecurity-mag",
+      "name": "Infosecurity Magazine",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.infosecurity-magazine.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 2,
+      "latency_ms": 199,
+      "error": "",
+      "newest_item_iso": "2026-12-24T11:15:00Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cyberscoop",
+      "name": "CyberScoop",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://cyberscoop.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 2,
+      "latency_ms": 38,
+      "error": "",
+      "newest_item_iso": "2026-12-31T18:34:16Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cert-vde",
+      "name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://certvde.com/en/advisories/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 30,
+      "latency_ms": 1636,
+      "error": "",
+      "newest_item_iso": "2026-12-10T11:00:00Z",
+      "newest_item_ct": "Dec 10, 2026",
+      "stale": true,
+      "required": false
+    },
+    {
+      "id": "the-hacker-news",
+      "name": "The Hacker News",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://thehackernews.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 2,
+      "latency_ms": 160,
+      "error": "",
+      "newest_item_iso": "2027-01-01T11:30:00Z",
+      "newest_item_ct": "Jan 1, 2027",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "nist-cyber-insights",
+      "name": "NIST Cybersecurity Insights",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.nist.gov/blogs/cybersecurity-insights",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 119,
+      "error": "",
+      "newest_item_iso": "2026-12-09T12:00:00Z",
+      "newest_item_ct": "Dec 9, 2026",
+      "stale": true,
+      "required": false
     },
     {
       "id": "utility-dive",
@@ -550,8 +490,182 @@
       "status": "ok",
       "raw_count": 10,
       "ot_count": 0,
-      "latency_ms": 346,
-      "error": ""
+      "latency_ms": 95,
+      "error": "",
+      "newest_item_iso": "2026-12-24T14:52:44Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "industrial-cyber",
+      "name": "Industrial Cyber",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://industrialcyber.co/",
+      "status": "ok",
+      "raw_count": 9,
+      "ot_count": 8,
+      "latency_ms": 1474,
+      "error": "",
+      "newest_item_iso": "2026-12-21T08:17:02Z",
+      "newest_item_ct": "Dec 21, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "sans-isc",
+      "name": "SANS Internet Storm Center",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://isc.sans.edu/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 0,
+      "latency_ms": 270,
+      "error": "",
+      "newest_item_iso": "2027-01-01T13:20:57Z",
+      "newest_item_ct": "Jan 1, 2027",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cisa-ics-rss",
+      "name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://www.cisa.gov/news-events/ics-advisories",
+      "status": "ok",
+      "raw_count": 70,
+      "ot_count": 70,
+      "latency_ms": 2049,
+      "error": "",
+      "newest_item_iso": "2026-12-23T18:18:00Z",
+      "newest_item_ct": "Dec 23, 2026",
+      "stale": false,
+      "required": true
+    },
+    {
+      "id": "google-threat-intel",
+      "name": "Google Threat Intel (Mandiant)",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://cloud.google.com/blog/topics/threat-intelligence",
+      "status": "ok",
+      "raw_count": 20,
+      "ot_count": 0,
+      "latency_ms": 1511,
+      "error": "",
+      "newest_item_iso": "2026-12-10T10:00:00Z",
+      "newest_item_ct": "Dec 10, 2026",
+      "stale": true,
+      "required": false
+    },
+    {
+      "id": "microsoft-security",
+      "name": "Microsoft Security Blog",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.microsoft.com/en-us/security/blog/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 2085,
+      "error": "",
+      "newest_item_iso": "2026-12-31T20:00:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "dark-reading",
+      "name": "Dark Reading",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.darkreading.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 2,
+      "latency_ms": 1940,
+      "error": "",
+      "newest_item_iso": "2027-02-09T16:00:00Z",
+      "newest_item_ct": "Feb 9, 2027",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "securityweek-ics",
+      "name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://www.securityweek.com/category/ics-ot/",
+      "status": "error",
+      "raw_count": 0,
+      "ot_count": 0,
+      "latency_ms": 3282,
+      "error": "HTTP Error 403: Forbidden",
+      "newest_item_iso": "",
+      "newest_item_ct": "",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "ot-labs-watch",
+      "name": "OT Research Labs Watch",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://www.dragos.com/blog/",
+      "status": "error",
+      "raw_count": 0,
+      "ot_count": 0,
+      "latency_ms": 26461,
+      "error": "HTTP Error 503: Service Unavailable",
+      "newest_item_iso": "",
+      "newest_item_ct": "",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "ot-policy-wire",
+      "name": "OT Cyber Policy & Incidents Wire",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://news.google.com/",
+      "status": "ok",
+      "raw_count": 9,
+      "ot_count": 3,
+      "latency_ms": 9536,
+      "error": "",
+      "newest_item_iso": "2026-12-31T08:35:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "bleepingcomputer-ot",
+      "name": "BleepingComputer OT & Infra",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.bleepingcomputer.com/",
+      "status": "error",
+      "raw_count": 0,
+      "ot_count": 0,
+      "latency_ms": 26089,
+      "error": "HTTP Error 503: Service Unavailable",
+      "newest_item_iso": "",
+      "newest_item_ct": "",
+      "stale": false,
+      "required": false
     }
   ],
   "stories": [
@@ -589,14 +703,160 @@
         "Cross-Sector OT"
       ],
       "purdue_levels": [
-        "L1",
-        "L2"
+        "Unknown"
       ],
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": "",
+      "mitre_inferred": false,
+      "purdue_inferred": true
     }
   ],
   "advisories": [
+    {
+      "id": "f3834ae747d9",
+      "kind": "advisory",
+      "title": "SSA-104023: Multiple Vulnerabilities in Palo Alto Networks PAN-OS on RUGGEDCOM APE1808 Devices",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-104023.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "A cross-site scripting (XSS) vulnerability in Palo Alto Networks PAN-OS® software enables a malicious authenticated administrator to store a JavaScript payload using the web interface. This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series). A privilege escalation vulnerability in Palo Alto Networks PAN-OS® software allows an...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T00:00:00Z",
+      "published_ct": "Dec 7, 2026 6:00 PM CST",
+      "published_ct_short": "Dec 7, 6:00 PM CST",
+      "published_date_ct": "2026-12-07",
+      "published_date_label": "Jul 13, 2026",
+      "first_published_iso": "2026-07-14T00:00:00Z",
+      "first_published_ct": "Jul 13, 2026",
+      "updated_iso": "2026-12-08T00:00:00Z",
+      "updated_ct": "Dec 7, 2026",
+      "age_hours": 598.4,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 80,
+      "advisory_id": "SSA-104023",
+      "cves": [
+        "CVE-2026-0266",
+        "CVE-2026-0272",
+        "CVE-2026-0273",
+        "CVE-2026-0279",
+        "CVE-2026-0280",
+        "CVE-2026-0281",
+        "CVE-2026-0282",
+        "CVE-2026-0283"
+      ],
+      "cvss": 10.0,
+      "epss": 0.0129,
+      "epss_percentile": 0.7197,
+      "is_kev": true,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens",
+        "Palo Alto"
+      ],
+      "products": [
+        "RUGGEDCOM APE1808",
+        "RUGGEDCOM APE1808 with Palo Alto Networks Virtual NGFW",
+        "RUGGEDCOM APE1808 with Palo Alto Networks Virtual NGFW with GlobalProtect gateway enabled",
+        "RUGGEDCOM APE1808 with Palo Alto Networks Virtual NGFW and with SCTP enabled or DNS proxy object configured and enabled or OSPFv3 routing on an IPv6 interface enabled",
+        "RUGGEDCOM APE1808 with Palo Alto Networks Virtual NGFW with GlobalProtect gateway configured with authentication profile that utilizes a RADIUS provider and issues a supported authentication challenge",
+        "RUGGEDCOM APE1808 with Palo Alto Networks Virtual NGFW with 3rd party VPN clients enabled with the Global Protect Gateway or Portal"
+      ],
+      "fixed_versions": [
+        "Contact customer support to receive patch and update information",
+        "The following measure can be configured using a Web Application Firewall (WAF) or a reverse proxy: Disable HTTP/2 on affected listeners."
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [
+        "Privilege Escalation"
+      ],
+      "mitre_inferred": true,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Confirm whether this product is in our estate and remediate or isolate it before the KEV due date.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "a125141adc5a",
+      "kind": "advisory",
+      "title": "SSA-143746: Multiple Vulnerabilities in Polarion Before V2512",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-143746.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Affected application is vulnerable to denial of service attack. An unauthenticated attacker could cause the ZooKeeper coordination process to exceed it's maximum buffer limit, and consequently fail the application. Affected application is vulnerable to server side request forgery attack. This could allow an authenticated attacker to execute arbitrary code on the server.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T00:00:00Z",
+      "published_ct": "Dec 7, 2026 6:00 PM CST",
+      "published_ct_short": "Dec 7, 6:00 PM CST",
+      "published_date_ct": "2026-12-07",
+      "published_date_label": "Dec 7, 2026",
+      "first_published_iso": "2026-12-08T00:00:00Z",
+      "first_published_ct": "Dec 7, 2026",
+      "updated_iso": "2026-12-08T00:00:00Z",
+      "updated_ct": "Dec 7, 2026",
+      "age_hours": 598.4,
+      "category": "advisories",
+      "severity": "high",
+      "score": 51,
+      "advisory_id": "SSA-143746",
+      "cves": [
+        "CVE-2026-33859",
+        "CVE-2026-33860",
+        "CVE-2026-33861",
+        "CVE-2026-103861",
+        "CVE-2026-103862"
+      ],
+      "cvss": 8.8,
+      "epss": 0.0111,
+      "epss_percentile": 0.6786,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "Polarion V2506",
+        "Polarion V2506 < V2506.2610",
+        "Polarion V2506 < V2506.2512"
+      ],
+      "fixed_versions": [
+        "Update to V2506.2512 or later version",
+        "Update to V2506.2610 or later version"
+      ],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [
+        "Execution"
+      ],
+      "mitre_inferred": true,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2027-01-01"
+    },
     {
       "id": "53022d587394",
       "kind": "advisory",
@@ -610,31 +870,484 @@
       "summary": "[VDE-2026-193] The affected products belong to the Controller family and contain a vulnerability in the OPC UA PubSub communication mapping to the API for symmetric encryption. To enable this functionality, the PLC application is configured using PLC Designer. During this process, the connection to the SKS server is configured via parameters. Afterward, an external tool - such as UA Expert - is used to configure the connections, the...",
       "read_minutes": 3,
       "published_iso": "2026-12-07T07:30:00Z",
-      "published_ct": "Dec 7, 2026 1:30 CST",
-      "published_ct_short": "Dec 7, 1:30 CST",
+      "published_ct": "Dec 7, 2026 1:30 AM CST",
+      "published_ct_short": "Dec 7, 1:30 AM CST",
       "published_date_ct": "2026-12-07",
-      "age_hours": 611.2,
+      "published_date_label": "Dec 7, 2026",
+      "first_published_iso": "2026-12-07T07:30:00Z",
+      "first_published_ct": "Dec 7, 2026",
+      "updated_iso": "2026-12-07T07:30:00Z",
+      "updated_ct": "Dec 7, 2026",
+      "age_hours": 614.9,
       "category": "advisories",
       "severity": "elevated",
-      "score": 72,
+      "score": 45,
       "advisory_id": "VDE-2026-193",
+      "cves": [],
+      "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "products": [],
+      "fixed_versions": [],
+      "advisory_status": "new",
+      "protocols": [
+        "OPC UA"
+      ],
+      "sectors": [],
+      "purdue_levels": [
+        "L1"
+      ],
+      "purdue_inferred": false,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2026-12-07"
+    },
+    {
+      "id": "9c333311db0a",
+      "kind": "advisory",
+      "title": "SSA-008010: Improper Checksum Verification Vulnerability in debsbom before V0.11.0",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-008010.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Affected versions of debsbom do not properly verify the integrity of downloaded source files. This could allow an attacker who can manipulate downloaded file contents to cause debsbom to save modified source files and incorrectly report them as successfully verified.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T00:00:00Z",
+      "published_ct": "Dec 7, 2026 6:00 PM CST",
+      "published_ct_short": "Dec 7, 6:00 PM CST",
+      "published_date_ct": "2026-12-07",
+      "published_date_label": "Dec 7, 2026",
+      "first_published_iso": "2026-12-08T00:00:00Z",
+      "first_published_ct": "Dec 7, 2026",
+      "updated_iso": "2026-12-08T00:00:00Z",
+      "updated_ct": "Dec 7, 2026",
+      "age_hours": 598.4,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 40,
+      "advisory_id": "SSA-008010",
+      "cves": [
+        "CVE-2026-137897"
+      ],
+      "cvss": 3.1,
+      "epss": 0.0022,
+      "epss_percentile": 0.1231,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "debsbom",
+        "debsbom < V0.11.0"
+      ],
+      "fixed_versions": [
+        "Update to V0.11.0 or later version"
+      ],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2027-01-01"
+    }
+  ],
+  "top_stories": [
+    {
+      "id": "c715182a901d",
+      "kind": "story",
+      "title": "NSA Says Move to Post-Quantum Cryptography Now. Here’s What That Means for OT",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUxGMWVCeU5waXlDYTNTdTAyWHU3aGIwZ0xLUnNqRVpTREFzSTNDLTlXOEQxVFFzb1M0bEZWZ0FOMkhrdXRjZ2hBMkNKZDFxVkRlOWpEZTViN3c0Um1ZZUxxN0ZTb0t3a0libi1FYThsQ2I3Z3FQY0NHRUxzQ1lJc204Szd1YmhaRFBqSm14OUpPQnc3eGxmSExhV1BNNjh1NkVJRXQ2ZWNOblFVanJ3aw?oc=5",
+      "source": "Nozomi Networks",
+      "source_id": "ot-labs-watch",
+      "feed_name": "OT Research Labs Watch",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "Reported by Nozomi Networks. Open the article for full coverage.",
+      "read_minutes": 1,
+      "published_iso": "2026-12-07T08:00:00Z",
+      "published_ct": "Dec 7, 2026 2:00 CST",
+      "published_ct_short": "Dec 7, 2:00 CST",
+      "published_date_ct": "2026-12-07",
+      "age_hours": 610.7,
+      "category": "research",
+      "severity": "elevated",
+      "score": 65,
+      "advisory_id": "",
       "cves": [],
       "cvss": null,
       "is_kev": false,
       "kev_due": "",
       "kev_ransomware": "",
+      "vendors": [
+        "Nozomi Networks"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": "",
+      "mitre_inferred": false,
+      "purdue_inferred": true
+    }
+  ],
+  "priority_advisories": [
+    {
+      "id": "f3834ae747d9",
+      "kind": "advisory",
+      "title": "SSA-104023: Multiple Vulnerabilities in Palo Alto Networks PAN-OS on RUGGEDCOM APE1808 Devices",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-104023.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "A cross-site scripting (XSS) vulnerability in Palo Alto Networks PAN-OS® software enables a malicious authenticated administrator to store a JavaScript payload using the web interface. This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series). A privilege escalation vulnerability in Palo Alto Networks PAN-OS® software allows an...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T00:00:00Z",
+      "published_ct": "Dec 7, 2026 6:00 PM CST",
+      "published_ct_short": "Dec 7, 6:00 PM CST",
+      "published_date_ct": "2026-12-07",
+      "published_date_label": "Jul 13, 2026",
+      "first_published_iso": "2026-07-14T00:00:00Z",
+      "first_published_ct": "Jul 13, 2026",
+      "updated_iso": "2026-12-08T00:00:00Z",
+      "updated_ct": "Dec 7, 2026",
+      "age_hours": 598.4,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 80,
+      "advisory_id": "SSA-104023",
+      "cves": [
+        "CVE-2026-0266",
+        "CVE-2026-0272",
+        "CVE-2026-0273",
+        "CVE-2026-0279",
+        "CVE-2026-0280",
+        "CVE-2026-0281",
+        "CVE-2026-0282",
+        "CVE-2026-0283"
+      ],
+      "cvss": 10.0,
+      "epss": 0.0129,
+      "epss_percentile": 0.7197,
+      "is_kev": true,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens",
+        "Palo Alto"
+      ],
+      "products": [
+        "RUGGEDCOM APE1808",
+        "RUGGEDCOM APE1808 with Palo Alto Networks Virtual NGFW",
+        "RUGGEDCOM APE1808 with Palo Alto Networks Virtual NGFW with GlobalProtect gateway enabled",
+        "RUGGEDCOM APE1808 with Palo Alto Networks Virtual NGFW and with SCTP enabled or DNS proxy object configured and enabled or OSPFv3 routing on an IPv6 interface enabled",
+        "RUGGEDCOM APE1808 with Palo Alto Networks Virtual NGFW with GlobalProtect gateway configured with authentication profile that utilizes a RADIUS provider and issues a supported authentication challenge",
+        "RUGGEDCOM APE1808 with Palo Alto Networks Virtual NGFW with 3rd party VPN clients enabled with the Global Protect Gateway or Portal"
+      ],
+      "fixed_versions": [
+        "Contact customer support to receive patch and update information",
+        "The following measure can be configured using a Web Application Firewall (WAF) or a reverse proxy: Disable HTTP/2 on affected listeners."
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [
+        "Privilege Escalation"
+      ],
+      "mitre_inferred": true,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Confirm whether this product is in our estate and remediate or isolate it before the KEV due date.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "a125141adc5a",
+      "kind": "advisory",
+      "title": "SSA-143746: Multiple Vulnerabilities in Polarion Before V2512",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-143746.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Affected application is vulnerable to denial of service attack. An unauthenticated attacker could cause the ZooKeeper coordination process to exceed it's maximum buffer limit, and consequently fail the application. Affected application is vulnerable to server side request forgery attack. This could allow an authenticated attacker to execute arbitrary code on the server.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T00:00:00Z",
+      "published_ct": "Dec 7, 2026 6:00 PM CST",
+      "published_ct_short": "Dec 7, 6:00 PM CST",
+      "published_date_ct": "2026-12-07",
+      "published_date_label": "Dec 7, 2026",
+      "first_published_iso": "2026-12-08T00:00:00Z",
+      "first_published_ct": "Dec 7, 2026",
+      "updated_iso": "2026-12-08T00:00:00Z",
+      "updated_ct": "Dec 7, 2026",
+      "age_hours": 598.4,
+      "category": "advisories",
+      "severity": "high",
+      "score": 51,
+      "advisory_id": "SSA-143746",
+      "cves": [
+        "CVE-2026-33859",
+        "CVE-2026-33860",
+        "CVE-2026-33861",
+        "CVE-2026-103861",
+        "CVE-2026-103862"
+      ],
+      "cvss": 8.8,
+      "epss": 0.0111,
+      "epss_percentile": 0.6786,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "Polarion V2506",
+        "Polarion V2506 < V2506.2610",
+        "Polarion V2506 < V2506.2512"
+      ],
+      "fixed_versions": [
+        "Update to V2506.2512 or later version",
+        "Update to V2506.2610 or later version"
+      ],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [
+        "Execution"
+      ],
+      "mitre_inferred": true,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "53022d587394",
+      "kind": "advisory",
+      "title": "Lenze: Controller with vulnerability in encrypted OPC UA PubSub in Combination with SKS Server",
+      "url": "https://certvde.com/en/advisories/VDE-2026-193/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-193] The affected products belong to the Controller family and contain a vulnerability in the OPC UA PubSub communication mapping to the API for symmetric encryption. To enable this functionality, the PLC application is configured using PLC Designer. During this process, the connection to the SKS server is configured via parameters. Afterward, an external tool - such as UA Expert - is used to configure the connections, the...",
+      "read_minutes": 3,
+      "published_iso": "2026-12-07T07:30:00Z",
+      "published_ct": "Dec 7, 2026 1:30 AM CST",
+      "published_ct_short": "Dec 7, 1:30 AM CST",
+      "published_date_ct": "2026-12-07",
+      "published_date_label": "Dec 7, 2026",
+      "first_published_iso": "2026-12-07T07:30:00Z",
+      "first_published_ct": "Dec 7, 2026",
+      "updated_iso": "2026-12-07T07:30:00Z",
+      "updated_ct": "Dec 7, 2026",
+      "age_hours": 614.9,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 45,
+      "advisory_id": "VDE-2026-193",
+      "cves": [],
+      "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
       "vendors": [],
+      "products": [],
+      "fixed_versions": [],
+      "advisory_status": "new",
       "protocols": [
         "OPC UA"
       ],
-      "sectors": [
-        "Manufacturing"
-      ],
+      "sectors": [],
       "purdue_levels": [
         "L1"
       ],
+      "purdue_inferred": false,
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2026-12-07"
+    },
+    {
+      "id": "9c333311db0a",
+      "kind": "advisory",
+      "title": "SSA-008010: Improper Checksum Verification Vulnerability in debsbom before V0.11.0",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-008010.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Affected versions of debsbom do not properly verify the integrity of downloaded source files. This could allow an attacker who can manipulate downloaded file contents to cause debsbom to save modified source files and incorrectly report them as successfully verified.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T00:00:00Z",
+      "published_ct": "Dec 7, 2026 6:00 PM CST",
+      "published_ct_short": "Dec 7, 6:00 PM CST",
+      "published_date_ct": "2026-12-07",
+      "published_date_label": "Dec 7, 2026",
+      "first_published_iso": "2026-12-08T00:00:00Z",
+      "first_published_ct": "Dec 7, 2026",
+      "updated_iso": "2026-12-08T00:00:00Z",
+      "updated_ct": "Dec 7, 2026",
+      "age_hours": 598.4,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 40,
+      "advisory_id": "SSA-008010",
+      "cves": [
+        "CVE-2026-137897"
+      ],
+      "cvss": 3.1,
+      "epss": 0.0022,
+      "epss_percentile": 0.1231,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "debsbom",
+        "debsbom < V0.11.0"
+      ],
+      "fixed_versions": [
+        "Update to V0.11.0 or later version"
+      ],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2027-01-01"
     }
+  ],
+  "it_items": [],
+  "purdue_counts": [
+    {
+      "level": "L4/5",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L3.5",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L3",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L2",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L1",
+      "count": 1,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L0",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "Unknown",
+      "count": 4,
+      "critical": 1,
+      "high": 1
+    }
+  ],
+  "sector_counts": [
+    {
+      "name": "Cross-Sector OT",
+      "count": 1
+    }
+  ],
+  "protocol_counts": [
+    {
+      "name": "OPC UA",
+      "count": 1
+    }
+  ],
+  "mitre_counts": [
+    {
+      "name": "Privilege Escalation",
+      "count": 1
+    },
+    {
+      "name": "Execution",
+      "count": 1
+    }
+  ],
+  "category_counts": {
+    "advisories": 4,
+    "research": 1
+  },
+  "vendors": [
+    "Siemens",
+    "Palo Alto",
+    "Nozomi Networks"
   ]
 }

@@ -1,53 +1,89 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "3.0",
   "is_rolling_latest": false,
+  "is_daily_brief": false,
   "brief_date_ct": "2026-12-29",
-  "latest_story_date_ct": "2026-12-29",
-  "generated_at_iso": "2027-01-01T18:41:34Z",
-  "generated_at_ct": "Jan 1, 2027 12:41 CST",
-  "timezone": "America/Chicago (CST)",
-  "threat_level": "HIGH",
-  "threat_index": 75,
-  "headline": "Dec 29, 2026 archive: 2 OT/ICS news stories and 8 advisories (5 KEV matches).",
+  "generated_at_iso": "2027-01-01T22:22:34Z",
+  "generated_at_ct": "Jan 1, 2027 4:22 PM CST",
+  "threat_level": "ELEVATED",
+  "threat_index": 38,
+  "threat_delta": null,
+  "threat_drivers": [
+    {
+      "title": "SSA-166980: PHP2Shell Vulnerabilities in Siemens Products",
+      "reason": "Exploited OT vulnerability",
+      "contribution": 7.2,
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-166980.html",
+      "severity": "critical"
+    },
+    {
+      "title": "KEV: CVE-2026-149566 Broadcom VMware vCenter: OS Command Injection Vulnerability",
+      "reason": "Exploited OT vulnerability",
+      "contribution": 7.2,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+      "severity": "critical"
+    },
+    {
+      "title": "SSA-723487: RADIUS Protocol Susceptible to Forgery Attacks (CVE-2024-3596) - Impact to SCALANCE, RUGGEDCOM and Related Products",
+      "reason": "Critical ICS advisory",
+      "contribution": 3.6,
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-723487.html",
+      "severity": "critical"
+    },
+    {
+      "title": "SSA-096728: Multiple Vulnerabilities in RUGGEDCOM ROS Devices",
+      "reason": "High-severity OT item",
+      "contribution": 1.8,
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-096728.html",
+      "severity": "high"
+    },
+    {
+      "title": "SSA-995096: Denial-of-Service Vulnerability in RUGGEDCOM ROS Devices",
+      "reason": "High-severity OT item",
+      "contribution": 1.8,
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-995096.html",
+      "severity": "high"
+    }
+  ],
+  "headline": "Dec 29, 2026: 3 stories and 5 advisories.",
+  "summary": "Hackers breached Citrix’s cloud service for managing work devices",
   "takeaways": [
-    "Top headline: Industrial Automation Giant Phoenix Contact Hit by Cyberattack (SecurityWeek ICS/OT).",
-    "Primary sector focus: Cross-Sector OT. Primary Purdue zone: L4/5.",
-    "Key vendors mentioned: Siemens, Phoenix Contact, Broadcom / VMware."
+    "Hackers breached Citrix’s cloud service for managing work devices — Treat this as an actively exploited boundary or remote-access risk and verify exposure on IT/OT paths."
   ],
   "stats": {
-    "total_signals": 10,
-    "story_count": 2,
-    "advisories_count": 8,
-    "kev_count": 5,
-    "critical_count": 6,
+    "total_signals": 8,
+    "story_count": 3,
+    "advisories_count": 5,
+    "kev_count": 3,
+    "critical_count": 4,
     "high_count": 3,
-    "sources_online": 27,
-    "sources_total": 27,
-    "unique_cves": 10
+    "sources_online": 28,
+    "sources_total": 31,
+    "unique_cves": 15
   },
   "velocity_14d": [
     {
       "date": "2026-12-16",
       "label": "Dec 16",
       "stories": 1,
-      "advisories": 3,
-      "total": 4,
-      "critical_high": 2
+      "advisories": 4,
+      "total": 5,
+      "critical_high": 3
     },
     {
       "date": "2026-12-17",
       "label": "Dec 17",
-      "stories": 3,
-      "advisories": 3,
-      "total": 6,
-      "critical_high": 4
+      "stories": 2,
+      "advisories": 13,
+      "total": 15,
+      "critical_high": 11
     },
     {
       "date": "2026-12-18",
       "label": "Dec 18",
-      "stories": 7,
+      "stories": 6,
       "advisories": 0,
-      "total": 7,
+      "total": 6,
       "critical_high": 3
     },
     {
@@ -69,41 +105,41 @@
     {
       "date": "2026-12-21",
       "label": "Dec 21",
-      "stories": 6,
+      "stories": 5,
       "advisories": 0,
-      "total": 6,
+      "total": 5,
       "critical_high": 2
     },
     {
       "date": "2026-12-22",
       "label": "Dec 22",
-      "stories": 0,
-      "advisories": 0,
-      "total": 0,
-      "critical_high": 0
+      "stories": 1,
+      "advisories": 2,
+      "total": 3,
+      "critical_high": 2
     },
     {
       "date": "2026-12-23",
       "label": "Dec 23",
-      "stories": 0,
+      "stories": 2,
       "advisories": 1,
-      "total": 1,
+      "total": 3,
       "critical_high": 1
     },
     {
       "date": "2026-12-24",
       "label": "Dec 24",
       "stories": 2,
-      "advisories": 0,
-      "total": 2,
+      "advisories": 1,
+      "total": 3,
       "critical_high": 0
     },
     {
       "date": "2026-12-25",
       "label": "Dec 25",
-      "stories": 1,
+      "stories": 0,
       "advisories": 0,
-      "total": 1,
+      "total": 0,
       "critical_high": 0
     },
     {
@@ -125,111 +161,71 @@
     {
       "date": "2026-12-28",
       "label": "Dec 28",
-      "stories": 1,
-      "advisories": 0,
+      "stories": 0,
+      "advisories": 1,
       "total": 1,
       "critical_high": 0
     },
     {
       "date": "2026-12-29",
       "label": "Dec 29",
-      "stories": 2,
-      "advisories": 8,
-      "total": 10,
-      "critical_high": 9
+      "stories": 3,
+      "advisories": 4,
+      "total": 7,
+      "critical_high": 6
     }
-  ],
-  "purdue_counts": [
-    {
-      "level": "L4/5",
-      "count": 6,
-      "critical": 4,
-      "high": 1
-    },
-    {
-      "level": "L3.5",
-      "count": 3,
-      "critical": 1,
-      "high": 2
-    },
-    {
-      "level": "L3",
-      "count": 0,
-      "critical": 0,
-      "high": 0
-    },
-    {
-      "level": "L2",
-      "count": 1,
-      "critical": 1,
-      "high": 0
-    },
-    {
-      "level": "L1",
-      "count": 1,
-      "critical": 1,
-      "high": 0
-    },
-    {
-      "level": "L0",
-      "count": 0,
-      "critical": 0,
-      "high": 0
-    }
-  ],
-  "sector_counts": [
-    {
-      "name": "Cross-Sector OT",
-      "count": 8
-    },
-    {
-      "name": "Manufacturing",
-      "count": 2
-    }
-  ],
-  "protocol_counts": [
-    {
-      "name": "RADIUS / Auth",
-      "count": 1
-    }
-  ],
-  "mitre_counts": [
-    {
-      "name": "Impair Process Control",
-      "count": 5
-    },
-    {
-      "name": "Execution",
-      "count": 2
-    },
-    {
-      "name": "Initial Access",
-      "count": 2
-    }
-  ],
-  "category_counts": {
-    "incidents": 1,
-    "standards": 1,
-    "advisories": 8
-  },
-  "vendors": [
-    "Siemens",
-    "Phoenix Contact",
-    "Broadcom / VMware"
   ],
   "source_health": [
     {
-      "id": "cert-vde",
-      "name": "CERT@VDE",
+      "id": "claroty-team82",
+      "name": "Claroty Team82",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://claroty.com/team82/disclosure-dashboard",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 77,
+      "error": "",
+      "newest_item_iso": "2026-03-12T13:38:00Z",
+      "newest_item_ct": "Mar 12, 2026",
+      "stale": true,
+      "required": false
+    },
+    {
+      "id": "paloalto-psirt",
+      "name": "Palo Alto Networks PSIRT",
       "pillar": "Advisories & KEVs",
       "tier": 1,
       "kind": "advisory",
-      "homepage": "https://certvde.com/en/advisories/",
+      "homepage": "https://security.paloaltonetworks.com/",
       "status": "ok",
-      "raw_count": 30,
-      "ot_count": 30,
-      "latency_ms": 3305,
-      "error": ""
+      "raw_count": 25,
+      "ot_count": 14,
+      "latency_ms": 250,
+      "error": "",
+      "newest_item_iso": "2026-12-24T10:14:00Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "siemens-productcert",
+      "name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://cert-portal.siemens.com/",
+      "status": "ok",
+      "raw_count": 18,
+      "ot_count": 18,
+      "latency_ms": 430,
+      "error": "",
+      "newest_item_iso": "2027-01-01T00:00:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "cisa-kev",
@@ -241,47 +237,46 @@
       "status": "ok",
       "raw_count": 20,
       "ot_count": 20,
-      "latency_ms": 3084,
-      "error": ""
+      "latency_ms": 293,
+      "error": "",
+      "newest_item_iso": "2026-12-30T18:00:00Z",
+      "newest_item_ct": "Dec 30, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "siemens-productcert",
-      "name": "Siemens ProductCERT",
+      "id": "fortinet-psirt",
+      "name": "Fortinet PSIRT",
       "pillar": "Advisories & KEVs",
       "tier": 1,
       "kind": "advisory",
-      "homepage": "https://cert-portal.siemens.com/",
+      "homepage": "https://www.fortiguard.com/psirt",
       "status": "ok",
-      "raw_count": 15,
-      "ot_count": 15,
-      "latency_ms": 4094,
-      "error": ""
+      "raw_count": 30,
+      "ot_count": 4,
+      "latency_ms": 565,
+      "error": "",
+      "newest_item_iso": "2026-12-14T07:00:00Z",
+      "newest_item_ct": "Dec 14, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "securityweek-ics",
-      "name": "SecurityWeek ICS/OT",
-      "pillar": "Dedicated OT Press",
+      "id": "cisco-psirt",
+      "name": "Cisco PSIRT",
+      "pillar": "Advisories & KEVs",
       "tier": 1,
-      "kind": "story",
-      "homepage": "https://www.securityweek.com/category/ics-ot/",
+      "kind": "advisory",
+      "homepage": "https://sec.cloudapps.cisco.com/security/center/publicationListing.x",
       "status": "ok",
-      "raw_count": 10,
-      "ot_count": 10,
-      "latency_ms": 1450,
-      "error": ""
-    },
-    {
-      "id": "industrial-cyber",
-      "name": "Industrial Cyber",
-      "pillar": "Dedicated OT Press",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://industrialcyber.co/",
-      "status": "ok",
-      "raw_count": 9,
-      "ot_count": 9,
-      "latency_ms": 3136,
-      "error": ""
+      "raw_count": 30,
+      "ot_count": 3,
+      "latency_ms": 607,
+      "error": "",
+      "newest_item_iso": "2026-12-21T21:31:42Z",
+      "newest_item_ct": "Dec 21, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "waterfall-security",
@@ -293,216 +288,29 @@
       "status": "ok",
       "raw_count": 10,
       "ot_count": 8,
-      "latency_ms": 1904,
-      "error": ""
+      "latency_ms": 132,
+      "error": "",
+      "newest_item_iso": "2026-12-24T09:12:22Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "ot-labs-watch",
-      "name": "OT Research Labs Watch",
-      "pillar": "Threat Research Labs",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://www.dragos.com/blog/",
-      "status": "ok",
-      "raw_count": 7,
-      "ot_count": 7,
-      "latency_ms": 633,
-      "error": ""
-    },
-    {
-      "id": "kaspersky-ics-cert",
-      "name": "Kaspersky ICS CERT",
-      "pillar": "Threat Research Labs",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://ics-cert.kaspersky.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 6,
-      "latency_ms": 2881,
-      "error": ""
-    },
-    {
-      "id": "cisa-ics-csaf",
-      "name": "CISA ICS Advisories (CSAF)",
+      "id": "cisa-ics-medical",
+      "name": "CISA ICS Medical Advisories",
       "pillar": "Advisories & KEVs",
       "tier": 1,
       "kind": "advisory",
-      "homepage": "https://www.cisa.gov/news-events/cybersecurity-advisories?f%5B0%5D=advisory_type%3A95",
+      "homepage": "https://www.cisa.gov/news-events/ics-medical-advisories",
       "status": "ok",
-      "raw_count": 5,
-      "ot_count": 5,
-      "latency_ms": 2066,
-      "error": ""
-    },
-    {
-      "id": "dale-peterson",
-      "name": "Dale Peterson (ICS Catalyst)",
-      "pillar": "Standards & Practitioners",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://dale-peterson.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 5,
-      "latency_ms": 1897,
-      "error": ""
-    },
-    {
-      "id": "ot-policy-wire",
-      "name": "OT Cyber Policy & Incidents Wire",
-      "pillar": "Standards & Practitioners",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://news.google.com/",
-      "status": "ok",
-      "raw_count": 8,
-      "ot_count": 4,
-      "latency_ms": 461,
-      "error": ""
-    },
-    {
-      "id": "dark-reading",
-      "name": "Dark Reading",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.darkreading.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 3,
-      "latency_ms": 1375,
-      "error": ""
-    },
-    {
-      "id": "bleepingcomputer-ot",
-      "name": "BleepingComputer OT & Infra",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.bleepingcomputer.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 2,
-      "latency_ms": 718,
-      "error": ""
-    },
-    {
-      "id": "cyberscoop",
-      "name": "CyberScoop",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://cyberscoop.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 1,
-      "latency_ms": 615,
-      "error": ""
-    },
-    {
-      "id": "cybersecurity-dive",
-      "name": "Cybersecurity Dive",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.cybersecuritydive.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 1,
-      "latency_ms": 388,
-      "error": ""
-    },
-    {
-      "id": "google-threat-intel",
-      "name": "Google Threat Intel (Mandiant)",
-      "pillar": "Threat Research Labs",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://cloud.google.com/blog/topics/threat-intelligence",
-      "status": "ok",
-      "raw_count": 20,
-      "ot_count": 1,
-      "latency_ms": 2824,
-      "error": ""
-    },
-    {
-      "id": "help-net-security",
-      "name": "Help Net Security",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.helpnetsecurity.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 1,
-      "latency_ms": 535,
-      "error": ""
-    },
-    {
-      "id": "cisco-talos",
-      "name": "Cisco Talos",
-      "pillar": "Threat Research Labs",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://blog.talosintelligence.com/",
-      "status": "ok",
-      "raw_count": 15,
-      "ot_count": 0,
-      "latency_ms": 1878,
-      "error": ""
-    },
-    {
-      "id": "claroty-team82",
-      "name": "Claroty Team82",
-      "pillar": "Threat Research Labs",
-      "tier": 1,
-      "kind": "advisory",
-      "homepage": "https://claroty.com/team82/disclosure-dashboard",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 0,
-      "latency_ms": 1411,
-      "error": ""
-    },
-    {
-      "id": "infosecurity-mag",
-      "name": "Infosecurity Magazine",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.infosecurity-magazine.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 0,
-      "latency_ms": 1213,
-      "error": ""
-    },
-    {
-      "id": "microsoft-security",
-      "name": "Microsoft Security Blog",
-      "pillar": "Threat Research Labs",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.microsoft.com/en-us/security/blog/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 0,
-      "latency_ms": 2013,
-      "error": ""
-    },
-    {
-      "id": "nist-cyber-insights",
-      "name": "NIST Cybersecurity Insights",
-      "pillar": "Standards & Practitioners",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.nist.gov/blogs/cybersecurity-insights",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 0,
-      "latency_ms": 551,
-      "error": ""
+      "raw_count": 6,
+      "ot_count": 6,
+      "latency_ms": 885,
+      "error": "",
+      "newest_item_iso": "2026-12-17T22:00:00Z",
+      "newest_item_ct": "Dec 17, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "palo-alto-unit42",
@@ -514,34 +322,46 @@
       "status": "ok",
       "raw_count": 15,
       "ot_count": 0,
-      "latency_ms": 547,
-      "error": ""
+      "latency_ms": 95,
+      "error": "",
+      "newest_item_iso": "2026-12-31T15:00:31Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "sans-isc",
-      "name": "SANS Internet Storm Center",
+      "id": "dale-peterson",
+      "name": "Dale Peterson (ICS Catalyst)",
       "pillar": "Standards & Practitioners",
-      "tier": 2,
+      "tier": 1,
       "kind": "story",
-      "homepage": "https://isc.sans.edu/",
+      "homepage": "https://dale-peterson.com/",
       "status": "ok",
       "raw_count": 10,
-      "ot_count": 0,
-      "latency_ms": 546,
-      "error": ""
+      "ot_count": 3,
+      "latency_ms": 413,
+      "error": "",
+      "newest_item_iso": "2026-12-16T04:20:11Z",
+      "newest_item_ct": "Dec 15, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "the-hacker-news",
-      "name": "The Hacker News",
-      "pillar": "Critical Infra News",
+      "id": "cisco-talos",
+      "name": "Cisco Talos",
+      "pillar": "Threat Research Labs",
       "tier": 2,
       "kind": "story",
-      "homepage": "https://thehackernews.com/",
+      "homepage": "https://blog.talosintelligence.com/",
       "status": "ok",
-      "raw_count": 30,
+      "raw_count": 15,
       "ot_count": 0,
-      "latency_ms": 731,
-      "error": ""
+      "latency_ms": 143,
+      "error": "",
+      "newest_item_iso": "2026-12-17T19:00:00Z",
+      "newest_item_ct": "Dec 17, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "the-record",
@@ -553,8 +373,148 @@
       "status": "ok",
       "raw_count": 5,
       "ot_count": 0,
-      "latency_ms": 279,
-      "error": ""
+      "latency_ms": 96,
+      "error": "",
+      "newest_item_iso": "2026-12-31T14:37:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "kaspersky-ics-cert",
+      "name": "Kaspersky ICS CERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://ics-cert.kaspersky.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 4,
+      "latency_ms": 1173,
+      "error": "",
+      "newest_item_iso": "2026-12-28T09:38:05Z",
+      "newest_item_ct": "Dec 28, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "help-net-security",
+      "name": "Help Net Security",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.helpnetsecurity.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 48,
+      "error": "",
+      "newest_item_iso": "2026-12-31T06:00:49Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cybersecurity-dive",
+      "name": "Cybersecurity Dive",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.cybersecuritydive.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 2,
+      "latency_ms": 104,
+      "error": "",
+      "newest_item_iso": "2026-12-31T13:27:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "infosecurity-mag",
+      "name": "Infosecurity Magazine",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.infosecurity-magazine.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 2,
+      "latency_ms": 199,
+      "error": "",
+      "newest_item_iso": "2026-12-24T11:15:00Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cyberscoop",
+      "name": "CyberScoop",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://cyberscoop.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 2,
+      "latency_ms": 38,
+      "error": "",
+      "newest_item_iso": "2026-12-31T18:34:16Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cert-vde",
+      "name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://certvde.com/en/advisories/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 30,
+      "latency_ms": 1636,
+      "error": "",
+      "newest_item_iso": "2026-12-10T11:00:00Z",
+      "newest_item_ct": "Dec 10, 2026",
+      "stale": true,
+      "required": false
+    },
+    {
+      "id": "the-hacker-news",
+      "name": "The Hacker News",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://thehackernews.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 2,
+      "latency_ms": 160,
+      "error": "",
+      "newest_item_iso": "2027-01-01T11:30:00Z",
+      "newest_item_ct": "Jan 1, 2027",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "nist-cyber-insights",
+      "name": "NIST Cybersecurity Insights",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.nist.gov/blogs/cybersecurity-insights",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 119,
+      "error": "",
+      "newest_item_iso": "2026-12-09T12:00:00Z",
+      "newest_item_ct": "Dec 9, 2026",
+      "stale": true,
+      "required": false
     },
     {
       "id": "utility-dive",
@@ -566,11 +526,238 @@
       "status": "ok",
       "raw_count": 10,
       "ot_count": 0,
-      "latency_ms": 346,
-      "error": ""
+      "latency_ms": 95,
+      "error": "",
+      "newest_item_iso": "2026-12-24T14:52:44Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "industrial-cyber",
+      "name": "Industrial Cyber",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://industrialcyber.co/",
+      "status": "ok",
+      "raw_count": 9,
+      "ot_count": 8,
+      "latency_ms": 1474,
+      "error": "",
+      "newest_item_iso": "2026-12-21T08:17:02Z",
+      "newest_item_ct": "Dec 21, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "sans-isc",
+      "name": "SANS Internet Storm Center",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://isc.sans.edu/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 0,
+      "latency_ms": 270,
+      "error": "",
+      "newest_item_iso": "2027-01-01T13:20:57Z",
+      "newest_item_ct": "Jan 1, 2027",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cisa-ics-rss",
+      "name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://www.cisa.gov/news-events/ics-advisories",
+      "status": "ok",
+      "raw_count": 70,
+      "ot_count": 70,
+      "latency_ms": 2049,
+      "error": "",
+      "newest_item_iso": "2026-12-23T18:18:00Z",
+      "newest_item_ct": "Dec 23, 2026",
+      "stale": false,
+      "required": true
+    },
+    {
+      "id": "google-threat-intel",
+      "name": "Google Threat Intel (Mandiant)",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://cloud.google.com/blog/topics/threat-intelligence",
+      "status": "ok",
+      "raw_count": 20,
+      "ot_count": 0,
+      "latency_ms": 1511,
+      "error": "",
+      "newest_item_iso": "2026-12-10T10:00:00Z",
+      "newest_item_ct": "Dec 10, 2026",
+      "stale": true,
+      "required": false
+    },
+    {
+      "id": "microsoft-security",
+      "name": "Microsoft Security Blog",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.microsoft.com/en-us/security/blog/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 2085,
+      "error": "",
+      "newest_item_iso": "2026-12-31T20:00:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "dark-reading",
+      "name": "Dark Reading",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.darkreading.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 2,
+      "latency_ms": 1940,
+      "error": "",
+      "newest_item_iso": "2027-02-09T16:00:00Z",
+      "newest_item_ct": "Feb 9, 2027",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "securityweek-ics",
+      "name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://www.securityweek.com/category/ics-ot/",
+      "status": "error",
+      "raw_count": 0,
+      "ot_count": 0,
+      "latency_ms": 3282,
+      "error": "HTTP Error 403: Forbidden",
+      "newest_item_iso": "",
+      "newest_item_ct": "",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "ot-labs-watch",
+      "name": "OT Research Labs Watch",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://www.dragos.com/blog/",
+      "status": "error",
+      "raw_count": 0,
+      "ot_count": 0,
+      "latency_ms": 26461,
+      "error": "HTTP Error 503: Service Unavailable",
+      "newest_item_iso": "",
+      "newest_item_ct": "",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "ot-policy-wire",
+      "name": "OT Cyber Policy & Incidents Wire",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://news.google.com/",
+      "status": "ok",
+      "raw_count": 9,
+      "ot_count": 3,
+      "latency_ms": 9536,
+      "error": "",
+      "newest_item_iso": "2026-12-31T08:35:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "bleepingcomputer-ot",
+      "name": "BleepingComputer OT & Infra",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.bleepingcomputer.com/",
+      "status": "error",
+      "raw_count": 0,
+      "ot_count": 0,
+      "latency_ms": 26089,
+      "error": "HTTP Error 503: Service Unavailable",
+      "newest_item_iso": "",
+      "newest_item_ct": "",
+      "stale": false,
+      "required": false
     }
   ],
   "stories": [
+    {
+      "id": "b83bc8df5aaa",
+      "kind": "story",
+      "title": "Hackers breached Citrix’s cloud service for managing work devices",
+      "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+      "source": "CyberScoop",
+      "source_id": "cyberscoop",
+      "feed_name": "CyberScoop",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "summary": "Citrix said an attacker broke into the production environment of its Endpoint Management cloud service and copied customer data, according to a breach notice posted Monday . On Dec. 24, an attacker took over one server by exploiting CVE-2026-90436 , a known flaw in a third-party component used by the service. The component, Apache Axis 1.4, is an unmaintained web services tool that dates back to 2006. From there, the attacker...",
+      "read_minutes": 3,
+      "published_iso": "2026-12-29T15:34:59Z",
+      "published_ct": "Dec 29, 2026 9:34 AM CST",
+      "published_ct_short": "Dec 29, 9:34 AM CST",
+      "published_date_ct": "2026-12-29",
+      "published_date_label": "Dec 29, 2026",
+      "first_published_iso": "2026-12-29T15:34:59Z",
+      "first_published_ct": "Dec 29, 2026",
+      "updated_iso": "2026-12-29T15:34:59Z",
+      "updated_ct": "Dec 29, 2026",
+      "age_hours": 78.7,
+      "category": "incidents",
+      "severity": "critical",
+      "score": 94,
+      "advisory_id": "",
+      "cves": [
+        "CVE-2026-90436"
+      ],
+      "cvss": null,
+      "epss": 0.9969,
+      "epss_percentile": 0.9995,
+      "is_kev": true,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "products": [],
+      "fixed_versions": [],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "purdue_inferred": false,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "boundary",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Treat this as an actively exploited boundary or remote-access risk and verify exposure on IT/OT paths.",
+      "first_seen_date_ct": "2027-01-01"
+    },
     {
       "id": "0494a0e2dd19",
       "kind": "story",
@@ -607,10 +794,11 @@
       "purdue_levels": [
         "L4/5"
       ],
-      "mitre_ics_tactics": [
-        "Impair Process Control"
-      ],
-      "corroborated_by": []
+      "mitre_ics_tactics": [],
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": "",
+      "mitre_inferred": false
     },
     {
       "id": "48e840a5a253",
@@ -625,29 +813,45 @@
       "summary": "AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in determining how much autonomy to give these systems. Here are some studies exploring these issues, along with developments in AI governance, industrial security, and the...",
       "read_minutes": 3,
       "published_iso": "2026-12-29T06:30:18Z",
-      "published_ct": "Dec 29, 2026 12:30 CST",
-      "published_ct_short": "Dec 29, 12:30 CST",
+      "published_ct": "Dec 29, 2026 12:30 AM CST",
+      "published_ct_short": "Dec 29, 12:30 AM CST",
       "published_date_ct": "2026-12-29",
-      "age_hours": 84.2,
+      "published_date_label": "Dec 29, 2026",
+      "first_published_iso": "2026-12-29T06:30:18Z",
+      "first_published_ct": "Dec 29, 2026",
+      "updated_iso": "2026-12-29T06:30:18Z",
+      "updated_ct": "Dec 29, 2026",
+      "age_hours": 87.8,
       "category": "standards",
       "severity": "info",
-      "score": 41,
+      "score": 39,
       "advisory_id": "",
       "cves": [],
       "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
       "is_kev": false,
       "kev_due": "",
       "kev_ransomware": "",
       "vendors": [],
+      "products": [],
+      "fixed_versions": [],
+      "advisory_status": "new",
       "protocols": [],
       "sectors": [
         "Manufacturing"
       ],
       "purdue_levels": [
-        "L4/5"
+        "Unknown"
       ],
+      "purdue_inferred": true,
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Review whether this guidance changes compliance evidence, vendor requirements, or operating procedures.",
+      "first_seen_date_ct": "2026-12-29"
     }
   ],
   "advisories": [
@@ -664,10 +868,15 @@
       "summary": "PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition...",
       "read_minutes": 2,
       "published_iso": "2026-12-30T00:00:00Z",
-      "published_ct": "Dec 29, 2026 6:00 CST",
-      "published_ct_short": "Dec 29, 6:00 CST",
+      "published_ct": "Dec 29, 2026 6:00 PM CST",
+      "published_ct_short": "Dec 29, 6:00 PM CST",
       "published_date_ct": "2026-12-29",
-      "age_hours": 66.7,
+      "published_date_label": "Oct 25, 2026",
+      "first_published_iso": "2026-10-26T00:00:00Z",
+      "first_published_ct": "Oct 25, 2026",
+      "updated_iso": "2026-12-30T00:00:00Z",
+      "updated_ct": "Dec 29, 2026",
+      "age_hours": 70.3,
       "category": "advisories",
       "severity": "critical",
       "score": 100,
@@ -677,22 +886,41 @@
         "CVE-2026-109619"
       ],
       "cvss": 9.8,
+      "epss": 1.0,
+      "epss_percentile": 1.0,
       "is_kev": true,
       "kev_due": "",
       "kev_ransomware": "",
       "vendors": [
         "Siemens"
       ],
+      "products": [
+        "AMIS TS",
+        "blueplanet 360 NX3 M6 WM OD IISX",
+        "blueplanet 360 NX3 M6 WM OD IISX < V2.001",
+        "blueplanet 360 NX3 M6 WM OD IISX - S",
+        "blueplanet 360 NX3 M6 WM OD IISX - S < V2.001",
+        "Building X"
+      ],
+      "fixed_versions": [
+        "Currently no fix is planned",
+        "Currently no fix is available",
+        "Update to V2.001 or later version Please contact customer service."
+      ],
+      "advisory_status": "updated",
       "protocols": [],
-      "sectors": [
-        "Cross-Sector OT"
-      ],
+      "sectors": [],
       "purdue_levels": [
-        "L1",
-        "L2"
+        "Unknown"
       ],
+      "purdue_inferred": true,
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Confirm whether this product is in our estate and remediate or isolate it before the KEV due date.",
+      "first_seen_date_ct": "2026-12-29"
     },
     {
       "id": "490aaff375e9",
@@ -716,9 +944,16 @@
       "score": 98,
       "advisory_id": "CVE-2026-149566",
       "cves": [
-        "CVE-2026-149566"
+        "CVE-2026-149566",
+        "CVE-2026-151754",
+        "CVE-2026-41225",
+        "CVE-2022-0342",
+        "CVE-2026-142383",
+        "CVE-2026-131524",
+        "CVE-2026-123903",
+        "CVE-2026-147577"
       ],
-      "cvss": null,
+      "cvss": 10.0,
       "is_kev": true,
       "kev_due": "2027-01-02",
       "kev_ransomware": "Unknown",
@@ -733,139 +968,12 @@
         "L4/5"
       ],
       "mitre_ics_tactics": [
-        "Execution",
-        "Impair Process Control"
+        "Execution"
       ],
-      "corroborated_by": []
-    },
-    {
-      "id": "3ac6b0783377",
-      "kind": "advisory",
-      "title": "KEV: CVE-2026-107105 Trellix Trellix HX Console: HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
-      "source": "CISA KEV Catalog",
-      "source_id": "cisa-kev",
-      "feed_name": "CISA KEV Catalog",
-      "pillar": "Advisories & KEVs",
-      "tier": 2,
-      "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This... Federal remediation due date: 2027-01-02. Known ransomware use: Unknown.",
-      "read_minutes": 3,
-      "published_iso": "2026-12-30T00:00:00Z",
-      "published_ct": "Dec 29, 2026 6:00 CST",
-      "published_ct_short": "Dec 29, 6:00 CST",
-      "published_date_ct": "2026-12-29",
-      "age_hours": 66.7,
-      "category": "advisories",
-      "severity": "critical",
-      "score": 73,
-      "advisory_id": "CVE-2026-107105",
-      "cves": [
-        "CVE-2026-107105"
-      ],
-      "cvss": null,
-      "is_kev": true,
-      "kev_due": "2027-01-02",
-      "kev_ransomware": "Unknown",
-      "vendors": [],
-      "protocols": [],
-      "sectors": [
-        "Cross-Sector OT"
-      ],
-      "purdue_levels": [
-        "L4/5"
-      ],
-      "mitre_ics_tactics": [
-        "Initial Access",
-        "Impair Process Control"
-      ],
-      "corroborated_by": []
-    },
-    {
-      "id": "021966169f7d",
-      "kind": "advisory",
-      "title": "KEV: CVE-2026-13403 Trellix Trellix HX Console: HX Console Server-Side Request Forgery Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
-      "source": "CISA KEV Catalog",
-      "source_id": "cisa-kev",
-      "feed_name": "CISA KEV Catalog",
-      "pillar": "Advisories & KEVs",
-      "tier": 2,
-      "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and... Federal remediation due date: 2027-01-02. Known ransomware use: Unknown.",
-      "read_minutes": 2,
-      "published_iso": "2026-12-30T00:00:00Z",
-      "published_ct": "Dec 29, 2026 6:00 CST",
-      "published_ct_short": "Dec 29, 6:00 CST",
-      "published_date_ct": "2026-12-29",
-      "age_hours": 66.7,
-      "category": "advisories",
-      "severity": "critical",
-      "score": 73,
-      "advisory_id": "CVE-2026-13403",
-      "cves": [
-        "CVE-2026-13403",
-        "CVE-2026-107101"
-      ],
-      "cvss": null,
-      "is_kev": true,
-      "kev_due": "2027-01-02",
-      "kev_ransomware": "Unknown",
-      "vendors": [],
-      "protocols": [],
-      "sectors": [
-        "Cross-Sector OT"
-      ],
-      "purdue_levels": [
-        "L4/5"
-      ],
-      "mitre_ics_tactics": [
-        "Execution",
-        "Impair Process Control"
-      ],
-      "corroborated_by": []
-    },
-    {
-      "id": "16ad0eb3b954",
-      "kind": "advisory",
-      "title": "KEV: CVE-2026-107101 Trellix Trellix HX Console: HX Console Authentication Bypass by Spoofing Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
-      "source": "CISA KEV Catalog",
-      "source_id": "cisa-kev",
-      "feed_name": "CISA KEV Catalog",
-      "pillar": "Advisories & KEVs",
-      "tier": 2,
-      "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403. Federal remediation due date: 2027-01-02. Known ransomware use: Unknown.",
-      "read_minutes": 2,
-      "published_iso": "2026-12-30T00:00:00Z",
-      "published_ct": "Dec 29, 2026 6:00 CST",
-      "published_ct_short": "Dec 29, 6:00 CST",
-      "published_date_ct": "2026-12-29",
-      "age_hours": 66.7,
-      "category": "advisories",
-      "severity": "critical",
-      "score": 73,
-      "advisory_id": "CVE-2026-107101",
-      "cves": [
-        "CVE-2026-107101",
-        "CVE-2026-107105",
-        "CVE-2026-13403"
-      ],
-      "cvss": null,
-      "is_kev": true,
-      "kev_due": "2027-01-02",
-      "kev_ransomware": "Unknown",
-      "vendors": [],
-      "protocols": [],
-      "sectors": [
-        "Cross-Sector OT"
-      ],
-      "purdue_levels": [
-        "L4/5"
-      ],
-      "mitre_ics_tactics": [
-        "Initial Access",
-        "Impair Process Control"
-      ],
-      "corroborated_by": []
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": "",
+      "mitre_inferred": true
     },
     {
       "id": "f0c129382536",
@@ -880,76 +988,58 @@
       "summary": "RADIUS Protocol under RFC 2865 is susceptible to forgery attacks by a local attacker who can modify any valid Response (Access-Accept, Access-Reject, or Access-Challenge) to any other response using a chosen-prefix collision attack against MD5 Response Authenticator signature.",
       "read_minutes": 2,
       "published_iso": "2026-12-30T00:00:00Z",
-      "published_ct": "Dec 29, 2026 6:00 CST",
-      "published_ct_short": "Dec 29, 6:00 CST",
+      "published_ct": "Dec 29, 2026 6:00 PM CST",
+      "published_ct_short": "Dec 29, 6:00 PM CST",
       "published_date_ct": "2026-12-29",
-      "age_hours": 66.7,
+      "published_date_label": "Jul 8, 2024",
+      "first_published_iso": "2024-07-09T00:00:00Z",
+      "first_published_ct": "Jul 8, 2024",
+      "updated_iso": "2026-12-30T00:00:00Z",
+      "updated_ct": "Dec 29, 2026",
+      "age_hours": 70.3,
       "category": "advisories",
       "severity": "critical",
-      "score": 100,
+      "score": 73,
       "advisory_id": "SSA-723487",
       "cves": [
         "CVE-2024-3596"
       ],
       "cvss": 9.0,
+      "epss": 0.1356,
+      "epss_percentile": 0.9669,
       "is_kev": false,
       "kev_due": "",
       "kev_ransomware": "",
       "vendors": [
         "Siemens"
       ],
-      "protocols": [
-        "RADIUS / Auth"
+      "products": [
+        "RUGGEDCOM CROSSBOW",
+        "RUGGEDCOM CROSSBOW < V5.6",
+        "RUGGEDCOM i800",
+        "RUGGEDCOM i800 < V4.3.11",
+        "RUGGEDCOM i800NC",
+        "RUGGEDCOM i800NC < V4.3.11"
       ],
-      "sectors": [
-        "Cross-Sector OT"
+      "fixed_versions": [
+        "Conﬁgure the RADIUS server to require the presence of a Message-Authenticator attribute in all Access-Request packets from RADIUS client devices that support it",
+        "Restrict access to the networks where RADIUS messages are exchanged (e.g., send RADIUS traffic via management network or a dedicated VLAN)",
+        "Currently no fix is planned"
       ],
-      "purdue_levels": [
-        "L3.5"
-      ],
-      "mitre_ics_tactics": [],
-      "corroborated_by": []
-    },
-    {
-      "id": "d570318631aa",
-      "kind": "advisory",
-      "title": "SSA-995096: Denial-of-Service Vulnerability in RUGGEDCOM ROS Devices",
-      "url": "https://cert-portal.siemens.com/productcert/html/ssa-995096.html",
-      "source": "Siemens ProductCERT",
-      "source_id": "siemens-productcert",
-      "feed_name": "Siemens ProductCERT",
-      "pillar": "Advisories & KEVs",
-      "tier": 1,
-      "summary": "Affected devices do not properly limit resources allocated to unauthenticated management connections, allowing connections to remain open indefinitely without timing out. This could allow an unauthenticated remote attacker to deny access to the device's network management interfaces for as long as the attacker keeps the connection open.",
-      "read_minutes": 2,
-      "published_iso": "2026-12-30T00:00:00Z",
-      "published_ct": "Dec 29, 2026 6:00 CST",
-      "published_ct_short": "Dec 29, 6:00 CST",
-      "published_date_ct": "2026-12-29",
-      "age_hours": 66.7,
-      "category": "advisories",
-      "severity": "high",
-      "score": 92,
-      "advisory_id": "SSA-995096",
-      "cves": [
-        "CVE-2026-137675"
-      ],
-      "cvss": 7.5,
-      "is_kev": false,
-      "kev_due": "",
-      "kev_ransomware": "",
-      "vendors": [
-        "Siemens"
-      ],
+      "advisory_status": "updated",
       "protocols": [],
-      "sectors": [
-        "Cross-Sector OT"
-      ],
+      "sectors": [],
       "purdue_levels": [
-        "L3.5"
+        "Unknown"
       ],
+      "purdue_inferred": true,
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Inventory affected versions and apply the vendor fix or compensating control in the next maintenance window.",
+      "first_seen_date_ct": "2026-12-29"
     },
     {
       "id": "4ce70b31679f",
@@ -964,34 +1054,664 @@
       "summary": "Affected devices do not properly validate the signature algorithm of TLS certificates, accepting certificates signed with cryptographically weak algorithms (MD5, SHA1_RSA, SHA224_RSA) during TLS handshake processing. This could allow an unauthenticated remote attacker to perform a man-in-the-middle attack against the TLS server of the affected device, compromising the confidentiality and...",
       "read_minutes": 2,
       "published_iso": "2026-12-30T00:00:00Z",
-      "published_ct": "Dec 29, 2026 6:00 CST",
-      "published_ct_short": "Dec 29, 6:00 CST",
+      "published_ct": "Dec 29, 2026 6:00 PM CST",
+      "published_ct_short": "Dec 29, 6:00 PM CST",
       "published_date_ct": "2026-12-29",
-      "age_hours": 66.7,
+      "published_date_label": "Dec 29, 2026",
+      "first_published_iso": "2026-12-30T00:00:00Z",
+      "first_published_ct": "Dec 29, 2026",
+      "updated_iso": "2026-12-30T00:00:00Z",
+      "updated_ct": "Dec 29, 2026",
+      "age_hours": 70.3,
       "category": "advisories",
       "severity": "high",
-      "score": 92,
+      "score": 66,
       "advisory_id": "SSA-096728",
       "cves": [
         "CVE-2026-68774",
         "CVE-2026-85112"
       ],
       "cvss": 7.4,
+      "epss": 0.0031,
+      "epss_percentile": 0.2449,
       "is_kev": false,
       "kev_due": "",
       "kev_ransomware": "",
       "vendors": [
         "Siemens"
       ],
+      "products": [
+        "RUGGEDCOM i800",
+        "RUGGEDCOM i800 >= V4.3",
+        "RUGGEDCOM i801",
+        "RUGGEDCOM i801 >= V4.3",
+        "RUGGEDCOM i802",
+        "RUGGEDCOM i802 >= V4.3"
+      ],
+      "fixed_versions": [
+        "Configure a strong ECC-based TLS certificate for webserver.",
+        "Deactivate the webserver if not required, and if deactivation is supported by the product.",
+        "Restrict access to port 80/tcp and 443/tcp to trusted IP addresses only."
+      ],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2026-12-29"
+    },
+    {
+      "id": "d570318631aa",
+      "kind": "advisory",
+      "title": "SSA-995096: Denial-of-Service Vulnerability in RUGGEDCOM ROS Devices",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-995096.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Affected devices do not properly limit resources allocated to unauthenticated management connections, allowing connections to remain open indefinitely without timing out. This could allow an unauthenticated remote attacker to deny access to the device's network management interfaces for as long as the attacker keeps the connection open.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-30T00:00:00Z",
+      "published_ct": "Dec 29, 2026 6:00 PM CST",
+      "published_ct_short": "Dec 29, 6:00 PM CST",
+      "published_date_ct": "2026-12-29",
+      "published_date_label": "Dec 29, 2026",
+      "first_published_iso": "2026-12-30T00:00:00Z",
+      "first_published_ct": "Dec 29, 2026",
+      "updated_iso": "2026-12-30T00:00:00Z",
+      "updated_ct": "Dec 29, 2026",
+      "age_hours": 70.3,
+      "category": "advisories",
+      "severity": "high",
+      "score": 66,
+      "advisory_id": "SSA-995096",
+      "cves": [
+        "CVE-2026-137675"
+      ],
+      "cvss": 7.5,
+      "epss": 0.0052,
+      "epss_percentile": 0.4523,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "RUGGEDCOM RMC8388 V5.X",
+        "RUGGEDCOM RMC8388 V5.X < V5.11.0",
+        "RUGGEDCOM RS416Pv2 V5.X",
+        "RUGGEDCOM RS416Pv2 V5.X < V5.11.0",
+        "RUGGEDCOM RS416v2 V5.X",
+        "RUGGEDCOM RS416v2 V5.X < V5.11.0"
+      ],
+      "fixed_versions": [
+        "Update to V5.11.0 or later version"
+      ],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2026-12-29"
+    }
+  ],
+  "top_stories": [
+    {
+      "id": "b83bc8df5aaa",
+      "kind": "story",
+      "title": "Hackers breached Citrix’s cloud service for managing work devices",
+      "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+      "source": "CyberScoop",
+      "source_id": "cyberscoop",
+      "feed_name": "CyberScoop",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "summary": "Citrix said an attacker broke into the production environment of its Endpoint Management cloud service and copied customer data, according to a breach notice posted Monday . On Dec. 24, an attacker took over one server by exploiting CVE-2026-90436 , a known flaw in a third-party component used by the service. The component, Apache Axis 1.4, is an unmaintained web services tool that dates back to 2006. From there, the attacker...",
+      "read_minutes": 3,
+      "published_iso": "2026-12-29T15:34:59Z",
+      "published_ct": "Dec 29, 2026 9:34 AM CST",
+      "published_ct_short": "Dec 29, 9:34 AM CST",
+      "published_date_ct": "2026-12-29",
+      "published_date_label": "Dec 29, 2026",
+      "first_published_iso": "2026-12-29T15:34:59Z",
+      "first_published_ct": "Dec 29, 2026",
+      "updated_iso": "2026-12-29T15:34:59Z",
+      "updated_ct": "Dec 29, 2026",
+      "age_hours": 78.7,
+      "category": "incidents",
+      "severity": "critical",
+      "score": 94,
+      "advisory_id": "",
+      "cves": [
+        "CVE-2026-90436"
+      ],
+      "cvss": null,
+      "epss": 0.9969,
+      "epss_percentile": 0.9995,
+      "is_kev": true,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "products": [],
+      "fixed_versions": [],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "purdue_inferred": false,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "boundary",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Treat this as an actively exploited boundary or remote-access risk and verify exposure on IT/OT paths.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "0494a0e2dd19",
+      "kind": "story",
+      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+      "source": "SecurityWeek ICS/OT",
+      "source_id": "securityweek-ics",
+      "feed_name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
+      "read_minutes": 2,
+      "published_iso": "2026-12-29T08:22:46Z",
+      "published_ct": "Dec 29, 2026 2:22 CST",
+      "published_ct_short": "Dec 29, 2:22 CST",
+      "published_date_ct": "2026-12-29",
+      "age_hours": 82.3,
+      "category": "incidents",
+      "severity": "high",
+      "score": 92,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Phoenix Contact"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": "",
+      "mitre_inferred": false
+    },
+    {
+      "id": "48e840a5a253",
+      "kind": "story",
+      "title": "AI is changing cybersecurity from the codebase to the factory floor",
+      "url": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+      "source": "Help Net Security",
+      "source_id": "help-net-security",
+      "feed_name": "Help Net Security",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "summary": "AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in determining how much autonomy to give these systems. Here are some studies exploring these issues, along with developments in AI governance, industrial security, and the...",
+      "read_minutes": 3,
+      "published_iso": "2026-12-29T06:30:18Z",
+      "published_ct": "Dec 29, 2026 12:30 AM CST",
+      "published_ct_short": "Dec 29, 12:30 AM CST",
+      "published_date_ct": "2026-12-29",
+      "published_date_label": "Dec 29, 2026",
+      "first_published_iso": "2026-12-29T06:30:18Z",
+      "first_published_ct": "Dec 29, 2026",
+      "updated_iso": "2026-12-29T06:30:18Z",
+      "updated_ct": "Dec 29, 2026",
+      "age_hours": 87.8,
+      "category": "standards",
+      "severity": "info",
+      "score": 39,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "products": [],
+      "fixed_versions": [],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Review whether this guidance changes compliance evidence, vendor requirements, or operating procedures.",
+      "first_seen_date_ct": "2026-12-29"
+    }
+  ],
+  "priority_advisories": [
+    {
+      "id": "702caa439b00",
+      "kind": "advisory",
+      "title": "SSA-166980: PHP2Shell Vulnerabilities in Siemens Products",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-166980.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-30T00:00:00Z",
+      "published_ct": "Dec 29, 2026 6:00 PM CST",
+      "published_ct_short": "Dec 29, 6:00 PM CST",
+      "published_date_ct": "2026-12-29",
+      "published_date_label": "Oct 25, 2026",
+      "first_published_iso": "2026-10-26T00:00:00Z",
+      "first_published_ct": "Oct 25, 2026",
+      "updated_iso": "2026-12-30T00:00:00Z",
+      "updated_ct": "Dec 29, 2026",
+      "age_hours": 70.3,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 100,
+      "advisory_id": "SSA-166980",
+      "cves": [
+        "CVE-2026-109618",
+        "CVE-2026-109619"
+      ],
+      "cvss": 9.8,
+      "epss": 1.0,
+      "epss_percentile": 1.0,
+      "is_kev": true,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "AMIS TS",
+        "blueplanet 360 NX3 M6 WM OD IISX",
+        "blueplanet 360 NX3 M6 WM OD IISX < V2.001",
+        "blueplanet 360 NX3 M6 WM OD IISX - S",
+        "blueplanet 360 NX3 M6 WM OD IISX - S < V2.001",
+        "Building X"
+      ],
+      "fixed_versions": [
+        "Currently no fix is planned",
+        "Currently no fix is available",
+        "Update to V2.001 or later version Please contact customer service."
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Confirm whether this product is in our estate and remediate or isolate it before the KEV due date.",
+      "first_seen_date_ct": "2026-12-29"
+    },
+    {
+      "id": "490aaff375e9",
+      "kind": "advisory",
+      "title": "KEV: CVE-2026-149566 Broadcom VMware vCenter: OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter. Federal remediation due date: 2027-01-02. Known ransomware use: Unknown.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-30T00:00:00Z",
+      "published_ct": "Dec 29, 2026 6:00 CST",
+      "published_ct_short": "Dec 29, 6:00 CST",
+      "published_date_ct": "2026-12-29",
+      "age_hours": 66.7,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 98,
+      "advisory_id": "CVE-2026-149566",
+      "cves": [
+        "CVE-2026-149566",
+        "CVE-2026-151754",
+        "CVE-2026-41225",
+        "CVE-2022-0342",
+        "CVE-2026-142383",
+        "CVE-2026-131524",
+        "CVE-2026-123903",
+        "CVE-2026-147577"
+      ],
+      "cvss": 10.0,
+      "is_kev": true,
+      "kev_due": "2027-01-02",
+      "kev_ransomware": "Unknown",
+      "vendors": [
+        "Broadcom / VMware"
+      ],
       "protocols": [],
       "sectors": [
         "Cross-Sector OT"
       ],
       "purdue_levels": [
-        "L3.5"
+        "L4/5"
       ],
+      "mitre_ics_tactics": [
+        "Execution"
+      ],
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": "",
+      "mitre_inferred": true
+    },
+    {
+      "id": "f0c129382536",
+      "kind": "advisory",
+      "title": "SSA-723487: RADIUS Protocol Susceptible to Forgery Attacks (CVE-2024-3596) - Impact to SCALANCE, RUGGEDCOM and Related Products",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-723487.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "RADIUS Protocol under RFC 2865 is susceptible to forgery attacks by a local attacker who can modify any valid Response (Access-Accept, Access-Reject, or Access-Challenge) to any other response using a chosen-prefix collision attack against MD5 Response Authenticator signature.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-30T00:00:00Z",
+      "published_ct": "Dec 29, 2026 6:00 PM CST",
+      "published_ct_short": "Dec 29, 6:00 PM CST",
+      "published_date_ct": "2026-12-29",
+      "published_date_label": "Jul 8, 2024",
+      "first_published_iso": "2024-07-09T00:00:00Z",
+      "first_published_ct": "Jul 8, 2024",
+      "updated_iso": "2026-12-30T00:00:00Z",
+      "updated_ct": "Dec 29, 2026",
+      "age_hours": 70.3,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 73,
+      "advisory_id": "SSA-723487",
+      "cves": [
+        "CVE-2024-3596"
+      ],
+      "cvss": 9.0,
+      "epss": 0.1356,
+      "epss_percentile": 0.9669,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "RUGGEDCOM CROSSBOW",
+        "RUGGEDCOM CROSSBOW < V5.6",
+        "RUGGEDCOM i800",
+        "RUGGEDCOM i800 < V4.3.11",
+        "RUGGEDCOM i800NC",
+        "RUGGEDCOM i800NC < V4.3.11"
+      ],
+      "fixed_versions": [
+        "Conﬁgure the RADIUS server to require the presence of a Message-Authenticator attribute in all Access-Request packets from RADIUS client devices that support it",
+        "Restrict access to the networks where RADIUS messages are exchanged (e.g., send RADIUS traffic via management network or a dedicated VLAN)",
+        "Currently no fix is planned"
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Inventory affected versions and apply the vendor fix or compensating control in the next maintenance window.",
+      "first_seen_date_ct": "2026-12-29"
+    },
+    {
+      "id": "4ce70b31679f",
+      "kind": "advisory",
+      "title": "SSA-096728: Multiple Vulnerabilities in RUGGEDCOM ROS Devices",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-096728.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Affected devices do not properly validate the signature algorithm of TLS certificates, accepting certificates signed with cryptographically weak algorithms (MD5, SHA1_RSA, SHA224_RSA) during TLS handshake processing. This could allow an unauthenticated remote attacker to perform a man-in-the-middle attack against the TLS server of the affected device, compromising the confidentiality and...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-30T00:00:00Z",
+      "published_ct": "Dec 29, 2026 6:00 PM CST",
+      "published_ct_short": "Dec 29, 6:00 PM CST",
+      "published_date_ct": "2026-12-29",
+      "published_date_label": "Dec 29, 2026",
+      "first_published_iso": "2026-12-30T00:00:00Z",
+      "first_published_ct": "Dec 29, 2026",
+      "updated_iso": "2026-12-30T00:00:00Z",
+      "updated_ct": "Dec 29, 2026",
+      "age_hours": 70.3,
+      "category": "advisories",
+      "severity": "high",
+      "score": 66,
+      "advisory_id": "SSA-096728",
+      "cves": [
+        "CVE-2026-68774",
+        "CVE-2026-85112"
+      ],
+      "cvss": 7.4,
+      "epss": 0.0031,
+      "epss_percentile": 0.2449,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "RUGGEDCOM i800",
+        "RUGGEDCOM i800 >= V4.3",
+        "RUGGEDCOM i801",
+        "RUGGEDCOM i801 >= V4.3",
+        "RUGGEDCOM i802",
+        "RUGGEDCOM i802 >= V4.3"
+      ],
+      "fixed_versions": [
+        "Configure a strong ECC-based TLS certificate for webserver.",
+        "Deactivate the webserver if not required, and if deactivation is supported by the product.",
+        "Restrict access to port 80/tcp and 443/tcp to trusted IP addresses only."
+      ],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2026-12-29"
+    },
+    {
+      "id": "d570318631aa",
+      "kind": "advisory",
+      "title": "SSA-995096: Denial-of-Service Vulnerability in RUGGEDCOM ROS Devices",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-995096.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Affected devices do not properly limit resources allocated to unauthenticated management connections, allowing connections to remain open indefinitely without timing out. This could allow an unauthenticated remote attacker to deny access to the device's network management interfaces for as long as the attacker keeps the connection open.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-30T00:00:00Z",
+      "published_ct": "Dec 29, 2026 6:00 PM CST",
+      "published_ct_short": "Dec 29, 6:00 PM CST",
+      "published_date_ct": "2026-12-29",
+      "published_date_label": "Dec 29, 2026",
+      "first_published_iso": "2026-12-30T00:00:00Z",
+      "first_published_ct": "Dec 29, 2026",
+      "updated_iso": "2026-12-30T00:00:00Z",
+      "updated_ct": "Dec 29, 2026",
+      "age_hours": 70.3,
+      "category": "advisories",
+      "severity": "high",
+      "score": 66,
+      "advisory_id": "SSA-995096",
+      "cves": [
+        "CVE-2026-137675"
+      ],
+      "cvss": 7.5,
+      "epss": 0.0052,
+      "epss_percentile": 0.4523,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "RUGGEDCOM RMC8388 V5.X",
+        "RUGGEDCOM RMC8388 V5.X < V5.11.0",
+        "RUGGEDCOM RS416Pv2 V5.X",
+        "RUGGEDCOM RS416Pv2 V5.X < V5.11.0",
+        "RUGGEDCOM RS416v2 V5.X",
+        "RUGGEDCOM RS416v2 V5.X < V5.11.0"
+      ],
+      "fixed_versions": [
+        "Update to V5.11.0 or later version"
+      ],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2026-12-29"
     }
+  ],
+  "it_items": [],
+  "purdue_counts": [
+    {
+      "level": "L4/5",
+      "count": 3,
+      "critical": 2,
+      "high": 1
+    },
+    {
+      "level": "L3.5",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L3",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L2",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L1",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L0",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "Unknown",
+      "count": 5,
+      "critical": 2,
+      "high": 2
+    }
+  ],
+  "sector_counts": [
+    {
+      "name": "Manufacturing",
+      "count": 2
+    },
+    {
+      "name": "Cross-Sector OT",
+      "count": 1
+    }
+  ],
+  "protocol_counts": [],
+  "mitre_counts": [
+    {
+      "name": "Execution",
+      "count": 1
+    }
+  ],
+  "category_counts": {
+    "advisories": 5,
+    "incidents": 2,
+    "standards": 1
+  },
+  "vendors": [
+    "Siemens",
+    "Broadcom / VMware",
+    "Phoenix Contact"
   ]
 }

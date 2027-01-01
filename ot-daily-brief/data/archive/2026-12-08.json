@@ -1,29 +1,29 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "3.0",
   "is_rolling_latest": false,
+  "is_daily_brief": false,
   "brief_date_ct": "2026-12-08",
-  "latest_story_date_ct": "2026-12-08",
-  "generated_at_iso": "2027-01-01T18:41:34Z",
-  "generated_at_ct": "Jan 1, 2027 12:41 CST",
-  "timezone": "America/Chicago (CST)",
-  "threat_level": "ELEVATED",
-  "threat_index": 53,
-  "headline": "Dec 8, 2026 archive: 2 OT/ICS news stories and 9 advisories (3 KEV matches).",
+  "generated_at_iso": "2027-01-01T22:22:34Z",
+  "generated_at_ct": "Jan 1, 2027 4:22 PM CST",
+  "threat_level": "GUARDED",
+  "threat_index": 16,
+  "threat_delta": null,
+  "threat_drivers": [],
+  "headline": "Dec 8, 2026: 1 story and 23 advisories.",
+  "summary": "Our Cybersecurity Predictions for 2027",
   "takeaways": [
-    "Top headline: Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity (SecurityWeek ICS/OT).",
-    "Primary sector focus: Cross-Sector OT. Primary Purdue zone: L1.",
-    "Key vendors mentioned: Cisco, WAGO."
+    "Our Cybersecurity Predictions for 2027 — "
   ],
   "stats": {
-    "total_signals": 11,
-    "story_count": 2,
-    "advisories_count": 9,
-    "kev_count": 3,
-    "critical_count": 3,
-    "high_count": 0,
-    "sources_online": 27,
-    "sources_total": 27,
-    "unique_cves": 4
+    "total_signals": 24,
+    "story_count": 1,
+    "advisories_count": 23,
+    "kev_count": 8,
+    "critical_count": 9,
+    "high_count": 9,
+    "sources_online": 28,
+    "sources_total": 31,
+    "unique_cves": 31
   },
   "velocity_14d": [
     {
@@ -77,10 +77,10 @@
     {
       "date": "2026-12-01",
       "label": "Dec 1",
-      "stories": 2,
-      "advisories": 5,
-      "total": 7,
-      "critical_high": 0
+      "stories": 1,
+      "advisories": 8,
+      "total": 9,
+      "critical_high": 2
     },
     {
       "date": "2026-12-02",
@@ -126,112 +126,70 @@
       "date": "2026-12-07",
       "label": "Dec 7",
       "stories": 1,
-      "advisories": 1,
-      "total": 2,
-      "critical_high": 0
+      "advisories": 4,
+      "total": 5,
+      "critical_high": 2
     },
     {
       "date": "2026-12-08",
       "label": "Dec 8",
-      "stories": 2,
-      "advisories": 9,
-      "total": 11,
-      "critical_high": 3
+      "stories": 1,
+      "advisories": 23,
+      "total": 24,
+      "critical_high": 18
     }
-  ],
-  "purdue_counts": [
-    {
-      "level": "L4/5",
-      "count": 5,
-      "critical": 3,
-      "high": 0
-    },
-    {
-      "level": "L3.5",
-      "count": 1,
-      "critical": 1,
-      "high": 0
-    },
-    {
-      "level": "L3",
-      "count": 2,
-      "critical": 0,
-      "high": 0
-    },
-    {
-      "level": "L2",
-      "count": 2,
-      "critical": 0,
-      "high": 0
-    },
-    {
-      "level": "L1",
-      "count": 6,
-      "critical": 0,
-      "high": 0
-    },
-    {
-      "level": "L0",
-      "count": 0,
-      "critical": 0,
-      "high": 0
-    }
-  ],
-  "sector_counts": [
-    {
-      "name": "Cross-Sector OT",
-      "count": 11
-    }
-  ],
-  "protocol_counts": [
-    {
-      "name": "HTTP/HTTPS API",
-      "count": 1
-    },
-    {
-      "name": "SSH / Telnet / RDP",
-      "count": 1
-    }
-  ],
-  "mitre_counts": [
-    {
-      "name": "Execution",
-      "count": 3
-    },
-    {
-      "name": "Impair Process Control",
-      "count": 3
-    },
-    {
-      "name": "Initial Access",
-      "count": 1
-    },
-    {
-      "name": "Privilege Escalation",
-      "count": 1
-    }
-  ],
-  "category_counts": {
-    "research": 2,
-    "advisories": 9
-  },
-  "vendors": [
-    "Cisco",
-    "WAGO"
   ],
   "source_health": [
     {
-      "id": "cert-vde",
-      "name": "CERT@VDE",
+      "id": "claroty-team82",
+      "name": "Claroty Team82",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://claroty.com/team82/disclosure-dashboard",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 77,
+      "error": "",
+      "newest_item_iso": "2026-03-12T13:38:00Z",
+      "newest_item_ct": "Mar 12, 2026",
+      "stale": true,
+      "required": false
+    },
+    {
+      "id": "paloalto-psirt",
+      "name": "Palo Alto Networks PSIRT",
       "pillar": "Advisories & KEVs",
       "tier": 1,
       "kind": "advisory",
-      "homepage": "https://certvde.com/en/advisories/",
+      "homepage": "https://security.paloaltonetworks.com/",
       "status": "ok",
-      "raw_count": 30,
-      "ot_count": 30,
-      "latency_ms": 3305,
-      "error": ""
+      "raw_count": 25,
+      "ot_count": 14,
+      "latency_ms": 250,
+      "error": "",
+      "newest_item_iso": "2026-12-24T10:14:00Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "siemens-productcert",
+      "name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://cert-portal.siemens.com/",
+      "status": "ok",
+      "raw_count": 18,
+      "ot_count": 18,
+      "latency_ms": 430,
+      "error": "",
+      "newest_item_iso": "2027-01-01T00:00:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "cisa-kev",
@@ -243,47 +201,46 @@
       "status": "ok",
       "raw_count": 20,
       "ot_count": 20,
-      "latency_ms": 3084,
-      "error": ""
+      "latency_ms": 293,
+      "error": "",
+      "newest_item_iso": "2026-12-30T18:00:00Z",
+      "newest_item_ct": "Dec 30, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "siemens-productcert",
-      "name": "Siemens ProductCERT",
+      "id": "fortinet-psirt",
+      "name": "Fortinet PSIRT",
       "pillar": "Advisories & KEVs",
       "tier": 1,
       "kind": "advisory",
-      "homepage": "https://cert-portal.siemens.com/",
+      "homepage": "https://www.fortiguard.com/psirt",
       "status": "ok",
-      "raw_count": 15,
-      "ot_count": 15,
-      "latency_ms": 4094,
-      "error": ""
+      "raw_count": 30,
+      "ot_count": 4,
+      "latency_ms": 565,
+      "error": "",
+      "newest_item_iso": "2026-12-14T07:00:00Z",
+      "newest_item_ct": "Dec 14, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "securityweek-ics",
-      "name": "SecurityWeek ICS/OT",
-      "pillar": "Dedicated OT Press",
+      "id": "cisco-psirt",
+      "name": "Cisco PSIRT",
+      "pillar": "Advisories & KEVs",
       "tier": 1,
-      "kind": "story",
-      "homepage": "https://www.securityweek.com/category/ics-ot/",
+      "kind": "advisory",
+      "homepage": "https://sec.cloudapps.cisco.com/security/center/publicationListing.x",
       "status": "ok",
-      "raw_count": 10,
-      "ot_count": 10,
-      "latency_ms": 1450,
-      "error": ""
-    },
-    {
-      "id": "industrial-cyber",
-      "name": "Industrial Cyber",
-      "pillar": "Dedicated OT Press",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://industrialcyber.co/",
-      "status": "ok",
-      "raw_count": 9,
-      "ot_count": 9,
-      "latency_ms": 3136,
-      "error": ""
+      "raw_count": 30,
+      "ot_count": 3,
+      "latency_ms": 607,
+      "error": "",
+      "newest_item_iso": "2026-12-21T21:31:42Z",
+      "newest_item_ct": "Dec 21, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "waterfall-security",
@@ -295,216 +252,29 @@
       "status": "ok",
       "raw_count": 10,
       "ot_count": 8,
-      "latency_ms": 1904,
-      "error": ""
+      "latency_ms": 132,
+      "error": "",
+      "newest_item_iso": "2026-12-24T09:12:22Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "ot-labs-watch",
-      "name": "OT Research Labs Watch",
-      "pillar": "Threat Research Labs",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://www.dragos.com/blog/",
-      "status": "ok",
-      "raw_count": 7,
-      "ot_count": 7,
-      "latency_ms": 633,
-      "error": ""
-    },
-    {
-      "id": "kaspersky-ics-cert",
-      "name": "Kaspersky ICS CERT",
-      "pillar": "Threat Research Labs",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://ics-cert.kaspersky.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 6,
-      "latency_ms": 2881,
-      "error": ""
-    },
-    {
-      "id": "cisa-ics-csaf",
-      "name": "CISA ICS Advisories (CSAF)",
+      "id": "cisa-ics-medical",
+      "name": "CISA ICS Medical Advisories",
       "pillar": "Advisories & KEVs",
       "tier": 1,
       "kind": "advisory",
-      "homepage": "https://www.cisa.gov/news-events/cybersecurity-advisories?f%5B0%5D=advisory_type%3A95",
+      "homepage": "https://www.cisa.gov/news-events/ics-medical-advisories",
       "status": "ok",
-      "raw_count": 5,
-      "ot_count": 5,
-      "latency_ms": 2066,
-      "error": ""
-    },
-    {
-      "id": "dale-peterson",
-      "name": "Dale Peterson (ICS Catalyst)",
-      "pillar": "Standards & Practitioners",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://dale-peterson.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 5,
-      "latency_ms": 1897,
-      "error": ""
-    },
-    {
-      "id": "ot-policy-wire",
-      "name": "OT Cyber Policy & Incidents Wire",
-      "pillar": "Standards & Practitioners",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://news.google.com/",
-      "status": "ok",
-      "raw_count": 8,
-      "ot_count": 4,
-      "latency_ms": 461,
-      "error": ""
-    },
-    {
-      "id": "dark-reading",
-      "name": "Dark Reading",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.darkreading.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 3,
-      "latency_ms": 1375,
-      "error": ""
-    },
-    {
-      "id": "bleepingcomputer-ot",
-      "name": "BleepingComputer OT & Infra",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.bleepingcomputer.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 2,
-      "latency_ms": 718,
-      "error": ""
-    },
-    {
-      "id": "cyberscoop",
-      "name": "CyberScoop",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://cyberscoop.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 1,
-      "latency_ms": 615,
-      "error": ""
-    },
-    {
-      "id": "cybersecurity-dive",
-      "name": "Cybersecurity Dive",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.cybersecuritydive.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 1,
-      "latency_ms": 388,
-      "error": ""
-    },
-    {
-      "id": "google-threat-intel",
-      "name": "Google Threat Intel (Mandiant)",
-      "pillar": "Threat Research Labs",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://cloud.google.com/blog/topics/threat-intelligence",
-      "status": "ok",
-      "raw_count": 20,
-      "ot_count": 1,
-      "latency_ms": 2824,
-      "error": ""
-    },
-    {
-      "id": "help-net-security",
-      "name": "Help Net Security",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.helpnetsecurity.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 1,
-      "latency_ms": 535,
-      "error": ""
-    },
-    {
-      "id": "cisco-talos",
-      "name": "Cisco Talos",
-      "pillar": "Threat Research Labs",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://blog.talosintelligence.com/",
-      "status": "ok",
-      "raw_count": 15,
-      "ot_count": 0,
-      "latency_ms": 1878,
-      "error": ""
-    },
-    {
-      "id": "claroty-team82",
-      "name": "Claroty Team82",
-      "pillar": "Threat Research Labs",
-      "tier": 1,
-      "kind": "advisory",
-      "homepage": "https://claroty.com/team82/disclosure-dashboard",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 0,
-      "latency_ms": 1411,
-      "error": ""
-    },
-    {
-      "id": "infosecurity-mag",
-      "name": "Infosecurity Magazine",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.infosecurity-magazine.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 0,
-      "latency_ms": 1213,
-      "error": ""
-    },
-    {
-      "id": "microsoft-security",
-      "name": "Microsoft Security Blog",
-      "pillar": "Threat Research Labs",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.microsoft.com/en-us/security/blog/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 0,
-      "latency_ms": 2013,
-      "error": ""
-    },
-    {
-      "id": "nist-cyber-insights",
-      "name": "NIST Cybersecurity Insights",
-      "pillar": "Standards & Practitioners",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.nist.gov/blogs/cybersecurity-insights",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 0,
-      "latency_ms": 551,
-      "error": ""
+      "raw_count": 6,
+      "ot_count": 6,
+      "latency_ms": 885,
+      "error": "",
+      "newest_item_iso": "2026-12-17T22:00:00Z",
+      "newest_item_ct": "Dec 17, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "palo-alto-unit42",
@@ -516,34 +286,46 @@
       "status": "ok",
       "raw_count": 15,
       "ot_count": 0,
-      "latency_ms": 547,
-      "error": ""
+      "latency_ms": 95,
+      "error": "",
+      "newest_item_iso": "2026-12-31T15:00:31Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "sans-isc",
-      "name": "SANS Internet Storm Center",
+      "id": "dale-peterson",
+      "name": "Dale Peterson (ICS Catalyst)",
       "pillar": "Standards & Practitioners",
-      "tier": 2,
+      "tier": 1,
       "kind": "story",
-      "homepage": "https://isc.sans.edu/",
+      "homepage": "https://dale-peterson.com/",
       "status": "ok",
       "raw_count": 10,
-      "ot_count": 0,
-      "latency_ms": 546,
-      "error": ""
+      "ot_count": 3,
+      "latency_ms": 413,
+      "error": "",
+      "newest_item_iso": "2026-12-16T04:20:11Z",
+      "newest_item_ct": "Dec 15, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "the-hacker-news",
-      "name": "The Hacker News",
-      "pillar": "Critical Infra News",
+      "id": "cisco-talos",
+      "name": "Cisco Talos",
+      "pillar": "Threat Research Labs",
       "tier": 2,
       "kind": "story",
-      "homepage": "https://thehackernews.com/",
+      "homepage": "https://blog.talosintelligence.com/",
       "status": "ok",
-      "raw_count": 30,
+      "raw_count": 15,
       "ot_count": 0,
-      "latency_ms": 731,
-      "error": ""
+      "latency_ms": 143,
+      "error": "",
+      "newest_item_iso": "2026-12-17T19:00:00Z",
+      "newest_item_ct": "Dec 17, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "the-record",
@@ -555,8 +337,148 @@
       "status": "ok",
       "raw_count": 5,
       "ot_count": 0,
-      "latency_ms": 279,
-      "error": ""
+      "latency_ms": 96,
+      "error": "",
+      "newest_item_iso": "2026-12-31T14:37:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "kaspersky-ics-cert",
+      "name": "Kaspersky ICS CERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://ics-cert.kaspersky.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 4,
+      "latency_ms": 1173,
+      "error": "",
+      "newest_item_iso": "2026-12-28T09:38:05Z",
+      "newest_item_ct": "Dec 28, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "help-net-security",
+      "name": "Help Net Security",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.helpnetsecurity.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 48,
+      "error": "",
+      "newest_item_iso": "2026-12-31T06:00:49Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cybersecurity-dive",
+      "name": "Cybersecurity Dive",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.cybersecuritydive.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 2,
+      "latency_ms": 104,
+      "error": "",
+      "newest_item_iso": "2026-12-31T13:27:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "infosecurity-mag",
+      "name": "Infosecurity Magazine",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.infosecurity-magazine.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 2,
+      "latency_ms": 199,
+      "error": "",
+      "newest_item_iso": "2026-12-24T11:15:00Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cyberscoop",
+      "name": "CyberScoop",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://cyberscoop.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 2,
+      "latency_ms": 38,
+      "error": "",
+      "newest_item_iso": "2026-12-31T18:34:16Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cert-vde",
+      "name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://certvde.com/en/advisories/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 30,
+      "latency_ms": 1636,
+      "error": "",
+      "newest_item_iso": "2026-12-10T11:00:00Z",
+      "newest_item_ct": "Dec 10, 2026",
+      "stale": true,
+      "required": false
+    },
+    {
+      "id": "the-hacker-news",
+      "name": "The Hacker News",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://thehackernews.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 2,
+      "latency_ms": 160,
+      "error": "",
+      "newest_item_iso": "2027-01-01T11:30:00Z",
+      "newest_item_ct": "Jan 1, 2027",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "nist-cyber-insights",
+      "name": "NIST Cybersecurity Insights",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.nist.gov/blogs/cybersecurity-insights",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 119,
+      "error": "",
+      "newest_item_iso": "2026-12-09T12:00:00Z",
+      "newest_item_ct": "Dec 9, 2026",
+      "stale": true,
+      "required": false
     },
     {
       "id": "utility-dive",
@@ -568,49 +490,185 @@
       "status": "ok",
       "raw_count": 10,
       "ot_count": 0,
-      "latency_ms": 346,
-      "error": ""
+      "latency_ms": 95,
+      "error": "",
+      "newest_item_iso": "2026-12-24T14:52:44Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "industrial-cyber",
+      "name": "Industrial Cyber",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://industrialcyber.co/",
+      "status": "ok",
+      "raw_count": 9,
+      "ot_count": 8,
+      "latency_ms": 1474,
+      "error": "",
+      "newest_item_iso": "2026-12-21T08:17:02Z",
+      "newest_item_ct": "Dec 21, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "sans-isc",
+      "name": "SANS Internet Storm Center",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://isc.sans.edu/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 0,
+      "latency_ms": 270,
+      "error": "",
+      "newest_item_iso": "2027-01-01T13:20:57Z",
+      "newest_item_ct": "Jan 1, 2027",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cisa-ics-rss",
+      "name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://www.cisa.gov/news-events/ics-advisories",
+      "status": "ok",
+      "raw_count": 70,
+      "ot_count": 70,
+      "latency_ms": 2049,
+      "error": "",
+      "newest_item_iso": "2026-12-23T18:18:00Z",
+      "newest_item_ct": "Dec 23, 2026",
+      "stale": false,
+      "required": true
+    },
+    {
+      "id": "google-threat-intel",
+      "name": "Google Threat Intel (Mandiant)",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://cloud.google.com/blog/topics/threat-intelligence",
+      "status": "ok",
+      "raw_count": 20,
+      "ot_count": 0,
+      "latency_ms": 1511,
+      "error": "",
+      "newest_item_iso": "2026-12-10T10:00:00Z",
+      "newest_item_ct": "Dec 10, 2026",
+      "stale": true,
+      "required": false
+    },
+    {
+      "id": "microsoft-security",
+      "name": "Microsoft Security Blog",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.microsoft.com/en-us/security/blog/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 2085,
+      "error": "",
+      "newest_item_iso": "2026-12-31T20:00:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "dark-reading",
+      "name": "Dark Reading",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.darkreading.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 2,
+      "latency_ms": 1940,
+      "error": "",
+      "newest_item_iso": "2027-02-09T16:00:00Z",
+      "newest_item_ct": "Feb 9, 2027",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "securityweek-ics",
+      "name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://www.securityweek.com/category/ics-ot/",
+      "status": "error",
+      "raw_count": 0,
+      "ot_count": 0,
+      "latency_ms": 3282,
+      "error": "HTTP Error 403: Forbidden",
+      "newest_item_iso": "",
+      "newest_item_ct": "",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "ot-labs-watch",
+      "name": "OT Research Labs Watch",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://www.dragos.com/blog/",
+      "status": "error",
+      "raw_count": 0,
+      "ot_count": 0,
+      "latency_ms": 26461,
+      "error": "HTTP Error 503: Service Unavailable",
+      "newest_item_iso": "",
+      "newest_item_ct": "",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "ot-policy-wire",
+      "name": "OT Cyber Policy & Incidents Wire",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://news.google.com/",
+      "status": "ok",
+      "raw_count": 9,
+      "ot_count": 3,
+      "latency_ms": 9536,
+      "error": "",
+      "newest_item_iso": "2026-12-31T08:35:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "bleepingcomputer-ot",
+      "name": "BleepingComputer OT & Infra",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.bleepingcomputer.com/",
+      "status": "error",
+      "raw_count": 0,
+      "ot_count": 0,
+      "latency_ms": 26089,
+      "error": "HTTP Error 503: Service Unavailable",
+      "newest_item_iso": "",
+      "newest_item_ct": "",
+      "stale": false,
+      "required": false
     }
   ],
   "stories": [
-    {
-      "id": "3041ca69d694",
-      "kind": "story",
-      "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
-      "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
-      "source": "SecurityWeek ICS/OT",
-      "source_id": "securityweek-ics",
-      "feed_name": "SecurityWeek ICS/OT",
-      "pillar": "Dedicated OT Press",
-      "tier": 1,
-      "summary": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity appeared first on SecurityWeek .",
-      "read_minutes": 2,
-      "published_iso": "2026-12-08T16:00:00Z",
-      "published_ct": "Dec 8, 2026 10:00 CST",
-      "published_ct_short": "Dec 8, 10:00 CST",
-      "published_date_ct": "2026-12-08",
-      "age_hours": 578.7,
-      "category": "research",
-      "severity": "info",
-      "score": 60,
-      "advisory_id": "",
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "kev_due": "",
-      "kev_ransomware": "",
-      "vendors": [],
-      "protocols": [],
-      "sectors": [
-        "Cross-Sector OT"
-      ],
-      "purdue_levels": [
-        "L3",
-        "L4/5"
-      ],
-      "mitre_ics_tactics": [],
-      "corroborated_by": []
-    },
     {
       "id": "6572ee228502",
       "kind": "story",
@@ -643,14 +701,354 @@
         "Cross-Sector OT"
       ],
       "purdue_levels": [
-        "L3",
-        "L4/5"
+        "Unknown"
       ],
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": "",
+      "mitre_inferred": false,
+      "purdue_inferred": true
     }
   ],
   "advisories": [
+    {
+      "id": "035cfc0d6633",
+      "kind": "advisory",
+      "title": "ICSA-26-321-03: Siemens Industrial Automation Software Products",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T07:00:00Z",
+      "published_ct": "Dec 8, 2026 1:00 AM CST",
+      "published_ct_short": "Dec 8, 1:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Nov 9, 2026",
+      "first_published_iso": "2026-11-10T00:00:00Z",
+      "first_published_ct": "Nov 9, 2026",
+      "updated_iso": "2026-12-08T07:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.4,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 92,
+      "advisory_id": "ICSA-26-321-03",
+      "cves": [
+        "CVE-2026-111497"
+      ],
+      "cvss": 9.8,
+      "epss": 1.0,
+      "epss_percentile": 0.9999,
+      "is_kev": true,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "COMOS Walkinside",
+        "gDAP (gPROMS Digital Application Platform)",
+        "INTRALOG WMS Kronos",
+        "INTRALOG WMS Kronos running in a virtual machine environment",
+        "INTRALOG WMS Kronos running in a containerized environment",
+        "Project Server Web Administration Tool"
+      ],
+      "fixed_versions": [
+        "Temporarily disable Brotli compression and decompression at the application or proxy layer if it is not strictly required",
+        "Temporarily disable Brotli compression and decompression at the application or proxy layer if it is not strictly required. In IIS Manager, select the PCS neo Web Site, open \"Request Filtering\" > \"Rules\", click \"Add Filtering Rule\", enter Name \"CVE-2026-111497\", Scan Headers...",
+        "Currently no fix is planned"
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [
+        "Execution"
+      ],
+      "mitre_inferred": true,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Confirm whether this product is in our estate and remediate or isolate it before the KEV due date.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "2cc737c3085f",
+      "kind": "advisory",
+      "title": "ICSA-26-316-05: Siemens RUGGEDCOM APE1808",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-05",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T07:00:00Z",
+      "published_ct": "Dec 8, 2026 1:00 AM CST",
+      "published_ct_short": "Dec 8, 1:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Oct 22, 2026",
+      "first_published_iso": "2026-10-23T00:00:00Z",
+      "first_published_ct": "Oct 22, 2026",
+      "updated_iso": "2026-12-08T07:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.4,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 92,
+      "advisory_id": "ICSA-26-316-05",
+      "cves": [
+        "CVE-2026-109618",
+        "CVE-2026-109619",
+        "CVE-2026-111497"
+      ],
+      "cvss": 9.8,
+      "epss": 1.0,
+      "epss_percentile": 1.0,
+      "is_kev": true,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "RUGGEDCOM APE1808",
+        "RUGGEDCOM APE1808 with Palo Alto Networks PAN-OS (10.2 All, 11.1 All, 11.2 All, 12.1 All, 12.2 All)"
+      ],
+      "fixed_versions": [
+        "Contact customer support to receive additional patch and update information."
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Confirm whether this product is in our estate and remediate or isolate it before the KEV due date.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "1e870ff8b3fe",
+      "kind": "advisory",
+      "title": "ICSA-26-316-03: Siemens Industrial Edge Management",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-03",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T07:00:00Z",
+      "published_ct": "Dec 8, 2026 1:00 AM CST",
+      "published_ct_short": "Dec 8, 1:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Oct 29, 2026",
+      "first_published_iso": "2026-10-30T00:00:00Z",
+      "first_published_ct": "Oct 29, 2026",
+      "updated_iso": "2026-12-08T07:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.4,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 92,
+      "advisory_id": "ICSA-26-316-03",
+      "cves": [
+        "CVE-2026-111497"
+      ],
+      "cvss": 9.8,
+      "epss": 1.0,
+      "epss_percentile": 0.9999,
+      "is_kev": true,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "Cloud Connector Configurator",
+        "Cloud Connector Configurator < V1.24.3",
+        "Common Configurator (CC on IEM)",
+        "Common Configurator on Device (CC on Edge)",
+        "Common Configurator on Device (CC on Edge) < V2.7.2",
+        "Data Flow Monitoring"
+      ],
+      "fixed_versions": [
+        "Uninstall all Management Applications and protect your IEM instance with a Firewall/WAF until a fix is available",
+        "Currently no fix is available",
+        "Update to V1.15.1 or later version"
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [
+        "Execution"
+      ],
+      "mitre_inferred": true,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Confirm whether this product is in our estate and remediate or isolate it before the KEV due date.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "faa4a260adc3",
+      "kind": "advisory",
+      "title": "ICSA-26-316-02: Siemens Desigo, Gridscale",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-02",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T07:00:00Z",
+      "published_ct": "Dec 8, 2026 1:00 AM CST",
+      "published_ct_short": "Dec 8, 1:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Oct 29, 2026",
+      "first_published_iso": "2026-10-30T00:00:00Z",
+      "first_published_ct": "Oct 29, 2026",
+      "updated_iso": "2026-12-08T07:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.4,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 92,
+      "advisory_id": "ICSA-26-316-02",
+      "cves": [
+        "CVE-2026-111497"
+      ],
+      "cvss": 9.8,
+      "epss": 1.0,
+      "epss_percentile": 0.9999,
+      "is_kev": true,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "blueplanet 100 NX3 M8",
+        "blueplanet 125 NX3 M10",
+        "blueplanet 87.0 TL3 – 165 TL3 (GEN1 / GEN2)",
+        "blueplanet gridsave 100 – 165 TL3 (HV)",
+        "blueplanet gridsave 92 – 137 TL3 (GEN1 / GEN2)",
+        "Desigo CC family V8"
+      ],
+      "fixed_versions": [
+        "Temporarily disable Brotli compression and decompression at the application or proxy layer if it is not strictly required.",
+        "Currently no fix is planned",
+        "Update to V36.8.0 or later version"
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [
+        "Execution"
+      ],
+      "mitre_inferred": true,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Confirm whether this product is in our estate and remediate or isolate it before the KEV due date.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "e57aef2c4616",
+      "kind": "advisory",
+      "title": "ICSA-26-316-01: Siemens Building Automation and Energy Products",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-01",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T07:00:00Z",
+      "published_ct": "Dec 8, 2026 1:00 AM CST",
+      "published_ct_short": "Dec 8, 1:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Oct 25, 2026",
+      "first_published_iso": "2026-10-26T00:00:00Z",
+      "first_published_ct": "Oct 25, 2026",
+      "updated_iso": "2026-12-08T07:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.4,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 92,
+      "advisory_id": "ICSA-26-316-01",
+      "cves": [
+        "CVE-2026-109618",
+        "CVE-2026-109619"
+      ],
+      "cvss": 9.8,
+      "epss": 1.0,
+      "epss_percentile": 1.0,
+      "is_kev": true,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "AMIS TS",
+        "blueplanet 360 NX3 M6 WM OD IISX",
+        "blueplanet 360 NX3 M6 WM OD IISX < V2.001",
+        "blueplanet 360 NX3 M6 WM OD IISX - S",
+        "blueplanet 360 NX3 M6 WM OD IISX - S < V2.001",
+        "Building X"
+      ],
+      "fixed_versions": [
+        "Currently no fix is planned",
+        "Currently no fix is available",
+        "Update to V2.001 or later version Please contact customer service."
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [
+        "Building Automation"
+      ],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Confirm whether this product is in our estate and remediate or isolate it before the KEV due date.",
+      "first_seen_date_ct": "2027-01-01"
+    },
     {
       "id": "506ac7830297",
       "kind": "advisory",
@@ -675,7 +1073,7 @@
       "cves": [
         "CVE-2026-131530"
       ],
-      "cvss": null,
+      "cvss": 6.5,
       "is_kev": true,
       "kev_due": "2026-12-12",
       "kev_ransomware": "Unknown",
@@ -691,10 +1089,14 @@
         "L4/5"
       ],
       "mitre_ics_tactics": [
-        "Execution",
-        "Impair Process Control"
+        "Execution"
       ],
-      "corroborated_by": []
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": "",
+      "mitre_inferred": true,
+      "epss": 0.1192,
+      "epss_percentile": 0.9636
     },
     {
       "id": "3537a9f9c420",
@@ -720,7 +1122,7 @@
       "cves": [
         "CVE-2026-144435"
       ],
-      "cvss": null,
+      "cvss": 6.5,
       "is_kev": true,
       "kev_due": "2026-12-23",
       "kev_ransomware": "Unknown",
@@ -734,10 +1136,13 @@
       "purdue_levels": [
         "L4/5"
       ],
-      "mitre_ics_tactics": [
-        "Impair Process Control"
-      ],
-      "corroborated_by": []
+      "mitre_ics_tactics": [],
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": "",
+      "mitre_inferred": false,
+      "epss": 0.051,
+      "epss_percentile": 0.9286
     },
     {
       "id": "f050e8c860c8",
@@ -763,7 +1168,7 @@
       "cves": [
         "CVE-2026-145717"
       ],
-      "cvss": null,
+      "cvss": 9.8,
       "is_kev": true,
       "kev_due": "2026-12-12",
       "kev_ransomware": "Unknown",
@@ -775,10 +1180,548 @@
       "purdue_levels": [
         "L4/5"
       ],
-      "mitre_ics_tactics": [
-        "Impair Process Control"
+      "mitre_ics_tactics": [],
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": "",
+      "mitre_inferred": false,
+      "epss": 0.2149,
+      "epss_percentile": 0.9776
+    },
+    {
+      "id": "a019f92b6912",
+      "kind": "advisory",
+      "title": "ICSA-26-342-07: Siemens Industrial Edge Management Pro/Virtual",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and 21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T07:00:00Z",
+      "published_ct": "Dec 8, 2026 1:00 AM CST",
+      "published_ct_short": "Dec 8, 1:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Nov 17, 2026",
+      "first_published_iso": "2026-11-18T00:00:00Z",
+      "first_published_ct": "Nov 17, 2026",
+      "updated_iso": "2026-12-08T07:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.4,
+      "category": "advisories",
+      "severity": "high",
+      "score": 63,
+      "advisory_id": "ICSA-26-342-07",
+      "cves": [
+        "CVE-2026-114938"
       ],
-      "corroborated_by": []
+      "cvss": 8.1,
+      "epss": 0.8615,
+      "epss_percentile": 0.9974,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "Industrial Edge Device Kit",
+        "Industrial Edge Management Cloud",
+        "Industrial Edge Management Pro V1",
+        "Industrial Edge Management Pro V1 < V1.15.21",
+        "Industrial Edge Management Pro V2",
+        "Industrial Edge Management Pro V2 < V2.3.3"
+      ],
+      "fixed_versions": [
+        "Block direct internet access to IEM Pro / IEM Virtual IEMs should not be directly accessible from the Internet without restrictions. Inbound access should be limited to authorized sources through appropriate firewall rules, while outbound Internet connectivity should remain...",
+        "Update to V1.15.21 or later version",
+        "Update to V2.3.3 or later version"
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "purdue_inferred": false,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "1d6d57d7efb9",
+      "kind": "advisory",
+      "title": "ICSA-26-342-06: Siemens Industrial Edge",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "When NGINX Plus or NGINX Open Source is configured as a mail proxy, undisclosed traffic can cause a use-after-free in an nginx worker process. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR. Impact: A remote unauthenticated attacker may crash an nginx worker process or corrupt its memory...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T07:00:00Z",
+      "published_ct": "Dec 8, 2026 1:00 AM CST",
+      "published_ct_short": "Dec 8, 1:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Nov 19, 2026",
+      "first_published_iso": "2026-11-20T00:00:00Z",
+      "first_published_ct": "Nov 19, 2026",
+      "updated_iso": "2026-12-08T07:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.4,
+      "category": "advisories",
+      "severity": "high",
+      "score": 63,
+      "advisory_id": "ICSA-26-342-06",
+      "cves": [
+        "CVE-2026-113425",
+        "CVE-2026-121810",
+        "CVE-2026-123007",
+        "CVE-2026-123633",
+        "CVE-2026-123634"
+      ],
+      "cvss": 8.1,
+      "epss": 0.9065,
+      "epss_percentile": 0.9981,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "Industrial Edge Cloud Device (IECD)",
+        "Industrial Edge Device Kit - arm64",
+        "Industrial Edge Device Kit - x86-64",
+        "Industrial Edge Hub",
+        "Industrial Edge Management Cloud",
+        "Industrial Edge Management Pro V1"
+      ],
+      "fixed_versions": [
+        "Currently no fix is available",
+        "The following measure can be configured using a Web Application Firewall (WAF) or a reverse proxy: Disable HTTP/3/QUIC on affected services.",
+        "The following measure can be configured using a Web Application Firewall (WAF) or a reverse proxy: Disable HTTP/2 on affected listeners."
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "22f9633165ff",
+      "kind": "advisory",
+      "title": "ICSA-26-342-05: Siemens Desigo CC, Siveillance Control",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and 21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T07:00:00Z",
+      "published_ct": "Dec 8, 2026 1:00 AM CST",
+      "published_ct_short": "Dec 8, 1:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Nov 18, 2026",
+      "first_published_iso": "2026-11-19T00:00:00Z",
+      "first_published_ct": "Nov 18, 2026",
+      "updated_iso": "2026-12-08T07:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.4,
+      "category": "advisories",
+      "severity": "high",
+      "score": 63,
+      "advisory_id": "ICSA-26-342-05",
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "cvss": 8.1,
+      "epss": 0.8615,
+      "epss_percentile": 0.9974,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "Desigo CC Advanced Reporting V8",
+        "Desigo CC Advanced Reporting V9",
+        "Siveillance Control",
+        "Siveillance Control Pro"
+      ],
+      "fixed_versions": [
+        "Update Java to a version that addresses the vulnerability once available. Until the update can be applied, add the following parameter to the client's JVM startup arguments: -XX:-UseBASE64Intrinsics",
+        "Currently no fix is available"
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "purdue_inferred": false,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "998a60136e2d",
+      "kind": "advisory",
+      "title": "ICSA-26-342-04: Schneider Electric Oracle Java SE and OpenJDK",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "A CWE-122: Heap-based Buffer Overflow vulnerability exists in the Compiler component of Oracle Java SE, Oracle GraalVM for JDK, and Oracle GraalVM Enterprise Edition. The affected versions are: Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3 Oracle GraalVM for JDK: 17.0.21.0.3 and 21.0.13.0.3 Oracle GraalVM Enterprise Edition: 21.3.20.0.3 The vulnerability also...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T07:00:00Z",
+      "published_ct": "Dec 8, 2026 1:00 AM CST",
+      "published_ct_short": "Dec 8, 1:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Nov 24, 2026",
+      "first_published_iso": "2026-11-24T22:00:00Z",
+      "first_published_ct": "Nov 24, 2026",
+      "updated_iso": "2026-12-08T07:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.4,
+      "category": "advisories",
+      "severity": "high",
+      "score": 63,
+      "advisory_id": "ICSA-26-342-04",
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "cvss": 8.1,
+      "epss": 0.8615,
+      "epss_percentile": 0.9974,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Schneider Electric",
+        "Broadcom",
+        "Microsoft"
+      ],
+      "products": [
+        "Energy Management System Plus",
+        "Energy Management System Plus All Versions",
+        "EcoStruxure Energy Operation",
+        "EcoStruxure Energy Operation All Versions",
+        "PowerChute Network Shutdown",
+        "PowerChute Network Shutdown Version 5.2 and prior"
+      ],
+      "fixed_versions": [
+        "Schneider Electric is working on a remediation and will update this security notification when it becomes available. In the meantime, customers are strongly encouraged to apply the following mitigations to reduce the risk of exploitation: * Harden the network in Energy...",
+        "Schneider Electric is working on a remediation and will update this security notification when it becomes available. In the meantime, customers are strongly encouraged to apply the following mitigations to reduce the risk of exploitation: * Double-check and harden the network...",
+        "For remediation instructions, refer to https://www.se.com/us/en/faqs/FAQ000284669/"
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "purdue_inferred": false,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "65104bc3052b",
+      "kind": "advisory",
+      "title": "ICSA-26-342-02: CISA Malcolm",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Malcolm contains an information exposure vulnerability in the dashboard export API. When an error occurs during OpenSearch Dashboard export, the endpoint returns the raw exception type and message directly to authenticated users, potentially disclosing implementation details such as operator-configured hostnames, service URLs, certificate information, or other internal configuration data. The...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T06:00:00Z",
+      "published_ct": "Dec 8, 2026 12:00 AM CST",
+      "published_ct_short": "Dec 8, 12:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Dec 8, 2026",
+      "first_published_iso": "2026-12-08T06:00:00Z",
+      "first_published_ct": "Dec 8, 2026",
+      "updated_iso": "2026-12-08T06:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 592.4,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 58,
+      "advisory_id": "ICSA-26-342-02",
+      "cves": [
+        "CVE-2026-117672",
+        "CVE-2026-129519",
+        "CVE-2026-130431",
+        "CVE-2026-131908",
+        "CVE-2026-133559",
+        "CVE-2026-133567",
+        "CVE-2026-134586",
+        "CVE-2026-134901"
+      ],
+      "cvss": 9.3,
+      "epss": 0.0098,
+      "epss_percentile": 0.6423,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "CISA"
+      ],
+      "products": [
+        "Malcolm",
+        "CISA Malcolm <=v26.10.0"
+      ],
+      "fixed_versions": [
+        "These vulnerabilities have been addressed in Malcolm v26.11.0."
+      ],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Inventory affected versions and apply the vendor fix or compensating control in the next maintenance window.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "e0d9de4625ec",
+      "kind": "advisory",
+      "title": "ICSA-26-342-03: Hitachi Energy RTU500 series CMU",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "RTU500 contains a denial-of-service vulnerability in its IEC 61850 MMS server implementation. A malicious user with access to the IEC 61850 interface can trigger improper handling of asynchronous control operations involving special response and timing criteria. This may result in access to invalid memory structures, leading to a software exception, loss of IEC 61850 communications, or device...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T07:00:00Z",
+      "published_ct": "Dec 8, 2026 1:00 AM CST",
+      "published_ct_short": "Dec 8, 1:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Nov 23, 2026",
+      "first_published_iso": "2026-11-24T00:00:00Z",
+      "first_published_ct": "Nov 23, 2026",
+      "updated_iso": "2026-12-08T07:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.4,
+      "category": "advisories",
+      "severity": "high",
+      "score": 54,
+      "advisory_id": "ICSA-26-342-03",
+      "cves": [
+        "CVE-2026-10765",
+        "CVE-2026-13137",
+        "CVE-2026-14569",
+        "CVE-2026-124754",
+        "CVE-2026-86138",
+        "CVE-2026-86139",
+        "CVE-2026-86143",
+        "CVE-2026-41080"
+      ],
+      "cvss": 8.2,
+      "epss": 0.0059,
+      "epss_percentile": 0.4965,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Hitachi Energy"
+      ],
+      "products": [
+        "RTU500 series CMU Firmware",
+        "RTU500 series CMU Firmware versions 13.5.1 – 13.5.4",
+        "RTU500 series CMU Firmware versions 13.6.1 – 13.6.3",
+        "RTU500 series CMU Firmware versions 13.7.1 – 13.7.8",
+        "RTU500 series CMU Firmware version 13.8.1",
+        "RTU500 series CMU Firmware versions 13.8.1 – 13.8.2"
+      ],
+      "fixed_versions": [
+        "Fixed in version 13.9.1. Update to version 13.9.2",
+        "Follow general mitigation factors/workarounds",
+        "Update to CMU Firmware version 13.8.2"
+      ],
+      "advisory_status": "updated",
+      "protocols": [
+        "IEC 61850"
+      ],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "a43e00d2a54f",
+      "kind": "advisory",
+      "title": "ICSA-26-342-08: Siemens Mendix OIDC Provider",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Affected versions of the module do not properly validate the integrity of JWTs submitted to the OIDC Provider Token Introspection endpoint, allowing tokens to be associated with legitimate token records based solely on their jti value. This could allow unauthenticated remote attackers to hijack an account (session) when gaining access to an jti of an active token.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T07:00:00Z",
+      "published_ct": "Dec 8, 2026 1:00 AM CST",
+      "published_ct_short": "Dec 8, 1:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Nov 26, 2026",
+      "first_published_iso": "2026-11-27T00:00:00Z",
+      "first_published_ct": "Nov 26, 2026",
+      "updated_iso": "2026-12-08T07:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.4,
+      "category": "advisories",
+      "severity": "high",
+      "score": 51,
+      "advisory_id": "ICSA-26-342-08",
+      "cves": [
+        "CVE-2026-124981"
+      ],
+      "cvss": 8.7,
+      "epss": 0.0044,
+      "epss_percentile": 0.3927,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "Mendix OIDC Provider (Mendix 10 compatible)",
+        "Mendix OIDC Provider (Mendix 10 compatible) < V6.0.0",
+        "Mendix OIDC Provider (Mendix 11 compatible)",
+        "Mendix OIDC Provider (Mendix 11 compatible) < V6.0.0",
+        "Mendix OIDC Provider (Mendix 9 compatible)",
+        "Mendix OIDC Provider (Mendix 9 compatible) < V4.3.0"
+      ],
+      "fixed_versions": [
+        "Ensure that Resource Servers independently validate the cryptographic signature of incoming JWTs before accepting them, rather than relying solely on the OIDC Provider's Token Introspection endpoint to verify token validity.",
+        "Update to V4.3.0 or later version",
+        "Update to V6.0.0 or later version"
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "144c77f39997",
+      "kind": "advisory",
+      "title": "ICSA-26-342-01: CEFALY Connected",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "CEFALY Connected uses a 6-digit Bluetooth pairing PIN that is unique to each device but does not change between pairing sessions. Under certain conditions, this could allow an unauthorized person nearby to interfere with communication between the device and the companion app.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T06:00:00Z",
+      "published_ct": "Dec 8, 2026 12:00 AM CST",
+      "published_ct_short": "Dec 8, 12:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Dec 8, 2026",
+      "first_published_iso": "2026-12-08T06:00:00Z",
+      "first_published_ct": "Dec 8, 2026",
+      "updated_iso": "2026-12-08T06:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 592.3,
+      "category": "advisories",
+      "severity": "high",
+      "score": 51,
+      "advisory_id": "ICSA-26-342-01",
+      "cves": [
+        "CVE-2026-3414"
+      ],
+      "cvss": 8.1,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "CEFALY"
+      ],
+      "products": [
+        "Connected",
+        "CEFALY Connected vers:all/*"
+      ],
+      "fixed_versions": [
+        "CEFALY has initiated a field action and distributed a notification letter to direct-to-consumer (DTC) patients via email on November 2, 2026. Patients are instructed to request a replacement device through the online portal at www.cefaly.com/fieldaction or by calling..."
+      ],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2027-01-01"
     },
     {
       "id": "948ddca393dd",
@@ -793,150 +1736,45 @@
       "summary": "[VDE-2026-179] A use-after-free vulnerability has been identified in the IPv4 TCP implementation of the Linux kernel. The vulnerability is caused by improper memory handling during the processing of TCP connection requests.",
       "read_minutes": 2,
       "published_iso": "2026-12-08T10:00:00Z",
-      "published_ct": "Dec 8, 2026 4:00 CST",
-      "published_ct_short": "Dec 8, 4:00 CST",
+      "published_ct": "Dec 8, 2026 4:00 AM CST",
+      "published_ct_short": "Dec 8, 4:00 AM CST",
       "published_date_ct": "2026-12-08",
-      "age_hours": 584.7,
+      "published_date_label": "Dec 8, 2026",
+      "first_published_iso": "2026-12-08T10:00:00Z",
+      "first_published_ct": "Dec 8, 2026",
+      "updated_iso": "2026-12-08T10:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 588.4,
       "category": "advisories",
       "severity": "elevated",
-      "score": 73,
+      "score": 46,
       "advisory_id": "VDE-2026-179",
       "cves": [],
       "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
       "is_kev": false,
       "kev_due": "",
       "kev_ransomware": "",
       "vendors": [
         "WAGO"
       ],
+      "products": [],
+      "fixed_versions": [],
+      "advisory_status": "new",
       "protocols": [],
-      "sectors": [
-        "Cross-Sector OT"
-      ],
+      "sectors": [],
       "purdue_levels": [
         "L1"
       ],
+      "purdue_inferred": false,
       "mitre_ics_tactics": [],
-      "corroborated_by": []
-    },
-    {
-      "id": "4e55bf1f4f51",
-      "kind": "advisory",
-      "title": "METZ CONNECT: Multiple security vulnerabilities in EWIO2 firmware",
-      "url": "https://certvde.com/en/advisories/VDE-2026-115/",
-      "source": "CERT@VDE",
-      "source_id": "cert-vde",
-      "feed_name": "CERT@VDE",
-      "pillar": "Advisories & KEVs",
-      "tier": 1,
-      "summary": "[VDE-2026-115] Eight security vulnerabilities affect the EWIO2 firmware in the products listed in this advisory. An unauthenticated remote attacker may exploit the most severe issue to bypass authentication on websocket control interfaces. Other findings concern the API authentication and transport, password handling, token generation and comparison, and the default SSH configuration. METZ CONNECT has addressed all eight findings in...",
-      "read_minutes": 2,
-      "published_iso": "2026-12-08T11:00:00Z",
-      "published_ct": "Dec 8, 2026 5:00 CST",
-      "published_ct_short": "Dec 8, 5:00 CST",
-      "published_date_ct": "2026-12-08",
-      "age_hours": 583.7,
-      "category": "advisories",
-      "severity": "elevated",
-      "score": 58,
-      "advisory_id": "VDE-2026-115",
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "kev_due": "",
-      "kev_ransomware": "",
-      "vendors": [],
-      "protocols": [
-        "SSH / Telnet / RDP"
-      ],
-      "sectors": [
-        "Cross-Sector OT"
-      ],
-      "purdue_levels": [
-        "L1"
-      ],
-      "mitre_ics_tactics": [],
-      "corroborated_by": []
-    },
-    {
-      "id": "8bbaffacf7dd",
-      "kind": "advisory",
-      "title": "Wiesemann & Theis GmbH: Multiple Vulnerabilities in MariaDB",
-      "url": "https://certvde.com/en/advisories/VDE-2026-136/",
-      "source": "CERT@VDE",
-      "source_id": "cert-vde",
-      "feed_name": "CERT@VDE",
-      "pillar": "Advisories & KEVs",
-      "tier": 1,
-      "summary": "[VDE-2026-136] Critical vulnerabilities in MariaDB that allow users privilege escalation and code execution. Wiesemann & Theis GmbH controllers with installed MariaDB are exposed to these vulnerabilities.",
-      "read_minutes": 1,
-      "published_iso": "2026-12-08T10:00:00Z",
-      "published_ct": "Dec 8, 2026 4:00 CST",
-      "published_ct_short": "Dec 8, 4:00 CST",
-      "published_date_ct": "2026-12-08",
-      "age_hours": 584.7,
-      "category": "advisories",
-      "severity": "elevated",
-      "score": 54,
-      "advisory_id": "VDE-2026-136",
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "kev_due": "",
-      "kev_ransomware": "",
-      "vendors": [],
-      "protocols": [],
-      "sectors": [
-        "Cross-Sector OT"
-      ],
-      "purdue_levels": [
-        "L1"
-      ],
-      "mitre_ics_tactics": [
-        "Initial Access",
-        "Execution",
-        "Privilege Escalation"
-      ],
-      "corroborated_by": []
-    },
-    {
-      "id": "c74780daee3d",
-      "kind": "advisory",
-      "title": "Harman: Unauthenticated firmware update in HEOS (AIOS-6) devices",
-      "url": "https://certvde.com/en/advisories/VDE-2026-194/",
-      "source": "CERT@VDE",
-      "source_id": "cert-vde",
-      "feed_name": "CERT@VDE",
-      "pillar": "Advisories & KEVs",
-      "tier": 1,
-      "summary": "[VDE-2026-194] HEOS devices based on the AIOS-6 platform accept firmware update packages through an update interface without authentication, and the root filesystem contained in these packages is not verified for authenticity. An unauthenticated attacker with network access to the device can install a modified firmware image and execute arbitrary code with root privileges on the device. The modification persists across reboots.",
-      "read_minutes": 2,
-      "published_iso": "2026-12-08T10:00:00Z",
-      "published_ct": "Dec 8, 2026 4:00 CST",
-      "published_ct_short": "Dec 8, 4:00 CST",
-      "published_date_ct": "2026-12-08",
-      "age_hours": 584.7,
-      "category": "advisories",
-      "severity": "elevated",
-      "score": 54,
-      "advisory_id": "VDE-2026-194",
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "kev_due": "",
-      "kev_ransomware": "",
-      "vendors": [],
-      "protocols": [],
-      "sectors": [
-        "Cross-Sector OT"
-      ],
-      "purdue_levels": [
-        "L1"
-      ],
-      "mitre_ics_tactics": [
-        "Execution"
-      ],
-      "corroborated_by": []
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2026-12-08"
     },
     {
       "id": "244c2d77e064",
@@ -951,32 +1789,45 @@
       "summary": "[VDE-2026-190] FreshX Suite contains a vulnerable version of Java affected by Java4Shell (CVE-2026-114938). Customers are advised to apply a temporary patch unless the vulnerability is permanently resolved by upgrading to a fixed version of FreshX Suite.",
       "read_minutes": 2,
       "published_iso": "2026-12-08T07:20:00Z",
-      "published_ct": "Dec 8, 2026 1:20 CST",
-      "published_ct_short": "Dec 8, 1:20 CST",
+      "published_ct": "Dec 8, 2026 1:20 AM CST",
+      "published_ct_short": "Dec 8, 1:20 AM CST",
       "published_date_ct": "2026-12-08",
-      "age_hours": 587.4,
+      "published_date_label": "Dec 8, 2026",
+      "first_published_iso": "2026-12-08T07:20:00Z",
+      "first_published_ct": "Dec 8, 2026",
+      "updated_iso": "2026-12-08T07:20:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.0,
       "category": "advisories",
-      "severity": "elevated",
-      "score": 54,
+      "severity": "high",
+      "score": 44,
       "advisory_id": "VDE-2026-190",
       "cves": [
         "CVE-2026-114938"
       ],
-      "cvss": null,
+      "cvss": 8.1,
+      "epss": 0.8615,
+      "epss_percentile": 0.9974,
       "is_kev": false,
       "kev_due": "",
       "kev_ransomware": "",
       "vendors": [],
+      "products": [],
+      "fixed_versions": [],
+      "advisory_status": "new",
       "protocols": [],
-      "sectors": [
-        "Cross-Sector OT"
-      ],
+      "sectors": [],
       "purdue_levels": [
-        "L1",
-        "L2"
+        "Unknown"
       ],
+      "purdue_inferred": true,
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2026-12-08"
     },
     {
       "id": "0365501b5712",
@@ -991,17 +1842,294 @@
       "summary": "[VDE-2026-191] Store Server Pack contains a vulnerable version of Java affected by Java4Shell (CVE-2026-114938). Customers are advised to upgrade Store Server Pack (SSP) versions 5.7.0 through 5.7.3 to Store Server Pack version 5.7.4-1.",
       "read_minutes": 2,
       "published_iso": "2026-12-08T07:10:00Z",
-      "published_ct": "Dec 8, 2026 1:10 CST",
-      "published_ct_short": "Dec 8, 1:10 CST",
+      "published_ct": "Dec 8, 2026 1:10 AM CST",
+      "published_ct_short": "Dec 8, 1:10 AM CST",
       "published_date_ct": "2026-12-08",
-      "age_hours": 587.5,
+      "published_date_label": "Dec 8, 2026",
+      "first_published_iso": "2026-12-08T07:10:00Z",
+      "first_published_ct": "Dec 8, 2026",
+      "updated_iso": "2026-12-08T07:10:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.2,
       "category": "advisories",
-      "severity": "elevated",
-      "score": 54,
+      "severity": "high",
+      "score": 44,
       "advisory_id": "VDE-2026-191",
       "cves": [
         "CVE-2026-114938"
       ],
+      "cvss": 8.1,
+      "epss": 0.8615,
+      "epss_percentile": 0.9974,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "products": [],
+      "fixed_versions": [],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2026-12-08"
+    },
+    {
+      "id": "60a3f659c02c",
+      "kind": "advisory",
+      "title": "ICSA-26-342-09: Siemens Mendix Runtime",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Affected versions of Mendix Runtime do not end existing sessions when a user account is set to inactive. The account state is checked at sign-in, but not on later requests made with a session that already exists. A user who is deactivated while signed in can keep using that session for as long as the client keeps it alive. This could allow an authenticated remote attacker to read and change...",
+      "read_minutes": 3,
+      "published_iso": "2026-12-08T07:00:00Z",
+      "published_ct": "Dec 8, 2026 1:00 AM CST",
+      "published_ct_short": "Dec 8, 1:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Nov 26, 2026",
+      "first_published_iso": "2026-11-27T00:00:00Z",
+      "first_published_ct": "Nov 26, 2026",
+      "updated_iso": "2026-12-08T07:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.4,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 44,
+      "advisory_id": "ICSA-26-342-09",
+      "cves": [
+        "CVE-2026-135278"
+      ],
+      "cvss": 5.4,
+      "epss": 0.0052,
+      "epss_percentile": 0.4528,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "Mendix Runtime V10",
+        "Mendix Runtime V11",
+        "Mendix Runtime V11 < V11.17.0",
+        "Mendix Runtime V11.12",
+        "Mendix Runtime V11.12 < V11.12.9",
+        "Mendix Runtime V11.6"
+      ],
+      "fixed_versions": [
+        "Currently no fix is available",
+        "Update to V11.12.9 or later version",
+        "Update to V11.17.0 or later version"
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "4e55bf1f4f51",
+      "kind": "advisory",
+      "title": "METZ CONNECT: Multiple security vulnerabilities in EWIO2 firmware",
+      "url": "https://certvde.com/en/advisories/VDE-2026-115/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-115] Eight security vulnerabilities affect the EWIO2 firmware in the products listed in this advisory. An unauthenticated remote attacker may exploit the most severe issue to bypass authentication on websocket control interfaces. Other findings concern the API authentication and transport, password handling, token generation and comparison, and the default SSH configuration. METZ CONNECT has addressed all eight findings in...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T11:00:00Z",
+      "published_ct": "Dec 8, 2026 5:00 AM CST",
+      "published_ct_short": "Dec 8, 5:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Dec 8, 2026",
+      "first_published_iso": "2026-12-08T11:00:00Z",
+      "first_published_ct": "Dec 8, 2026",
+      "updated_iso": "2026-12-08T11:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 587.4,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 32,
+      "advisory_id": "VDE-2026-115",
+      "cves": [],
+      "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "products": [],
+      "fixed_versions": [],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2026-12-08"
+    },
+    {
+      "id": "c74780daee3d",
+      "kind": "advisory",
+      "title": "Harman: Unauthenticated firmware update in HEOS (AIOS-6) devices",
+      "url": "https://certvde.com/en/advisories/VDE-2026-194/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-194] HEOS devices based on the AIOS-6 platform accept firmware update packages through an update interface without authentication, and the root filesystem contained in these packages is not verified for authenticity. An unauthenticated attacker with network access to the device can install a modified firmware image and execute arbitrary code with root privileges on the device. The modification persists across reboots.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T10:00:00Z",
+      "published_ct": "Dec 8, 2026 4:00 AM CST",
+      "published_ct_short": "Dec 8, 4:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Dec 8, 2026",
+      "first_published_iso": "2026-12-08T10:00:00Z",
+      "first_published_ct": "Dec 8, 2026",
+      "updated_iso": "2026-12-08T10:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 588.4,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 32,
+      "advisory_id": "VDE-2026-194",
+      "cves": [],
+      "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "products": [],
+      "fixed_versions": [],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [
+        "Execution"
+      ],
+      "mitre_inferred": true,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2026-12-08"
+    },
+    {
+      "id": "8bbaffacf7dd",
+      "kind": "advisory",
+      "title": "Wiesemann & Theis GmbH: Multiple Vulnerabilities in MariaDB",
+      "url": "https://certvde.com/en/advisories/VDE-2026-136/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-136] Critical vulnerabilities in MariaDB that allow users privilege escalation and code execution. Wiesemann & Theis GmbH controllers with installed MariaDB are exposed to these vulnerabilities.",
+      "read_minutes": 1,
+      "published_iso": "2026-12-08T10:00:00Z",
+      "published_ct": "Dec 8, 2026 4:00 AM CST",
+      "published_ct_short": "Dec 8, 4:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Dec 8, 2026",
+      "first_published_iso": "2026-12-08T10:00:00Z",
+      "first_published_ct": "Dec 8, 2026",
+      "updated_iso": "2026-12-08T10:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 588.4,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 32,
+      "advisory_id": "VDE-2026-136",
+      "cves": [],
+      "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "products": [],
+      "fixed_versions": [],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "L1"
+      ],
+      "purdue_inferred": false,
+      "mitre_ics_tactics": [
+        "Execution",
+        "Privilege Escalation"
+      ],
+      "mitre_inferred": true,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2026-12-08"
+    }
+  ],
+  "top_stories": [
+    {
+      "id": "6572ee228502",
+      "kind": "story",
+      "title": "Our Cybersecurity Predictions for 2027",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXSDNSUlp1Y295V0NOcVZKTE51Mk9TbFNTMTlGWFg0bDF0NlhfNlkyblBnNDBqdldxSVlXenJETDJ3Zl9KZ2JyT3ZiU2ZNcWw2ck1YeVd6VFF5QzFQWmJRUjBVYzZhYUM0bTRYdVluZ3ExZ1dqbWZlWmdn?oc=5",
+      "source": "Forescout",
+      "source_id": "ot-labs-watch",
+      "feed_name": "OT Research Labs Watch",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "Reported by Forescout. Open the article for full coverage.",
+      "read_minutes": 1,
+      "published_iso": "2026-12-08T08:00:00Z",
+      "published_ct": "Dec 8, 2026 2:00 CST",
+      "published_ct_short": "Dec 8, 2:00 CST",
+      "published_date_ct": "2026-12-08",
+      "age_hours": 586.7,
+      "category": "research",
+      "severity": "info",
+      "score": 46,
+      "advisory_id": "",
+      "cves": [],
       "cvss": null,
       "is_kev": false,
       "kev_due": "",
@@ -1012,11 +2140,447 @@
         "Cross-Sector OT"
       ],
       "purdue_levels": [
-        "L1",
-        "L2"
+        "Unknown"
       ],
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": "",
+      "mitre_inferred": false,
+      "purdue_inferred": true
     }
+  ],
+  "priority_advisories": [
+    {
+      "id": "035cfc0d6633",
+      "kind": "advisory",
+      "title": "ICSA-26-321-03: Siemens Industrial Automation Software Products",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T07:00:00Z",
+      "published_ct": "Dec 8, 2026 1:00 AM CST",
+      "published_ct_short": "Dec 8, 1:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Nov 9, 2026",
+      "first_published_iso": "2026-11-10T00:00:00Z",
+      "first_published_ct": "Nov 9, 2026",
+      "updated_iso": "2026-12-08T07:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.4,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 92,
+      "advisory_id": "ICSA-26-321-03",
+      "cves": [
+        "CVE-2026-111497"
+      ],
+      "cvss": 9.8,
+      "epss": 1.0,
+      "epss_percentile": 0.9999,
+      "is_kev": true,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "COMOS Walkinside",
+        "gDAP (gPROMS Digital Application Platform)",
+        "INTRALOG WMS Kronos",
+        "INTRALOG WMS Kronos running in a virtual machine environment",
+        "INTRALOG WMS Kronos running in a containerized environment",
+        "Project Server Web Administration Tool"
+      ],
+      "fixed_versions": [
+        "Temporarily disable Brotli compression and decompression at the application or proxy layer if it is not strictly required",
+        "Temporarily disable Brotli compression and decompression at the application or proxy layer if it is not strictly required. In IIS Manager, select the PCS neo Web Site, open \"Request Filtering\" > \"Rules\", click \"Add Filtering Rule\", enter Name \"CVE-2026-111497\", Scan Headers...",
+        "Currently no fix is planned"
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [
+        "Execution"
+      ],
+      "mitre_inferred": true,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Confirm whether this product is in our estate and remediate or isolate it before the KEV due date.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "2cc737c3085f",
+      "kind": "advisory",
+      "title": "ICSA-26-316-05: Siemens RUGGEDCOM APE1808",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-05",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T07:00:00Z",
+      "published_ct": "Dec 8, 2026 1:00 AM CST",
+      "published_ct_short": "Dec 8, 1:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Oct 22, 2026",
+      "first_published_iso": "2026-10-23T00:00:00Z",
+      "first_published_ct": "Oct 22, 2026",
+      "updated_iso": "2026-12-08T07:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.4,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 92,
+      "advisory_id": "ICSA-26-316-05",
+      "cves": [
+        "CVE-2026-109618",
+        "CVE-2026-109619",
+        "CVE-2026-111497"
+      ],
+      "cvss": 9.8,
+      "epss": 1.0,
+      "epss_percentile": 1.0,
+      "is_kev": true,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "RUGGEDCOM APE1808",
+        "RUGGEDCOM APE1808 with Palo Alto Networks PAN-OS (10.2 All, 11.1 All, 11.2 All, 12.1 All, 12.2 All)"
+      ],
+      "fixed_versions": [
+        "Contact customer support to receive additional patch and update information."
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Confirm whether this product is in our estate and remediate or isolate it before the KEV due date.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "1e870ff8b3fe",
+      "kind": "advisory",
+      "title": "ICSA-26-316-03: Siemens Industrial Edge Management",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-03",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T07:00:00Z",
+      "published_ct": "Dec 8, 2026 1:00 AM CST",
+      "published_ct_short": "Dec 8, 1:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Oct 29, 2026",
+      "first_published_iso": "2026-10-30T00:00:00Z",
+      "first_published_ct": "Oct 29, 2026",
+      "updated_iso": "2026-12-08T07:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.4,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 92,
+      "advisory_id": "ICSA-26-316-03",
+      "cves": [
+        "CVE-2026-111497"
+      ],
+      "cvss": 9.8,
+      "epss": 1.0,
+      "epss_percentile": 0.9999,
+      "is_kev": true,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "Cloud Connector Configurator",
+        "Cloud Connector Configurator < V1.24.3",
+        "Common Configurator (CC on IEM)",
+        "Common Configurator on Device (CC on Edge)",
+        "Common Configurator on Device (CC on Edge) < V2.7.2",
+        "Data Flow Monitoring"
+      ],
+      "fixed_versions": [
+        "Uninstall all Management Applications and protect your IEM instance with a Firewall/WAF until a fix is available",
+        "Currently no fix is available",
+        "Update to V1.15.1 or later version"
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [
+        "Execution"
+      ],
+      "mitre_inferred": true,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Confirm whether this product is in our estate and remediate or isolate it before the KEV due date.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "faa4a260adc3",
+      "kind": "advisory",
+      "title": "ICSA-26-316-02: Siemens Desigo, Gridscale",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-02",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T07:00:00Z",
+      "published_ct": "Dec 8, 2026 1:00 AM CST",
+      "published_ct_short": "Dec 8, 1:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Oct 29, 2026",
+      "first_published_iso": "2026-10-30T00:00:00Z",
+      "first_published_ct": "Oct 29, 2026",
+      "updated_iso": "2026-12-08T07:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.4,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 92,
+      "advisory_id": "ICSA-26-316-02",
+      "cves": [
+        "CVE-2026-111497"
+      ],
+      "cvss": 9.8,
+      "epss": 1.0,
+      "epss_percentile": 0.9999,
+      "is_kev": true,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "blueplanet 100 NX3 M8",
+        "blueplanet 125 NX3 M10",
+        "blueplanet 87.0 TL3 – 165 TL3 (GEN1 / GEN2)",
+        "blueplanet gridsave 100 – 165 TL3 (HV)",
+        "blueplanet gridsave 92 – 137 TL3 (GEN1 / GEN2)",
+        "Desigo CC family V8"
+      ],
+      "fixed_versions": [
+        "Temporarily disable Brotli compression and decompression at the application or proxy layer if it is not strictly required.",
+        "Currently no fix is planned",
+        "Update to V36.8.0 or later version"
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [
+        "Execution"
+      ],
+      "mitre_inferred": true,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Confirm whether this product is in our estate and remediate or isolate it before the KEV due date.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "e57aef2c4616",
+      "kind": "advisory",
+      "title": "ICSA-26-316-01: Siemens Building Automation and Energy Products",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-01",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-08T07:00:00Z",
+      "published_ct": "Dec 8, 2026 1:00 AM CST",
+      "published_ct_short": "Dec 8, 1:00 AM CST",
+      "published_date_ct": "2026-12-08",
+      "published_date_label": "Oct 25, 2026",
+      "first_published_iso": "2026-10-26T00:00:00Z",
+      "first_published_ct": "Oct 25, 2026",
+      "updated_iso": "2026-12-08T07:00:00Z",
+      "updated_ct": "Dec 8, 2026",
+      "age_hours": 591.4,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 92,
+      "advisory_id": "ICSA-26-316-01",
+      "cves": [
+        "CVE-2026-109618",
+        "CVE-2026-109619"
+      ],
+      "cvss": 9.8,
+      "epss": 1.0,
+      "epss_percentile": 1.0,
+      "is_kev": true,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "AMIS TS",
+        "blueplanet 360 NX3 M6 WM OD IISX",
+        "blueplanet 360 NX3 M6 WM OD IISX < V2.001",
+        "blueplanet 360 NX3 M6 WM OD IISX - S",
+        "blueplanet 360 NX3 M6 WM OD IISX - S < V2.001",
+        "Building X"
+      ],
+      "fixed_versions": [
+        "Currently no fix is planned",
+        "Currently no fix is available",
+        "Update to V2.001 or later version Please contact customer service."
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [
+        "Building Automation"
+      ],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Confirm whether this product is in our estate and remediate or isolate it before the KEV due date.",
+      "first_seen_date_ct": "2027-01-01"
+    }
+  ],
+  "it_items": [],
+  "purdue_counts": [
+    {
+      "level": "L4/5",
+      "count": 6,
+      "critical": 3,
+      "high": 3
+    },
+    {
+      "level": "L3.5",
+      "count": 1,
+      "critical": 1,
+      "high": 0
+    },
+    {
+      "level": "L3",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L2",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L1",
+      "count": 2,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L0",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "Unknown",
+      "count": 16,
+      "critical": 6,
+      "high": 6
+    }
+  ],
+  "sector_counts": [
+    {
+      "name": "Cross-Sector OT",
+      "count": 4
+    },
+    {
+      "name": "Manufacturing",
+      "count": 1
+    },
+    {
+      "name": "Building Automation",
+      "count": 1
+    }
+  ],
+  "protocol_counts": [
+    {
+      "name": "IEC 61850",
+      "count": 1
+    },
+    {
+      "name": "HTTP/HTTPS API",
+      "count": 1
+    }
+  ],
+  "mitre_counts": [
+    {
+      "name": "Execution",
+      "count": 6
+    },
+    {
+      "name": "Privilege Escalation",
+      "count": 1
+    }
+  ],
+  "category_counts": {
+    "advisories": 23,
+    "research": 1
+  },
+  "vendors": [
+    "Siemens",
+    "CISA",
+    "Schneider Electric",
+    "Broadcom",
+    "Microsoft",
+    "Hitachi Energy",
+    "CEFALY",
+    "WAGO",
+    "Cisco"
   ]
 }

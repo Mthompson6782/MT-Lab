@@ -3,20 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="MT-Lab OT Daily Brief: news-first daily OT and ICS cybersecurity story aggregator with cross-archive search, interactive calendar, animated Purdue topology, and advisory watchlist.">
-  <title>MT-Lab | OT Daily News Brief</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23070b12'/><path d='M50 14 L82 28 V52 C82 70 67 83 50 90 C33 83 18 70 18 52 V28 Z' fill='none' stroke='%2338bdf8' stroke-width='7'/><circle cx='50' cy='50' r='11' fill='%2338bdf8'/></svg>">
+  <meta name="description" content="MT-Lab OT Daily Brief: a daily OT and ICS cybersecurity brief with threat meter, priority advisories, archive search, and source health.">
+  <title>MT-Lab | OT Daily Brief</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b0d10'/><path d='M50 14 L82 28 V52 C82 70 67 83 50 90 C33 83 18 70 18 52 V28 Z' fill='none' stroke='%23d4af37' stroke-width='7'/><circle cx='50' cy='50' r='11' fill='%23d4af37'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="print.css" media="print">
 </head>
 <body>
+  <a class="skip-link" href="#today">Skip to today’s brief</a>
+
   <header class="topbar" id="topbar">
     <div class="topbar-inner">
       <div class="topbar-left">
         <a href="#top" class="brand-wordmark" aria-label="MT-Lab OT Daily Brief home">
-          <svg class="brand-mark" viewBox="0 0 28 28" width="24" height="24" aria-hidden="true">
+          <svg class="brand-mark" viewBox="0 0 28 28" width="22" height="22" aria-hidden="true">
             <path d="M14 2 L25 7 V14.5 C25 20.5 20 24.5 14 26.5 C8 24.5 3 20.5 3 14.5 V7 Z" fill="none" stroke="currentColor" stroke-width="2"/>
             <path d="M9 14.5 L12.5 18 L19.5 11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
@@ -24,254 +27,216 @@
         </a>
         <a href="../index.html" class="portal-link">Back to MT-Lab</a>
       </div>
-
       <div class="topbar-right">
         <nav class="day-stepper" aria-label="Edition date navigation">
-          <button type="button" id="prev-day-btn" class="stepper-btn" title="Previous archived day" aria-label="Previous archived day">‹</button>
-          <span id="edition-label" class="edition-label">Latest brief</span>
-          <button type="button" id="next-day-btn" class="stepper-btn" title="Next archived day" aria-label="Next archived day">›</button>
-          <button type="button" id="jump-latest-btn" class="stepper-latest hidden">Latest</button>
+          <button type="button" id="prev-day-btn" class="stepper-btn" aria-label="Previous archived day">‹</button>
+          <span id="edition-label" class="edition-label">Today</span>
+          <button type="button" id="next-day-btn" class="stepper-btn" aria-label="Next archived day">›</button>
+          <button type="button" id="jump-latest-btn" class="stepper-latest hidden">Today</button>
         </nav>
-
-        <button id="export-btn" class="primary-btn" type="button">Export brief</button>
+        <a class="ghost-btn" href="data/email-latest.html">Email brief</a>
+        <button id="export-btn" class="primary-btn" type="button">Export</button>
       </div>
     </div>
+    <nav class="section-nav" aria-label="Brief sections">
+      <a href="#today">Today</a>
+      <a href="#stories">Stories</a>
+      <a href="#advisories">Advisories</a>
+      <a href="#archive">Archive</a>
+      <a href="#health">Feeds</a>
+    </nav>
   </header>
 
   <main class="shell" id="top">
-    <!-- Top Masthead: Morning News Brief + Interactive Calendar -->
-    <section class="masthead-grid reveal" aria-labelledby="brief-title">
+    <div id="stale-banner" class="banner hidden" role="status"></div>
+
+    <section class="today-grid" id="today" aria-labelledby="brief-title">
       <article class="panel masthead-brief">
+        <p class="eyebrow" id="brief-kicker">Daily OT cybersecurity brief</p>
         <div class="brief-top-row">
           <div>
-            <h1 id="brief-title" class="brief-title">Daily OT Cybersecurity News Brief</h1>
+            <h1 id="brief-title" class="brief-title">What matters today</h1>
             <p class="brief-meta" id="brief-meta">Loading daily edition...</p>
           </div>
-
           <div class="gauge-compact" aria-label="OT threat condition gauge">
-            <svg id="threat-gauge-svg" viewBox="0 0 180 140" width="152" height="118" role="img" aria-label="Threat condition index gauge">
-              <defs>
-                <linearGradient id="gaugeGrad" x1="0%" y1="100%" x2="100%" y2="0%">
-                  <stop offset="0%" stop-color="#38bdf8"/>
-                  <stop offset="55%" stop-color="#f59e0b"/>
-                  <stop offset="100%" stop-color="#f43f5e"/>
-                </linearGradient>
-                <filter id="gaugeGlow" x="-20%" y="-20%" width="140%" height="140%">
-                  <feGaussianBlur stdDeviation="3" result="blur"/>
-                  <feMerge>
-                    <feMergeNode in="blur"/>
-                    <feMergeNode in="SourceGraphic"/>
-                  </feMerge>
-                </filter>
-              </defs>
-              <g id="gauge-ticks"></g>
-              <path id="gauge-track" d="M 28 116 A 66 66 0 1 1 152 116" fill="none" stroke="#1a2538" stroke-width="10" stroke-linecap="round"/>
-              <path id="gauge-arc" d="M 28 116 A 66 66 0 1 1 152 116" fill="none" stroke="url(#gaugeGrad)" stroke-width="10" stroke-linecap="round" filter="url(#gaugeGlow)"/>
-              <text x="90" y="83" text-anchor="middle" class="gauge-score" id="gauge-score">0</text>
-              <text x="90" y="103" text-anchor="middle" class="gauge-level" id="gauge-level">GUARDED</text>
+            <svg id="threat-gauge-svg" viewBox="0 0 180 140" width="148" height="114" role="img" aria-labelledby="gauge-score gauge-level">
+              <path d="M 28 116 A 66 66 0 1 1 152 116" fill="none" stroke="#2a2418" stroke-width="10" stroke-linecap="round"/>
+              <path id="gauge-arc" d="M 28 116 A 66 66 0 1 1 152 116" fill="none" stroke="#d4af37" stroke-width="10" stroke-linecap="round"/>
+              <text x="90" y="82" text-anchor="middle" class="gauge-score" id="gauge-score">0</text>
+              <text x="90" y="104" text-anchor="middle" class="gauge-level" id="gauge-level">GUARDED</text>
             </svg>
+            <p class="gauge-delta" id="gauge-delta"></p>
           </div>
         </div>
-
         <p class="brief-headline" id="brief-headline"></p>
-        <ul class="takeaways-list" id="takeaways-list"></ul>
-
+        <p class="brief-summary" id="brief-summary"></p>
+        <ul class="driver-list" id="driver-list"></ul>
         <div class="metrics-strip">
-          <div class="metric-cell">
-            <span class="metric-value" id="stat-stories">0</span>
-            <span class="metric-label">News stories</span>
-          </div>
-          <div class="metric-cell">
-            <span class="metric-value" id="stat-advisories">0</span>
-            <span class="metric-label">ICS advisories</span>
-          </div>
-          <div class="metric-cell">
-            <span class="metric-value metric-danger" id="stat-kev">0</span>
-            <span class="metric-label">CISA KEV matches</span>
-          </div>
-          <div class="metric-cell">
-            <span class="metric-value metric-ok" id="stat-sources">0/0</span>
-            <span class="metric-label">Feeds online</span>
-          </div>
+          <div class="metric-cell"><span class="metric-value" id="stat-stories">0</span><span class="metric-label">New stories</span></div>
+          <div class="metric-cell"><span class="metric-value" id="stat-advisories">0</span><span class="metric-label">New advisories</span></div>
+          <div class="metric-cell"><span class="metric-value metric-danger" id="stat-kev">0</span><span class="metric-label">KEV matches</span></div>
+          <div class="metric-cell"><span class="metric-value metric-ok" id="stat-sources">0/0</span><span class="metric-label">Feeds healthy</span></div>
         </div>
       </article>
 
-      <!-- Always-Visible Interactive Archive Calendar -->
-      <aside class="panel calendar-panel" aria-labelledby="calendar-heading">
-        <div class="calendar-header">
-          <div>
-            <h2 id="calendar-heading" class="section-heading">Archive calendar</h2>
-            <p class="calendar-sub" id="calendar-sub">Pick any highlighted date to read its brief.</p>
-          </div>
-          <button type="button" id="cal-latest-btn" class="text-action active-link">Latest brief</button>
-        </div>
-
-        <div class="cal-month-nav">
-          <button type="button" id="cal-prev-month" class="cal-nav-btn" aria-label="Previous month">‹</button>
-          <span id="cal-month-label" class="cal-month-label">December 2026</span>
-          <button type="button" id="cal-next-month" class="cal-nav-btn" aria-label="Next month">›</button>
-        </div>
-
-        <div class="cal-weekdays" aria-hidden="true">
-          <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
-        </div>
-        <div class="cal-grid" id="cal-grid" role="grid" aria-label="Archived briefing dates"></div>
-
-        <div class="cal-legend">
-          <span class="cal-legend-item"><i class="cal-dot cal-dot-news"></i>Stories</span>
-          <span class="cal-legend-item"><i class="cal-dot cal-dot-adv"></i>Advisories</span>
-          <span class="cal-legend-item"><i class="cal-dot cal-dot-crit"></i>Critical</span>
-        </div>
-        <p class="cal-preview" id="cal-preview">Hover a date to preview its lead headline.</p>
+      <aside class="panel watch-panel" aria-labelledby="watch-heading">
+        <h2 id="watch-heading" class="section-heading">Asset watchlist</h2>
+        <p class="section-note">Saved in this browser. Matching vendors or products are highlighted in the brief.</p>
+        <form id="watch-form" class="watch-form">
+          <label class="sr-only" for="watch-input">Add a vendor or product</label>
+          <input id="watch-input" type="text" maxlength="60" placeholder="Siemens, Ignition, FortiGate...">
+          <button type="submit" class="secondary-btn">Add</button>
+        </form>
+        <ul id="watch-list" class="watch-list"></ul>
       </aside>
     </section>
 
-    <!-- Prominent Cross-Archive Search & Category Controls -->
-    <section class="search-section reveal" aria-label="Search and filter OT briefings">
+    <section class="search-section" aria-label="Search and filter OT briefings">
       <div class="search-bar-panel">
         <div class="search-main-wrap">
-          <svg class="search-svg" viewBox="0 0 20 20" width="17" height="17" aria-hidden="true">
-            <circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.9"/>
-            <line x1="12.8" y1="12.8" x2="17" y2="17" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
-          </svg>
-          <input id="search-input" class="search-input-wide" type="search" placeholder="Search all OT news, incidents, CVEs, vendors, sectors, or threat groups... (press / to focus)" autocomplete="off">
+          <input id="search-input" class="search-input-wide" type="search" placeholder="Search stories, CVEs, vendors, or threat groups. Press / to focus." autocomplete="off">
           <button type="button" id="clear-search-btn" class="text-action hidden">Clear</button>
         </div>
-
         <div class="search-scope-wrap">
           <div class="segmented mini" role="tablist" aria-label="Search scope" id="scope-tabs">
             <button type="button" role="tab" aria-selected="true" class="seg-tab active" data-scope="archive">All archive</button>
             <button type="button" role="tab" aria-selected="false" class="seg-tab" data-scope="view">Selected view</button>
           </div>
-          <span class="results-count" id="search-index-count">0 archived</span>
+          <span class="results-count" id="search-index-count">Search loads on demand</span>
         </div>
       </div>
-
       <div class="controls-bar">
         <div class="segmented" role="tablist" aria-label="Briefing categories" id="category-tabs">
-          <button type="button" role="tab" aria-selected="true" class="seg-tab active" data-cat="stories">News stories</button>
-          <button type="button" role="tab" aria-selected="false" class="seg-tab" data-cat="incidents">Incidents &amp; attacks</button>
+          <button type="button" role="tab" aria-selected="true" class="seg-tab active" data-cat="stories">Stories</button>
+          <button type="button" role="tab" aria-selected="false" class="seg-tab" data-cat="incidents">Incidents</button>
           <button type="button" role="tab" aria-selected="false" class="seg-tab" data-cat="threat-intel">Threat intel</button>
-          <button type="button" role="tab" aria-selected="false" class="seg-tab" data-cat="standards">Standards &amp; policy</button>
-          <button type="button" role="tab" aria-selected="false" class="seg-tab" data-cat="advisories">Advisories &amp; KEVs</button>
+          <button type="button" role="tab" aria-selected="false" class="seg-tab" data-cat="standards">Standards</button>
+          <button type="button" role="tab" aria-selected="false" class="seg-tab" data-cat="advisories">Advisories</button>
           <button type="button" role="tab" aria-selected="false" class="seg-tab" data-cat="all">All</button>
         </div>
-
         <div class="filter-selects">
+          <label class="sr-only" for="ot-class-select">Filter by OT class</label>
+          <select id="ot-class-select" class="ctrl-select">
+            <option value="ops">Core OT + boundary</option>
+            <option value="core_ot">Core OT</option>
+            <option value="boundary">IT/OT boundary</option>
+            <option value="it">Optional IT</option>
+            <option value="all">All classes</option>
+          </select>
           <label class="sr-only" for="severity-select">Filter by severity</label>
           <select id="severity-select" class="ctrl-select">
             <option value="all">All severities</option>
             <option value="critical">Critical only</option>
-            <option value="high">High &amp; critical</option>
+            <option value="high">High and critical</option>
             <option value="elevated">Elevated+</option>
           </select>
-
           <label class="sr-only" for="vendor-select">Filter by vendor</label>
           <select id="vendor-select" class="ctrl-select">
             <option value="all">All vendors</option>
           </select>
         </div>
       </div>
-
       <div id="active-filters" class="active-filters hidden"></div>
     </section>
 
-    <!-- News-First Daily Stories Feed -->
-    <section class="workspace-section reveal" aria-labelledby="feed-heading">
+    <section class="workspace-section" id="stories" aria-labelledby="feed-heading">
       <div class="panel-header feed-header-row">
-        <h2 id="feed-heading" class="section-heading">Top OT cybersecurity stories</h2>
+        <h2 id="feed-heading" class="section-heading">Top stories</h2>
         <span id="results-count" class="results-count">0 items</span>
       </div>
-
+      <div id="quiet-day" class="empty-state hidden">Quiet day. No new OT stories since the previous brief. Older coverage stays in the archive.</div>
       <div id="lead-grid" class="lead-grid"></div>
       <div id="stream-grid" class="stream-grid"></div>
       <div class="show-more-wrap hidden" id="show-more-wrap">
-        <button type="button" id="show-more-btn" class="secondary-btn">Show all matching stories</button>
+        <button type="button" id="show-more-btn" class="secondary-btn">Show more stories</button>
       </div>
     </section>
 
-    <!-- Animated Purdue Model Threat Conduit Map -->
-    <section class="panel reveal" aria-labelledby="purdue-heading">
+    <section class="panel" id="advisories" aria-labelledby="advisory-heading">
       <div class="panel-header">
         <div>
-          <h2 id="purdue-heading" class="section-heading">Purdue Model conduit exposure</h2>
-          <p class="section-note">Updates automatically when you pick a calendar date. Select any operational layer to filter stories and advisories.</p>
-        </div>
-        <button type="button" id="clear-purdue-btn" class="text-action hidden">Show all layers</button>
-      </div>
-
-      <div class="purdue-stage" id="purdue-stage">
-        <svg id="purdue-svg" class="purdue-svg" viewBox="0 0 1200 290" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Animated Purdue Model layers L4/5 through L0"></svg>
-      </div>
-    </section>
-
-    <!-- Animated Telemetry Charts Row -->
-    <section class="charts-grid reveal" aria-label="Telemetry visualizations">
-      <article class="panel chart-panel">
-        <div class="panel-header compact">
-          <h2 class="section-heading">14-day story velocity</h2>
-          <span class="legend-inline">
-            <span class="legend-item"><i class="swatch swatch-cyan"></i>Stories</span>
-            <span class="legend-item"><i class="swatch swatch-amber"></i>Advisories</span>
-          </span>
-        </div>
-        <p class="chart-sub-hint">Click any point to open that day on the calendar.</p>
-        <div class="chart-box" id="velocity-chart"></div>
-      </article>
-
-      <article class="panel chart-panel">
-        <div class="panel-header compact">
-          <h2 class="section-heading">Sector exposure</h2>
-          <span class="chart-hint">Click bar to filter</span>
-        </div>
-        <div class="chart-box" id="sector-chart"></div>
-      </article>
-
-      <article class="panel chart-panel">
-        <div class="panel-header compact">
-          <h2 class="section-heading">Protocols and ATT&amp;CK ICS</h2>
-          <div class="segmented mini" role="tablist" aria-label="Matrix view">
-            <button type="button" role="tab" aria-selected="true" class="seg-tab active" data-matrix="protocols">Protocols</button>
-            <button type="button" role="tab" aria-selected="false" class="seg-tab" data-matrix="mitre">ATT&amp;CK</button>
-          </div>
-        </div>
-        <div class="chart-box" id="matrix-chart"></div>
-      </article>
-    </section>
-
-    <!-- Dedicated ICS Advisory & KEV Watchlist Table -->
-    <section class="panel reveal" aria-labelledby="advisory-heading">
-      <div class="panel-header">
-        <div>
-          <h2 id="advisory-heading" class="section-heading">ICS advisory and KEV watchlist</h2>
-          <p class="section-note">Vendor security bulletins, CISA ICS CSAF notices, and Known Exploited Vulnerabilities kept separate from news stories.</p>
+          <h2 id="advisory-heading" class="section-heading">Priority advisories</h2>
+          <p class="section-note">Core OT and IT/OT boundary items. Optional IT KEVs stay out of this list unless you filter for them.</p>
         </div>
         <span class="results-count" id="advisory-count">0 advisories</span>
       </div>
-      <div class="table-wrap">
+      <div id="adv-cards" class="adv-cards"></div>
+      <div class="table-wrap desktop-only">
         <table class="adv-table" id="adv-table">
           <thead>
             <tr>
-              <th data-sort="id">ID / CVE</th>
-              <th data-sort="title">Advisory summary</th>
-              <th data-sort="vendor">Vendor</th>
-              <th data-sort="cvss">CVSS</th>
-              <th data-sort="kev">KEV</th>
-              <th data-sort="purdue">Purdue</th>
-              <th data-sort="date">Published (CT)</th>
+              <th><button type="button" class="sort-btn" data-sort="id">ID / CVE</button></th>
+              <th><button type="button" class="sort-btn" data-sort="title">Advisory</button></th>
+              <th><button type="button" class="sort-btn" data-sort="vendor">Vendor</button></th>
+              <th><button type="button" class="sort-btn" data-sort="cvss">CVSS</button></th>
+              <th><button type="button" class="sort-btn" data-sort="kev">KEV</button></th>
+              <th><button type="button" class="sort-btn" data-sort="status">Status</button></th>
+              <th><button type="button" class="sort-btn" data-sort="date">Updated</button></th>
             </tr>
           </thead>
           <tbody id="adv-tbody"></tbody>
         </table>
       </div>
+      <div class="show-more-wrap hidden" id="adv-more-wrap">
+        <button type="button" id="adv-more-btn" class="secondary-btn">Show more advisories</button>
+      </div>
     </section>
 
-    <!-- 27-Source Feed Health Telemetry -->
-    <section class="panel reveal" aria-labelledby="health-heading">
+    <details class="panel fold" id="it-section">
+      <summary>Optional IT items</summary>
+      <p class="section-note">General IT items are kept out of the default OT brief.</p>
+      <div id="it-list" class="stream-grid"></div>
+    </details>
+
+    <details class="panel fold" id="archive">
+      <summary>Archive calendar and telemetry</summary>
+      <div class="archive-grid">
+        <div>
+          <div class="cal-month-nav">
+            <button type="button" id="cal-prev-month" class="cal-nav-btn" aria-label="Previous month">‹</button>
+            <span id="cal-month-label" class="cal-month-label">December 2026</span>
+            <button type="button" id="cal-next-month" class="cal-nav-btn" aria-label="Next month">›</button>
+          </div>
+          <div class="cal-weekdays" aria-hidden="true">
+            <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+          </div>
+          <div class="cal-grid" id="cal-grid" role="grid" aria-label="Archived briefing dates"></div>
+          <p class="cal-preview" id="cal-preview">Select a date to open that day’s archive. Each day also has a shareable URL.</p>
+          <button type="button" id="cal-latest-btn" class="text-action">Return to today’s brief</button>
+        </div>
+        <div>
+          <h3 class="section-heading">Purdue exposure</h3>
+          <p class="section-note">Unknown means the source text did not support a Purdue level. Counts are for the current view.</p>
+          <div class="purdue-stage" id="purdue-stage">
+            <svg id="purdue-svg" class="purdue-svg" viewBox="0 0 1200 250" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Purdue Model layers"></svg>
+          </div>
+          <div class="charts-grid">
+            <div>
+              <h3 class="section-heading">14-day velocity</h3>
+              <div class="chart-box" id="velocity-chart"></div>
+            </div>
+            <div>
+              <h3 class="section-heading">Sectors</h3>
+              <div class="chart-box" id="sector-chart"></div>
+            </div>
+            <div>
+              <h3 class="section-heading">Protocols and inferred ATT&amp;CK</h3>
+              <div class="segmented mini" role="tablist" aria-label="Matrix view">
+                <button type="button" role="tab" aria-selected="true" class="seg-tab active" data-matrix="protocols">Protocols</button>
+                <button type="button" role="tab" aria-selected="false" class="seg-tab" data-matrix="mitre">ATT&amp;CK</button>
+              </div>
+              <div class="chart-box" id="matrix-chart"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </details>
+
+    <section class="panel" id="health" aria-labelledby="health-heading">
       <div class="panel-header">
         <div>
-          <h2 id="health-heading" class="section-heading">Source feed telemetry</h2>
-          <p class="section-note">Live status, OT signal yield, and fetch latency across all 27 configured news and advisory sources.</p>
+          <h2 id="health-heading" class="section-heading">Feed health</h2>
+          <p class="section-note">Online means the fetch succeeded. Stale means the newest item is more than 21 days old.</p>
         </div>
         <span class="results-count" id="health-summary">0 / 0 online</span>
       </div>
@@ -281,18 +246,18 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>MT-Lab OT Daily Brief. Daily news aggregation refreshed at 7:30 AM Central Time via GitHub Actions.</p>
+      <p>MT-Lab OT Daily Brief. GitHub Actions runs at 12:30 UTC, which is 6:30 AM CST and 7:30 AM CDT, so the brief is ready by 7:30 AM Central year-round.</p>
       <div class="footer-links">
         <a href="../index.html">MT-Lab Portal</a>
-        <a href="https://github.com/Mthompson6782/MT-Lab/tree/main/ot-daily-brief" target="_blank" rel="noopener noreferrer">Source &amp; collector</a>
-        <a href="data/brief-latest.md" target="_blank" rel="noopener noreferrer">Markdown brief</a>
+        <a href="https://github.com/Mthompson6782/MT-Lab/tree/main/ot-daily-brief" target="_blank" rel="noopener noreferrer">Source</a>
+        <a href="data/brief-latest.md" target="_blank" rel="noopener noreferrer">Markdown</a>
+        <a href="data/email-latest.html" target="_blank" rel="noopener noreferrer">Email HTML</a>
       </div>
     </div>
   </footer>
 
-  <!-- Slide-Over Story Inspector Drawer -->
   <div class="drawer-backdrop hidden" id="drawer-backdrop"></div>
-  <aside class="inspector-drawer" id="inspector-drawer" aria-hidden="true" aria-labelledby="drawer-title">
+  <aside class="inspector-drawer" id="inspector-drawer" aria-hidden="true" aria-labelledby="drawer-title" inert>
     <div class="drawer-header">
       <span class="drawer-source" id="drawer-source"></span>
       <button type="button" class="drawer-close" id="drawer-close" aria-label="Close briefing details">Close</button>
@@ -300,27 +265,24 @@
     <div class="drawer-body">
       <h2 class="drawer-title" id="drawer-title"></h2>
       <p class="drawer-meta" id="drawer-meta"></p>
+      <p class="drawer-means" id="drawer-means"></p>
       <p class="drawer-summary" id="drawer-summary"></p>
-
       <div class="drawer-grid" id="drawer-facts"></div>
-
       <div class="drawer-block" id="drawer-cves-block">
         <h3>Referenced CVEs</h3>
         <div class="drawer-links" id="drawer-cves"></div>
       </div>
-
       <div class="drawer-block" id="drawer-corrob-block">
-        <h3>Corroborated by</h3>
+        <h3>Also covered by</h3>
         <p id="drawer-corrob"></p>
       </div>
     </div>
     <div class="drawer-footer">
-      <a id="drawer-external" class="primary-btn" href="#" target="_blank" rel="noopener noreferrer">Open original article</a>
+      <a id="drawer-external" class="primary-btn" href="#" target="_blank" rel="noopener noreferrer">Open original source</a>
     </div>
   </aside>
 
   <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
-
   <script src="data/latest.js"></script>
   <script src="app.js"></script>
 </body>

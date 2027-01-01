@@ -1,29 +1,29 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "3.0",
   "is_rolling_latest": false,
+  "is_daily_brief": false,
   "brief_date_ct": "2026-12-10",
-  "latest_story_date_ct": "2026-12-10",
-  "generated_at_iso": "2027-01-01T18:41:34Z",
-  "generated_at_ct": "Jan 1, 2027 12:41 CST",
-  "timezone": "America/Chicago (CST)",
+  "generated_at_iso": "2027-01-01T22:15:45Z",
+  "generated_at_ct": "Jan 1, 2027 4:15 PM CST",
   "threat_level": "GUARDED",
-  "threat_index": 28,
-  "headline": "Dec 10, 2026 archive: 3 OT/ICS news stories and 9 advisories (0 KEV matches).",
+  "threat_index": 16,
+  "threat_delta": null,
+  "threat_drivers": [],
+  "headline": "Dec 10, 2026: 3 stories and 17 advisories.",
+  "summary": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
   "takeaways": [
-    "Top headline: 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs (SecurityWeek ICS/OT).",
-    "Primary sector focus: Cross-Sector OT. Primary Purdue zone: L1.",
-    "Key vendors mentioned: major industrial vendors."
+    "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs — "
   ],
   "stats": {
-    "total_signals": 12,
+    "total_signals": 20,
     "story_count": 3,
-    "advisories_count": 9,
+    "advisories_count": 17,
     "kev_count": 0,
-    "critical_count": 1,
-    "high_count": 0,
-    "sources_online": 27,
-    "sources_total": 27,
-    "unique_cves": 2
+    "critical_count": 7,
+    "high_count": 1,
+    "sources_online": 26,
+    "sources_total": 31,
+    "unique_cves": 27
   },
   "velocity_14d": [
     {
@@ -62,9 +62,9 @@
       "date": "2026-12-01",
       "label": "Dec 1",
       "stories": 2,
-      "advisories": 5,
-      "total": 7,
-      "critical_high": 0
+      "advisories": 7,
+      "total": 9,
+      "critical_high": 2
     },
     {
       "date": "2026-12-02",
@@ -109,139 +109,87 @@
     {
       "date": "2026-12-07",
       "label": "Dec 7",
-      "stories": 1,
-      "advisories": 1,
-      "total": 2,
-      "critical_high": 0
+      "stories": 2,
+      "advisories": 4,
+      "total": 6,
+      "critical_high": 2
     },
     {
       "date": "2026-12-08",
       "label": "Dec 8",
       "stories": 2,
-      "advisories": 9,
-      "total": 11,
-      "critical_high": 3
+      "advisories": 23,
+      "total": 25,
+      "critical_high": 16
     },
     {
       "date": "2026-12-09",
       "label": "Dec 9",
       "stories": 2,
-      "advisories": 6,
-      "total": 8,
+      "advisories": 10,
+      "total": 12,
       "critical_high": 2
     },
     {
       "date": "2026-12-10",
       "label": "Dec 10",
       "stories": 3,
-      "advisories": 9,
-      "total": 12,
-      "critical_high": 1
+      "advisories": 17,
+      "total": 20,
+      "critical_high": 8
     }
   ],
-  "purdue_counts": [
-    {
-      "level": "L4/5",
-      "count": 2,
-      "critical": 0,
-      "high": 0
-    },
-    {
-      "level": "L3.5",
-      "count": 2,
-      "critical": 1,
-      "high": 0
-    },
-    {
-      "level": "L3",
-      "count": 2,
-      "critical": 0,
-      "high": 0
-    },
-    {
-      "level": "L2",
-      "count": 4,
-      "critical": 1,
-      "high": 0
-    },
-    {
-      "level": "L1",
-      "count": 8,
-      "critical": 0,
-      "high": 0
-    },
-    {
-      "level": "L0",
-      "count": 0,
-      "critical": 0,
-      "high": 0
-    }
-  ],
-  "sector_counts": [
-    {
-      "name": "Cross-Sector OT",
-      "count": 7
-    },
-    {
-      "name": "Energy & Grid",
-      "count": 2
-    },
-    {
-      "name": "Water & Wastewater",
-      "count": 2
-    },
-    {
-      "name": "Manufacturing",
-      "count": 2
-    },
-    {
-      "name": "Logistics & Cold-Chain",
-      "count": 1
-    },
-    {
-      "name": "Building Automation",
-      "count": 1
-    }
-  ],
-  "protocol_counts": [
-    {
-      "name": "MQTT",
-      "count": 1
-    }
-  ],
-  "mitre_counts": [
-    {
-      "name": "Impair Process Control",
-      "count": 2
-    },
-    {
-      "name": "Initial Access",
-      "count": 1
-    },
-    {
-      "name": "Execution",
-      "count": 1
-    }
-  ],
-  "category_counts": {
-    "threat-intel": 2,
-    "research": 1,
-    "advisories": 9
-  },
-  "vendors": [],
   "source_health": [
     {
-      "id": "cert-vde",
-      "name": "CERT@VDE",
+      "id": "claroty-team82",
+      "name": "Claroty Team82",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://claroty.com/team82/disclosure-dashboard",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 85,
+      "error": "",
+      "newest_item_iso": "2026-03-12T13:38:00Z",
+      "newest_item_ct": "Mar 12, 2026",
+      "stale": true,
+      "required": false
+    },
+    {
+      "id": "paloalto-psirt",
+      "name": "Palo Alto Networks PSIRT",
       "pillar": "Advisories & KEVs",
       "tier": 1,
       "kind": "advisory",
-      "homepage": "https://certvde.com/en/advisories/",
+      "homepage": "https://security.paloaltonetworks.com/",
       "status": "ok",
-      "raw_count": 30,
-      "ot_count": 30,
-      "latency_ms": 3305,
-      "error": ""
+      "raw_count": 25,
+      "ot_count": 14,
+      "latency_ms": 167,
+      "error": "",
+      "newest_item_iso": "2026-12-24T10:14:00Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "siemens-productcert",
+      "name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://cert-portal.siemens.com/",
+      "status": "ok",
+      "raw_count": 18,
+      "ot_count": 18,
+      "latency_ms": 403,
+      "error": "",
+      "newest_item_iso": "2027-01-01T00:00:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "cisa-kev",
@@ -253,47 +201,29 @@
       "status": "ok",
       "raw_count": 20,
       "ot_count": 20,
-      "latency_ms": 3084,
-      "error": ""
+      "latency_ms": 358,
+      "error": "",
+      "newest_item_iso": "2026-12-30T18:00:00Z",
+      "newest_item_ct": "Dec 30, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "siemens-productcert",
-      "name": "Siemens ProductCERT",
+      "id": "cisco-psirt",
+      "name": "Cisco PSIRT",
       "pillar": "Advisories & KEVs",
       "tier": 1,
       "kind": "advisory",
-      "homepage": "https://cert-portal.siemens.com/",
+      "homepage": "https://sec.cloudapps.cisco.com/security/center/publicationListing.x",
       "status": "ok",
-      "raw_count": 15,
-      "ot_count": 15,
-      "latency_ms": 4094,
-      "error": ""
-    },
-    {
-      "id": "securityweek-ics",
-      "name": "SecurityWeek ICS/OT",
-      "pillar": "Dedicated OT Press",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://www.securityweek.com/category/ics-ot/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 10,
-      "latency_ms": 1450,
-      "error": ""
-    },
-    {
-      "id": "industrial-cyber",
-      "name": "Industrial Cyber",
-      "pillar": "Dedicated OT Press",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://industrialcyber.co/",
-      "status": "ok",
-      "raw_count": 9,
-      "ot_count": 9,
-      "latency_ms": 3136,
-      "error": ""
+      "raw_count": 30,
+      "ot_count": 3,
+      "latency_ms": 540,
+      "error": "",
+      "newest_item_iso": "2026-12-21T21:31:42Z",
+      "newest_item_ct": "Dec 21, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "waterfall-security",
@@ -305,47 +235,29 @@
       "status": "ok",
       "raw_count": 10,
       "ot_count": 8,
-      "latency_ms": 1904,
-      "error": ""
+      "latency_ms": 135,
+      "error": "",
+      "newest_item_iso": "2026-12-24T09:12:22Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "ot-labs-watch",
-      "name": "OT Research Labs Watch",
-      "pillar": "Threat Research Labs",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://www.dragos.com/blog/",
-      "status": "ok",
-      "raw_count": 7,
-      "ot_count": 7,
-      "latency_ms": 633,
-      "error": ""
-    },
-    {
-      "id": "kaspersky-ics-cert",
-      "name": "Kaspersky ICS CERT",
-      "pillar": "Threat Research Labs",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://ics-cert.kaspersky.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 6,
-      "latency_ms": 2881,
-      "error": ""
-    },
-    {
-      "id": "cisa-ics-csaf",
-      "name": "CISA ICS Advisories (CSAF)",
+      "id": "cisa-ics-medical",
+      "name": "CISA ICS Medical Advisories",
       "pillar": "Advisories & KEVs",
       "tier": 1,
       "kind": "advisory",
-      "homepage": "https://www.cisa.gov/news-events/cybersecurity-advisories?f%5B0%5D=advisory_type%3A95",
+      "homepage": "https://www.cisa.gov/news-events/ics-medical-advisories",
       "status": "ok",
-      "raw_count": 5,
-      "ot_count": 5,
-      "latency_ms": 2066,
-      "error": ""
+      "raw_count": 6,
+      "ot_count": 6,
+      "latency_ms": 794,
+      "error": "",
+      "newest_item_iso": "2026-12-17T22:00:00Z",
+      "newest_item_ct": "Dec 17, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "dale-peterson",
@@ -356,165 +268,30 @@
       "homepage": "https://dale-peterson.com/",
       "status": "ok",
       "raw_count": 10,
-      "ot_count": 5,
-      "latency_ms": 1897,
-      "error": ""
-    },
-    {
-      "id": "ot-policy-wire",
-      "name": "OT Cyber Policy & Incidents Wire",
-      "pillar": "Standards & Practitioners",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://news.google.com/",
-      "status": "ok",
-      "raw_count": 8,
-      "ot_count": 4,
-      "latency_ms": 461,
-      "error": ""
-    },
-    {
-      "id": "dark-reading",
-      "name": "Dark Reading",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.darkreading.com/",
-      "status": "ok",
-      "raw_count": 30,
       "ot_count": 3,
-      "latency_ms": 1375,
-      "error": ""
+      "latency_ms": 433,
+      "error": "",
+      "newest_item_iso": "2026-12-16T04:20:11Z",
+      "newest_item_ct": "Dec 15, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "bleepingcomputer-ot",
-      "name": "BleepingComputer OT & Infra",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.bleepingcomputer.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 2,
-      "latency_ms": 718,
-      "error": ""
-    },
-    {
-      "id": "cyberscoop",
-      "name": "CyberScoop",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://cyberscoop.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 1,
-      "latency_ms": 615,
-      "error": ""
-    },
-    {
-      "id": "cybersecurity-dive",
-      "name": "Cybersecurity Dive",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.cybersecuritydive.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 1,
-      "latency_ms": 388,
-      "error": ""
-    },
-    {
-      "id": "google-threat-intel",
-      "name": "Google Threat Intel (Mandiant)",
-      "pillar": "Threat Research Labs",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://cloud.google.com/blog/topics/threat-intelligence",
-      "status": "ok",
-      "raw_count": 20,
-      "ot_count": 1,
-      "latency_ms": 2824,
-      "error": ""
-    },
-    {
-      "id": "help-net-security",
-      "name": "Help Net Security",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.helpnetsecurity.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 1,
-      "latency_ms": 535,
-      "error": ""
-    },
-    {
-      "id": "cisco-talos",
-      "name": "Cisco Talos",
-      "pillar": "Threat Research Labs",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://blog.talosintelligence.com/",
-      "status": "ok",
-      "raw_count": 15,
-      "ot_count": 0,
-      "latency_ms": 1878,
-      "error": ""
-    },
-    {
-      "id": "claroty-team82",
-      "name": "Claroty Team82",
-      "pillar": "Threat Research Labs",
+      "id": "fortinet-psirt",
+      "name": "Fortinet PSIRT",
+      "pillar": "Advisories & KEVs",
       "tier": 1,
       "kind": "advisory",
-      "homepage": "https://claroty.com/team82/disclosure-dashboard",
+      "homepage": "https://www.fortiguard.com/psirt",
       "status": "ok",
       "raw_count": 30,
-      "ot_count": 0,
-      "latency_ms": 1411,
-      "error": ""
-    },
-    {
-      "id": "infosecurity-mag",
-      "name": "Infosecurity Magazine",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.infosecurity-magazine.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 0,
-      "latency_ms": 1213,
-      "error": ""
-    },
-    {
-      "id": "microsoft-security",
-      "name": "Microsoft Security Blog",
-      "pillar": "Threat Research Labs",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.microsoft.com/en-us/security/blog/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 0,
-      "latency_ms": 2013,
-      "error": ""
-    },
-    {
-      "id": "nist-cyber-insights",
-      "name": "NIST Cybersecurity Insights",
-      "pillar": "Standards & Practitioners",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.nist.gov/blogs/cybersecurity-insights",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 0,
-      "latency_ms": 551,
-      "error": ""
+      "ot_count": 4,
+      "latency_ms": 1204,
+      "error": "",
+      "newest_item_iso": "2026-12-14T07:00:00Z",
+      "newest_item_ct": "Dec 14, 2026",
+      "stale": false,
+      "required": false
     },
     {
       "id": "palo-alto-unit42",
@@ -525,35 +302,47 @@
       "homepage": "https://unit42.paloaltonetworks.com/",
       "status": "ok",
       "raw_count": 15,
-      "ot_count": 0,
-      "latency_ms": 547,
-      "error": ""
+      "ot_count": 1,
+      "latency_ms": 115,
+      "error": "",
+      "newest_item_iso": "2026-12-31T15:00:31Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "sans-isc",
-      "name": "SANS Internet Storm Center",
-      "pillar": "Standards & Practitioners",
+      "id": "cisco-talos",
+      "name": "Cisco Talos",
+      "pillar": "Threat Research Labs",
       "tier": 2,
       "kind": "story",
-      "homepage": "https://isc.sans.edu/",
+      "homepage": "https://blog.talosintelligence.com/",
       "status": "ok",
-      "raw_count": 10,
-      "ot_count": 0,
-      "latency_ms": 546,
-      "error": ""
+      "raw_count": 15,
+      "ot_count": 1,
+      "latency_ms": 128,
+      "error": "",
+      "newest_item_iso": "2026-12-17T19:00:00Z",
+      "newest_item_ct": "Dec 17, 2026",
+      "stale": false,
+      "required": false
     },
     {
-      "id": "the-hacker-news",
-      "name": "The Hacker News",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://thehackernews.com/",
+      "id": "cisa-ics-rss",
+      "name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://www.cisa.gov/news-events/ics-advisories",
       "status": "ok",
-      "raw_count": 30,
-      "ot_count": 0,
-      "latency_ms": 731,
-      "error": ""
+      "raw_count": 70,
+      "ot_count": 70,
+      "latency_ms": 1458,
+      "error": "",
+      "newest_item_iso": "2026-12-23T18:18:00Z",
+      "newest_item_ct": "Dec 23, 2026",
+      "stale": false,
+      "required": true
     },
     {
       "id": "the-record",
@@ -565,8 +354,148 @@
       "status": "ok",
       "raw_count": 5,
       "ot_count": 0,
-      "latency_ms": 279,
-      "error": ""
+      "latency_ms": 125,
+      "error": "",
+      "newest_item_iso": "2026-12-31T14:37:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "help-net-security",
+      "name": "Help Net Security",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.helpnetsecurity.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 2,
+      "latency_ms": 32,
+      "error": "",
+      "newest_item_iso": "2026-12-31T06:00:49Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cert-vde",
+      "name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://certvde.com/en/advisories/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 30,
+      "latency_ms": 1521,
+      "error": "",
+      "newest_item_iso": "2026-12-10T11:00:00Z",
+      "newest_item_ct": "Dec 10, 2026",
+      "stale": true,
+      "required": false
+    },
+    {
+      "id": "cybersecurity-dive",
+      "name": "Cybersecurity Dive",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.cybersecuritydive.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 3,
+      "latency_ms": 100,
+      "error": "",
+      "newest_item_iso": "2026-12-31T13:27:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cyberscoop",
+      "name": "CyberScoop",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://cyberscoop.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 2,
+      "latency_ms": 33,
+      "error": "",
+      "newest_item_iso": "2026-12-31T18:34:16Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "infosecurity-mag",
+      "name": "Infosecurity Magazine",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.infosecurity-magazine.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 1,
+      "latency_ms": 168,
+      "error": "",
+      "newest_item_iso": "2026-12-24T11:15:00Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "sans-isc",
+      "name": "SANS Internet Storm Center",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://isc.sans.edu/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 0,
+      "latency_ms": 246,
+      "error": "",
+      "newest_item_iso": "2027-01-01T13:20:57Z",
+      "newest_item_ct": "Jan 1, 2027",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "the-hacker-news",
+      "name": "The Hacker News",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://thehackernews.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 3,
+      "latency_ms": 309,
+      "error": "",
+      "newest_item_iso": "2027-01-01T11:30:00Z",
+      "newest_item_ct": "Jan 1, 2027",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "nist-cyber-insights",
+      "name": "NIST Cybersecurity Insights",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.nist.gov/blogs/cybersecurity-insights",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 0,
+      "latency_ms": 138,
+      "error": "",
+      "newest_item_iso": "2026-12-09T12:00:00Z",
+      "newest_item_ct": "Dec 9, 2026",
+      "stale": true,
+      "required": false
     },
     {
       "id": "utility-dive",
@@ -578,8 +507,165 @@
       "status": "ok",
       "raw_count": 10,
       "ot_count": 0,
-      "latency_ms": 346,
-      "error": ""
+      "latency_ms": 93,
+      "error": "",
+      "newest_item_iso": "2026-12-24T14:52:44Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "industrial-cyber",
+      "name": "Industrial Cyber",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://industrialcyber.co/",
+      "status": "ok",
+      "raw_count": 9,
+      "ot_count": 8,
+      "latency_ms": 1699,
+      "error": "",
+      "newest_item_iso": "2026-12-21T08:17:02Z",
+      "newest_item_ct": "Dec 21, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "dark-reading",
+      "name": "Dark Reading",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.darkreading.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 2,
+      "latency_ms": 737,
+      "error": "",
+      "newest_item_iso": "2027-02-09T16:00:00Z",
+      "newest_item_ct": "Feb 9, 2027",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "google-threat-intel",
+      "name": "Google Threat Intel (Mandiant)",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://cloud.google.com/blog/topics/threat-intelligence",
+      "status": "ok",
+      "raw_count": 20,
+      "ot_count": 0,
+      "latency_ms": 1592,
+      "error": "",
+      "newest_item_iso": "2026-12-10T10:00:00Z",
+      "newest_item_ct": "Dec 10, 2026",
+      "stale": true,
+      "required": false
+    },
+    {
+      "id": "securityweek-ics",
+      "name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://www.securityweek.com/category/ics-ot/",
+      "status": "error",
+      "raw_count": 0,
+      "ot_count": 0,
+      "latency_ms": 3290,
+      "error": "HTTP Error 403: Forbidden",
+      "newest_item_iso": "",
+      "newest_item_ct": "",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "microsoft-security",
+      "name": "Microsoft Security Blog",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.microsoft.com/en-us/security/blog/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 3220,
+      "error": "",
+      "newest_item_iso": "2026-12-31T20:00:00Z",
+      "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "kaspersky-ics-cert",
+      "name": "Kaspersky ICS CERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://ics-cert.kaspersky.com/",
+      "status": "error",
+      "raw_count": 0,
+      "ot_count": 0,
+      "latency_ms": 27026,
+      "error": "",
+      "newest_item_iso": "",
+      "newest_item_ct": "",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "ot-labs-watch",
+      "name": "OT Research Labs Watch",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://www.dragos.com/blog/",
+      "status": "error",
+      "raw_count": 0,
+      "ot_count": 0,
+      "latency_ms": 25001,
+      "error": "HTTP Error 503: Service Unavailable",
+      "newest_item_iso": "",
+      "newest_item_ct": "",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "ot-policy-wire",
+      "name": "OT Cyber Policy & Incidents Wire",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://news.google.com/",
+      "status": "error",
+      "raw_count": 0,
+      "ot_count": 0,
+      "latency_ms": 29151,
+      "error": "HTTP Error 503: Service Unavailable",
+      "newest_item_iso": "",
+      "newest_item_ct": "",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "bleepingcomputer-ot",
+      "name": "BleepingComputer OT & Infra",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://www.bleepingcomputer.com/",
+      "status": "error",
+      "raw_count": 0,
+      "ot_count": 0,
+      "latency_ms": 30829,
+      "error": "HTTP Error 503: Service Unavailable",
+      "newest_item_iso": "",
+      "newest_item_ct": "",
+      "stale": false,
+      "required": false
     }
   ],
   "stories": [
@@ -618,7 +704,9 @@
         "L1"
       ],
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": ""
     },
     {
       "id": "2cab0752251d",
@@ -657,7 +745,9 @@
         "L4/5"
       ],
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": ""
     },
     {
       "id": "9ecb2110f3d5",
@@ -696,7 +786,9 @@
         "L4/5"
       ],
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": ""
     }
   ],
   "advisories": [
@@ -741,7 +833,11 @@
         "L3.5"
       ],
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "corroborated_by": [
+        "CISA ICS Advisories"
+      ],
+      "ot_class": "core_ot",
+      "what_it_means": ""
     },
     {
       "id": "42fd33393ecc",
@@ -779,7 +875,9 @@
         "L1"
       ],
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": ""
     },
     {
       "id": "b7c0a89e7986",
@@ -816,7 +914,398 @@
         "L1"
       ],
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": ""
+    },
+    {
+      "id": "f504c7617eb5",
+      "kind": "advisory",
+      "title": "ICSMA-26-335-02: OFFIS DCMTK (DICOM Toolkit) (Update A)",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "source": "CISA ICS Medical Advisories",
+      "source_id": "cisa-ics-medical",
+      "feed_name": "CISA ICS Medical Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "An unauthenticated attacker could delete stored objects from a read-only storage area and insert different objects in their place. Quota eviction selects the oldest study, then deletes every index record where the Study Instance UID of the study to be deleted is a textual prefix of the Study Instance UID used in that index record.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-10T06:00:00Z",
+      "published_ct": "Dec 10, 2026 12:00 AM CST",
+      "published_ct_short": "Dec 10, 12:00 AM CST",
+      "published_date_ct": "2026-12-10",
+      "published_date_label": "Dec 1, 2026",
+      "first_published_iso": "2026-12-01T06:00:00Z",
+      "first_published_ct": "Dec 1, 2026",
+      "updated_iso": "2026-12-10T06:00:00Z",
+      "updated_ct": "Dec 10, 2026",
+      "age_hours": 544.3,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 58,
+      "advisory_id": "ICSMA-26-335-02",
+      "cves": [
+        "CVE-2026-125130",
+        "CVE-2026-126500"
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "OFFIS DCMTK"
+      ],
+      "products": [
+        "Toolkit",
+        "OFFIS DCMTK Toolkit >=3.5.4|<=3.7.0"
+      ],
+      "fixed_versions": [
+        "OFFIS DCMTK was notified of these vulnerabilities and has provided a fix. The fix is included in the latest commits."
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [
+        "Healthcare & Pharma"
+      ],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Inventory affected versions and apply the vendor fix or compensating control in the next maintenance window.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "b2025c108f1c",
+      "kind": "advisory",
+      "title": "ICSMA-26-335-01: Nextgen Healthcare Mirth Connect (Update A)",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "source": "CISA ICS Medical Advisories",
+      "source_id": "cisa-ics-medical",
+      "feed_name": "CISA ICS Medical Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network, and the Role Based Access Control extension (Mirth Connect only) is not installed or configured to limit API privileges. A potential attacker could login to that server with the default admin credentials and...",
+      "read_minutes": 3,
+      "published_iso": "2026-12-10T06:00:00Z",
+      "published_ct": "Dec 10, 2026 12:00 AM CST",
+      "published_ct_short": "Dec 10, 12:00 AM CST",
+      "published_date_ct": "2026-12-10",
+      "published_date_label": "Dec 1, 2026",
+      "first_published_iso": "2026-12-01T06:00:00Z",
+      "first_published_ct": "Dec 1, 2026",
+      "updated_iso": "2026-12-10T06:00:00Z",
+      "updated_ct": "Dec 10, 2026",
+      "age_hours": 544.3,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 58,
+      "advisory_id": "ICSMA-26-335-01",
+      "cves": [
+        "CVE-2026-128050",
+        "CVE-2026-128061",
+        "CVE-2026-128062"
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Innovar Healthcare",
+        "Nextgen Healthcare",
+        "Open Integration Engine"
+      ],
+      "products": [
+        "BridgeLink",
+        "Innovar Healthcare BridgeLink <26.3.1",
+        "Mirth Connect",
+        "Nextgen Healthcare Mirth Connect <=4.7.1",
+        "Nextgen Healthcare Mirth Connect <4.7.0",
+        "Open Integration Engine"
+      ],
+      "fixed_versions": [
+        "Nextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. Users can download the latest official Docker image from...",
+        "BridgeLink has addressed the issue in version 26.3.1 and later. If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements.",
+        "Open Integration Engine recommends users update to version 4.6.1. If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements."
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [
+        "Healthcare & Pharma"
+      ],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Inventory affected versions and apply the vendor fix or compensating control in the next maintenance window.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "841c7439a28b",
+      "kind": "advisory",
+      "title": "ICSA-26-344-03: Dynon SkyView HDX EFIS",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Dynon SkyView includes a privileged local command service that executes commands without authenticating the caller, which could allow a local attacker to run arbitrary commands as root on the device. Dynon SkyView exposes a network console that executes input through a scripting interpreter without authentication and disables the device’s safety watchdogs on the same path, which could allow an...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-10T06:00:00Z",
+      "published_ct": "Dec 10, 2026 12:00 AM CST",
+      "published_ct_short": "Dec 10, 12:00 AM CST",
+      "published_date_ct": "2026-12-10",
+      "published_date_label": "Dec 10, 2026",
+      "first_published_iso": "2026-12-10T06:00:00Z",
+      "first_published_ct": "Dec 10, 2026",
+      "updated_iso": "2026-12-10T06:00:00Z",
+      "updated_ct": "Dec 10, 2026",
+      "age_hours": 544.3,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 58,
+      "advisory_id": "ICSA-26-344-03",
+      "cves": [
+        "CVE-2026-126927",
+        "CVE-2026-126928",
+        "CVE-2026-126929",
+        "CVE-2026-126930"
+      ],
+      "cvss": 9.3,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Dynon"
+      ],
+      "products": [
+        "SkyView HDX SV-HDX1100",
+        "Dynon SkyView HDX SV-HDX1100 <=16.7.2.12073",
+        "SkyView HDX SV-HDX800",
+        "Dynon SkyView HDX SV-HDX800 <=16.7.2.12073"
+      ],
+      "fixed_versions": [
+        "Dynon did not respond to CISA's request for coordination. Users are encouraged to reach out to Dynon for support. (support@dynon.com)"
+      ],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Inventory affected versions and apply the vendor fix or compensating control in the next maintenance window.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "6a7ad924c168",
+      "kind": "advisory",
+      "title": "ICSA-26-344-02: CyberPower Systems PowerPanel Business Edition (PPBE)",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "An unrestricted file upload vulnerability exists that could allow an authenticated user to upload arbitrary files to the affected system. The vulnerability results from the application's reliance on filename extension validation to enforce file-type restrictions. Uploaded files are evaluated solely against an allowlist of permitted extensions, while the underlying file content and format are...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-10T06:00:00Z",
+      "published_ct": "Dec 10, 2026 12:00 AM CST",
+      "published_ct_short": "Dec 10, 12:00 AM CST",
+      "published_date_ct": "2026-12-10",
+      "published_date_label": "Dec 10, 2026",
+      "first_published_iso": "2026-12-10T06:00:00Z",
+      "first_published_ct": "Dec 10, 2026",
+      "updated_iso": "2026-12-10T06:00:00Z",
+      "updated_ct": "Dec 10, 2026",
+      "age_hours": 544.3,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 58,
+      "advisory_id": "ICSA-26-344-02",
+      "cves": [
+        "CVE-2026-120992",
+        "CVE-2026-123004"
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "CyberPower"
+      ],
+      "products": [
+        "PowerPanel Business",
+        "CyberPower PowerPanel Business 4.12.4"
+      ],
+      "fixed_versions": [
+        "CyberPower has released v4.13 of PowerPanel Business to address these vulnerabilities. See the CyberPower product security advisory here: https://www.cyberpower.com/content/support/product-security-advisory"
+      ],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Inventory affected versions and apply the vendor fix or compensating control in the next maintenance window.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "4d59fbfa330c",
+      "kind": "advisory",
+      "title": "ICSA-26-344-05: Sunhillo Sureline",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Sunhillo Sureline devices ship with a hard-coded secret used to compute the expected response to a challenge in the text-based technical support menu. Because the secret is a single static value identical across all firmware builds and devices, any user who can reach the menu, regardless of permission level, can compute the required response string and break out to an interactive shell running...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-10T06:00:00Z",
+      "published_ct": "Dec 10, 2026 12:00 AM CST",
+      "published_ct_short": "Dec 10, 12:00 AM CST",
+      "published_date_ct": "2026-12-10",
+      "published_date_label": "Dec 10, 2026",
+      "first_published_iso": "2026-12-10T06:00:00Z",
+      "first_published_ct": "Dec 10, 2026",
+      "updated_iso": "2026-12-10T06:00:00Z",
+      "updated_ct": "Dec 10, 2026",
+      "age_hours": 544.3,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 58,
+      "advisory_id": "ICSA-26-344-05",
+      "cves": [
+        "CVE-2026-105819",
+        "CVE-2026-112350",
+        "CVE-2026-112351",
+        "CVE-2026-112352",
+        "CVE-2026-119676",
+        "CVE-2026-91031"
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Sunhillo"
+      ],
+      "products": [
+        "Sureline",
+        "Sunhillo Sureline <9.1.5"
+      ],
+      "fixed_versions": [
+        "Sunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/."
+      ],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Inventory affected versions and apply the vendor fix or compensating control in the next maintenance window.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "73efe9204de8",
+      "kind": "advisory",
+      "title": "ICSA-26-344-04: Sungrow Logger1000A",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "In Sungrow Logger1000A, an attacker with access to affected management interfaces may be able to authenticate using publicly known credentials and gain unauthorized access to the device. In Sungrow Logger1000A, a privileged service account uses a predictable password-generation mechanism. If the account is enabled, an attacker may be able to derive valid credentials and obtain unauthorized...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-10T06:00:00Z",
+      "published_ct": "Dec 10, 2026 12:00 AM CST",
+      "published_ct_short": "Dec 10, 12:00 AM CST",
+      "published_date_ct": "2026-12-10",
+      "published_date_label": "Dec 10, 2026",
+      "first_published_iso": "2026-12-10T06:00:00Z",
+      "first_published_ct": "Dec 10, 2026",
+      "updated_iso": "2026-12-10T06:00:00Z",
+      "updated_ct": "Dec 10, 2026",
+      "age_hours": 544.3,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 58,
+      "advisory_id": "ICSA-26-344-04",
+      "cves": [
+        "CVE-2026-125935",
+        "CVE-2026-125936",
+        "CVE-2026-125937",
+        "CVE-2026-125938"
+      ],
+      "cvss": 9.9,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Sungrow"
+      ],
+      "products": [
+        "Logger1000A",
+        "Sungrow Logger1000A <LOGGER-SV300.001.00.P065B002"
+      ],
+      "fixed_versions": [
+        "Update to LOGGER-SV300.001.00.P065B002 or later."
+      ],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Inventory affected versions and apply the vendor fix or compensating control in the next maintenance window.",
+      "first_seen_date_ct": "2027-01-01"
     },
     {
       "id": "1721570453e7",
@@ -854,7 +1343,9 @@
         "L2"
       ],
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": ""
     },
     {
       "id": "980a16409efc",
@@ -895,7 +1386,9 @@
         "Execution",
         "Impair Process Control"
       ],
-      "corroborated_by": []
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": ""
     },
     {
       "id": "7c7e4b3230c8",
@@ -935,7 +1428,9 @@
       "mitre_ics_tactics": [
         "Impair Process Control"
       ],
-      "corroborated_by": []
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": ""
     },
     {
       "id": "3c6cb757bf7c",
@@ -972,7 +1467,9 @@
         "L1"
       ],
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": ""
     },
     {
       "id": "c2f7eee23408",
@@ -1010,7 +1507,9 @@
         "L2"
       ],
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": ""
     },
     {
       "id": "4e54ce717165",
@@ -1047,7 +1546,635 @@
         "L1"
       ],
       "mitre_ics_tactics": [],
-      "corroborated_by": []
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": ""
+    },
+    {
+      "id": "c21c91892b09",
+      "kind": "advisory",
+      "title": "ICSMA-26-344-01: Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+      "source": "CISA ICS Medical Advisories",
+      "source_id": "cisa-ics-medical",
+      "feed_name": "CISA ICS Medical Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "The Mindray TE5, TE7, and TE7 Max includes a legacy insecure update mechanism. During startup, the TE5, TE7, TE7 Max automatically checks for and downloads available updates for certain software components. This communication occurs over an unencrypted channel, with no cryptographic validation to ensure the binary originates from Mindray. If an attacker is able to control the network path, the...",
+      "read_minutes": 2,
+      "published_iso": "2026-12-10T06:00:00Z",
+      "published_ct": "Dec 10, 2026 12:00 AM CST",
+      "published_ct_short": "Dec 10, 12:00 AM CST",
+      "published_date_ct": "2026-12-10",
+      "published_date_label": "Dec 10, 2026",
+      "first_published_iso": "2026-12-10T06:00:00Z",
+      "first_published_ct": "Dec 10, 2026",
+      "updated_iso": "2026-12-10T06:00:00Z",
+      "updated_ct": "Dec 10, 2026",
+      "age_hours": 544.3,
+      "category": "advisories",
+      "severity": "high",
+      "score": 51,
+      "advisory_id": "ICSMA-26-344-01",
+      "cves": [
+        "CVE-2026-130825",
+        "CVE-2026-130826",
+        "CVE-2026-130827"
+      ],
+      "cvss": 7.5,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Mindray"
+      ],
+      "products": [
+        "TE7 Max",
+        "Mindray TE7 Max <=5.9.0",
+        "Mindray TE7 Max >=5.0.0|<=5.9.0",
+        "TE5",
+        "Mindray TE5 <=5.9.0",
+        "Mindray TE5 >=5.0.0|<=5.9.0"
+      ],
+      "fixed_versions": [
+        "Mindray recommends users update TE5, TE7, and TE7 Max ultrasound machines to v5.10.0. The Mindray TE5, TE7, and TE7 Max does not typically require internet access, if not required TE5, TE7, and TE7 Max should be deployed on a network segment which does not allow routing to..."
+      ],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [
+        "Healthcare & Pharma"
+      ],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "fb64634f96b6",
+      "kind": "advisory",
+      "title": "ICSA-26-344-06: Systerel S2OPC",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+      "source": "CISA ICS Advisories",
+      "source_id": "cisa-ics-rss",
+      "feed_name": "CISA ICS Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "When S2OPC runs as a Discovery Server, RegisterServer2 is accepted on SecurityPolicy None channels, and the ServerUri is not checked against the caller's certificate.",
+      "read_minutes": 1,
+      "published_iso": "2026-12-10T06:00:00Z",
+      "published_ct": "Dec 10, 2026 12:00 AM CST",
+      "published_ct_short": "Dec 10, 12:00 AM CST",
+      "published_date_ct": "2026-12-10",
+      "published_date_label": "Dec 10, 2026",
+      "first_published_iso": "2026-12-10T06:00:00Z",
+      "first_published_ct": "Dec 10, 2026",
+      "updated_iso": "2026-12-10T06:00:00Z",
+      "updated_ct": "Dec 10, 2026",
+      "age_hours": 544.3,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 44,
+      "advisory_id": "ICSA-26-344-06",
+      "cves": [
+        "CVE-2026-142466"
+      ],
+      "cvss": 6.5,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Systerel"
+      ],
+      "products": [
+        "S2OPC",
+        "Systerel S2OPC >=1.0.0|<1.7.4"
+      ],
+      "fixed_versions": [
+        "Systerel recommends users update to S2OPC 1.7.4 (https://gitlab.com/systerel/S2OPC/-/work_items/1847). Only Discovery Server deployments are affected which is not the default application type. As a workaround until updating to the newest version, do not use the Discovery..."
+      ],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2027-01-01"
     }
+  ],
+  "top_stories": [
+    {
+      "id": "86811045b579",
+      "kind": "story",
+      "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+      "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+      "source": "SecurityWeek ICS/OT",
+      "source_id": "securityweek-ics",
+      "feed_name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .",
+      "read_minutes": 2,
+      "published_iso": "2026-12-10T12:14:25Z",
+      "published_ct": "Dec 10, 2026 6:14 CST",
+      "published_ct_short": "Dec 10, 6:14 CST",
+      "published_date_ct": "2026-12-10",
+      "age_hours": 534.5,
+      "category": "threat-intel",
+      "severity": "elevated",
+      "score": 69,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": ""
+    },
+    {
+      "id": "2cab0752251d",
+      "kind": "story",
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa3RvTEdxVTE3WW1ZRE9SRDZmcDVSM2d4Rk9FQ2drdDBkN2F0QWc5LXFCMW5jMDBKNEZPY0FCNjhISVJPemxlMVlEV25VeVhVM1ZPb3VRRHBSYmQ4ZW0yc2IwZk5GcGVFT3huZmpSMmxNRER6NEw2bEM1WlVrbTQ1bkxpd01PWXhocXhRVnhnc2VXVWdROTJPTmZfT01zbmYybVRUdzBqTUlNdVNhQW9lTlA5dWtGQlhramc?oc=5",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer-ot",
+      "feed_name": "BleepingComputer OT & Infra",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "summary": "Reported by BleepingComputer. Open the article for full coverage.",
+      "read_minutes": 1,
+      "published_iso": "2026-12-10T08:00:00Z",
+      "published_ct": "Dec 10, 2026 2:00 CST",
+      "published_ct_short": "Dec 10, 2:00 CST",
+      "published_date_ct": "2026-12-10",
+      "age_hours": 538.7,
+      "category": "threat-intel",
+      "severity": "elevated",
+      "score": 49,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Energy & Grid",
+        "Water & Wastewater"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": ""
+    },
+    {
+      "id": "9ecb2110f3d5",
+      "kind": "story",
+      "title": "A brief overview of the main incidents in industrial cybersecurity. Q3 2026",
+      "url": "https://ics-cert.kaspersky.com/publications/reports/2026/12/10/a-brief-overview-of-the-main-incidents-in-industrial-cybersecurity-q3-2026/?utm_source=ics-cert.kaspersky.com&utm_medium=rss&utm_campaign=main",
+      "source": "Kaspersky ICS CERT",
+      "source_id": "kaspersky-ics-cert",
+      "feed_name": "Kaspersky ICS CERT",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "US water utilities continue to pay the price for their reluctance to invest in cybersecurity",
+      "read_minutes": 1,
+      "published_iso": "2026-12-10T09:00:00Z",
+      "published_ct": "Dec 10, 2026 3:00 CST",
+      "published_ct_short": "Dec 10, 3:00 CST",
+      "published_date_ct": "2026-12-10",
+      "age_hours": 537.7,
+      "category": "research",
+      "severity": "info",
+      "score": 46,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Energy & Grid",
+        "Water & Wastewater"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": ""
+    }
+  ],
+  "priority_advisories": [
+    {
+      "id": "da22e31c4dfc",
+      "kind": "advisory",
+      "title": "ICSA-26-344-01: Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+      "source": "CISA ICS Advisories (CSAF)",
+      "source_id": "cisa-ics-csaf",
+      "feed_name": "CISA ICS Advisories (CSAF)",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "The database account is an administrator account with an empty password. An attacker who can reach the port can connect without credentials and run arbitrary SQL. Because the account has administrator rights, the attacker can also run arbitrary Java code inside the Ignition Gateway process, with that process's privileges. The database server has a management password built into the software...",
+      "read_minutes": 3,
+      "published_iso": "2026-12-10T12:00:00Z",
+      "published_ct": "Dec 10, 2026 6:00 CST",
+      "published_ct_short": "Dec 10, 6:00 CST",
+      "published_date_ct": "2026-12-10",
+      "age_hours": 534.7,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 84,
+      "advisory_id": "ICSA-26-344-01",
+      "cves": [
+        "CVE-2026-129747",
+        "CVE-2026-134908"
+      ],
+      "cvss": 9.8,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [
+        "MQTT"
+      ],
+      "sectors": [
+        "Logistics & Cold-Chain"
+      ],
+      "purdue_levels": [
+        "L2",
+        "L3.5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": [
+        "CISA ICS Advisories"
+      ],
+      "ot_class": "core_ot",
+      "what_it_means": ""
+    },
+    {
+      "id": "42fd33393ecc",
+      "kind": "advisory",
+      "title": "ifm: Improper Access Control vulnerability",
+      "url": "https://certvde.com/en/advisories/VDE-2024-061/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2024-061] A vulnerability has been disclosed in PLC ifm AC4xxS that allows an attacker to trigger the safety state with the help of a specially crafted html request. This leads to a loss of availability.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-10T11:00:00Z",
+      "published_ct": "Dec 10, 2026 5:00 CST",
+      "published_ct_short": "Dec 10, 5:00 CST",
+      "published_date_ct": "2026-12-10",
+      "age_hours": 535.7,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 68,
+      "advisory_id": "VDE-2024-061",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Manufacturing",
+        "Building Automation"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": ""
+    },
+    {
+      "id": "b7c0a89e7986",
+      "kind": "advisory",
+      "title": "ifm: Vulnerabilities in ifm AC14 firmware",
+      "url": "https://certvde.com/en/advisories/VDE-2024-012/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2024-012] In ifm Smart PLC firmware up to version 4.3.17 for Smart PLC controllers AC14xx and AC4xxS, an attacker can access the configuration by using the hardcoded credentials. The endpoint hosts a scripts capable of executing various commands.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-10T11:00:00Z",
+      "published_ct": "Dec 10, 2026 5:00 CST",
+      "published_ct_short": "Dec 10, 5:00 CST",
+      "published_date_ct": "2026-12-10",
+      "age_hours": 535.7,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 68,
+      "advisory_id": "VDE-2024-012",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": [],
+      "ot_class": "core_ot",
+      "what_it_means": ""
+    },
+    {
+      "id": "f504c7617eb5",
+      "kind": "advisory",
+      "title": "ICSMA-26-335-02: OFFIS DCMTK (DICOM Toolkit) (Update A)",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "source": "CISA ICS Medical Advisories",
+      "source_id": "cisa-ics-medical",
+      "feed_name": "CISA ICS Medical Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "An unauthenticated attacker could delete stored objects from a read-only storage area and insert different objects in their place. Quota eviction selects the oldest study, then deletes every index record where the Study Instance UID of the study to be deleted is a textual prefix of the Study Instance UID used in that index record.",
+      "read_minutes": 2,
+      "published_iso": "2026-12-10T06:00:00Z",
+      "published_ct": "Dec 10, 2026 12:00 AM CST",
+      "published_ct_short": "Dec 10, 12:00 AM CST",
+      "published_date_ct": "2026-12-10",
+      "published_date_label": "Dec 1, 2026",
+      "first_published_iso": "2026-12-01T06:00:00Z",
+      "first_published_ct": "Dec 1, 2026",
+      "updated_iso": "2026-12-10T06:00:00Z",
+      "updated_ct": "Dec 10, 2026",
+      "age_hours": 544.3,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 58,
+      "advisory_id": "ICSMA-26-335-02",
+      "cves": [
+        "CVE-2026-125130",
+        "CVE-2026-126500"
+      ],
+      "cvss": 9.1,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "OFFIS DCMTK"
+      ],
+      "products": [
+        "Toolkit",
+        "OFFIS DCMTK Toolkit >=3.5.4|<=3.7.0"
+      ],
+      "fixed_versions": [
+        "OFFIS DCMTK was notified of these vulnerabilities and has provided a fix. The fix is included in the latest commits."
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [
+        "Healthcare & Pharma"
+      ],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Inventory affected versions and apply the vendor fix or compensating control in the next maintenance window.",
+      "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "b2025c108f1c",
+      "kind": "advisory",
+      "title": "ICSMA-26-335-01: Nextgen Healthcare Mirth Connect (Update A)",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "source": "CISA ICS Medical Advisories",
+      "source_id": "cisa-ics-medical",
+      "feed_name": "CISA ICS Medical Advisories",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network, and the Role Based Access Control extension (Mirth Connect only) is not installed or configured to limit API privileges. A potential attacker could login to that server with the default admin credentials and...",
+      "read_minutes": 3,
+      "published_iso": "2026-12-10T06:00:00Z",
+      "published_ct": "Dec 10, 2026 12:00 AM CST",
+      "published_ct_short": "Dec 10, 12:00 AM CST",
+      "published_date_ct": "2026-12-10",
+      "published_date_label": "Dec 1, 2026",
+      "first_published_iso": "2026-12-01T06:00:00Z",
+      "first_published_ct": "Dec 1, 2026",
+      "updated_iso": "2026-12-10T06:00:00Z",
+      "updated_ct": "Dec 10, 2026",
+      "age_hours": 544.3,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 58,
+      "advisory_id": "ICSMA-26-335-01",
+      "cves": [
+        "CVE-2026-128050",
+        "CVE-2026-128061",
+        "CVE-2026-128062"
+      ],
+      "cvss": 9.8,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Innovar Healthcare",
+        "Nextgen Healthcare",
+        "Open Integration Engine"
+      ],
+      "products": [
+        "BridgeLink",
+        "Innovar Healthcare BridgeLink <26.3.1",
+        "Mirth Connect",
+        "Nextgen Healthcare Mirth Connect <=4.7.1",
+        "Nextgen Healthcare Mirth Connect <4.7.0",
+        "Open Integration Engine"
+      ],
+      "fixed_versions": [
+        "Nextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. Users can download the latest official Docker image from...",
+        "BridgeLink has addressed the issue in version 26.3.1 and later. If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements.",
+        "Open Integration Engine recommends users update to version 4.6.1. If users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements."
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [
+        "Healthcare & Pharma"
+      ],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Inventory affected versions and apply the vendor fix or compensating control in the next maintenance window.",
+      "first_seen_date_ct": "2027-01-01"
+    }
+  ],
+  "it_items": [],
+  "purdue_counts": [
+    {
+      "level": "L4/5",
+      "count": 2,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L3.5",
+      "count": 2,
+      "critical": 1,
+      "high": 0
+    },
+    {
+      "level": "L3",
+      "count": 2,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L2",
+      "count": 4,
+      "critical": 1,
+      "high": 0
+    },
+    {
+      "level": "L1",
+      "count": 8,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "L0",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    },
+    {
+      "level": "Unknown",
+      "count": 8,
+      "critical": 6,
+      "high": 1
+    }
+  ],
+  "sector_counts": [
+    {
+      "name": "Cross-Sector OT",
+      "count": 7
+    },
+    {
+      "name": "Healthcare & Pharma",
+      "count": 3
+    },
+    {
+      "name": "Manufacturing",
+      "count": 2
+    },
+    {
+      "name": "Energy & Grid",
+      "count": 2
+    },
+    {
+      "name": "Water & Wastewater",
+      "count": 2
+    },
+    {
+      "name": "Logistics & Cold-Chain",
+      "count": 1
+    },
+    {
+      "name": "Building Automation",
+      "count": 1
+    }
+  ],
+  "protocol_counts": [
+    {
+      "name": "MQTT",
+      "count": 1
+    }
+  ],
+  "mitre_counts": [
+    {
+      "name": "Impair Process Control",
+      "count": 2
+    },
+    {
+      "name": "Initial Access",
+      "count": 1
+    },
+    {
+      "name": "Execution",
+      "count": 1
+    }
+  ],
+  "category_counts": {
+    "advisories": 17,
+    "threat-intel": 2,
+    "research": 1
+  },
+  "vendors": [
+    "OFFIS DCMTK",
+    "Innovar Healthcare",
+    "Nextgen Healthcare",
+    "Open Integration Engine",
+    "Dynon",
+    "CyberPower",
+    "Sunhillo",
+    "Sungrow",
+    "Mindray",
+    "Systerel"
   ]
 }

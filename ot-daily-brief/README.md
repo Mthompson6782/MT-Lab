@@ -1,38 +1,42 @@
 # MT-Lab OT Daily Brief
 
-News-first daily Operational Technology (OT) and Industrial Control Systems (ICS) cybersecurity story aggregator built for `MT-Lab`, with cross-archive instant search and an interactive historical calendar.
+Daily Operational Technology (OT) and Industrial Control Systems (ICS) cybersecurity brief for the MT-Lab OT team.
 
-## What It Tracks (27 Live-Verified Sources)
+## What it collects
 
-- **Dedicated OT/ICS Press:** Industrial Cyber, SecurityWeek ICS/OT
-- **Critical Infrastructure & Security Journalism:** BleepingComputer OT & Infra, Help Net Security, Infosecurity Magazine, Cybersecurity Dive, The Record, Dark Reading, CyberScoop, The Hacker News
-- **Threat Research Labs:** OT Research Labs Watch (Dragos, Nozomi, TXOne, Forescout, Armis), Kaspersky ICS CERT, Waterfall Security, Google Threat Intelligence (Mandiant), Palo Alto Unit 42, Cisco Talos, Microsoft Security Blog
-- **Standards, Policy & Practitioners:** Dale Peterson (ICS Catalyst), OT Cyber Policy & Incidents Wire, SANS Internet Storm Center, NIST Cybersecurity Insights, Utility Dive
-- **Official Advisories & KEVs (dedicated watchlist tab):** CISA ICS Advisories (CSAF GitHub feed), CISA KEV Catalog, CERT@VDE RSS, Siemens ProductCERT (CSAF JSON feed), Claroty Team82
+- **CISA ICS advisories** from the official ICS and ICS Medical RSS feeds, enriched from CISA CSAF documents (CVSS, products, remediations, first published vs updated).
+- **Vendor PSIRT:** Siemens ProductCERT CSAF, CERT@VDE, Cisco, Palo Alto Networks, Fortinet, Kaspersky ICS CERT, Claroty Team82.
+- **CISA KEV:** only OT and IT/OT boundary entries. The newest KEVs are no longer included just because they are new.
+- **OT press and labs:** Industrial Cyber, SecurityWeek ICS/OT, Waterfall, Dale Peterson, and filtered tier-2 security news.
 
-## Key Capabilities
+Rockwell and Schneider Electric public PSIRT pages currently reject automated fetches. Their advisories still arrive through CISA ICS RSS/CSAF when CISA publishes them.
 
-- **News-First Brief:** Separates editorial news stories (`kind: "story"`) from raw technical advisories (`kind: "advisory"`) so actual daily OT stories lead the front page while CVEs and KEVs stay organized in their own watchlist.
-- **Interactive Archive Calendar:** Monthly calendar right next to the masthead lets you jump back to any prior day's brief with hover headline previews, coverage/severity dots, and `Prev` / `Next` day steppers. Historical `archive/YYYY-MM-DD.json` files merge non-destructively every run.
-- **Full Cross-Archive Search:** Press `/` to search across every archived date at once (`All archive`) or scope to the `Selected view`, with highlighted matches (`<mark>`), vendor/severity filters, and instant drawer inspection.
-- **Animated Visuals & Graphics:** Compact SVG radial Threat Condition Gauge, interactive Purdue Model (`L4/5` through `L0`) conduit flow topology, clickable 14-day story/advisory velocity spline chart, clickable sector exposure bars, and `Protocols` / `ATT&CK for ICS` matrix toggle.
+NVD CVSS lookup works without a key. Set optional `NVD_API_KEY` to raise the rate limit. FIRST EPSS needs no key.
 
-## Local Run
+## Daily brief
 
-Zero third-party Python dependencies are required:
+The default page is a true daily brief: items first collected since the previous edition (Monday looks back through the prior archive day). It shows five top stories and five priority advisories, each with a short "what it means for us" line. Older items stay in the archive and search.
+
+The threat meter uses the last 72 hours, lists its drivers, and compares with yesterday.
+
+Items are split into core OT, IT/OT boundary, and optional IT.
+
+## Local run
 
 ```bash
 python ot-daily-brief/scripts/build_brief.py
 ```
 
-Outputs generated under `ot-daily-brief/data/`:
-- `latest.json` and `latest.js` (also embeds `calendar-index` and `search-index` for instant offline/`file://` browsing)
-- `calendar-index.json` (per-day counts, threat levels, and top headlines for the calendar)
-- `search-index.json` (searchable catalog across every archived day)
-- `archive/YYYY-MM-DD.json` (merged dated Central Time editions)
-- `brief-latest.md` (clean Markdown daily brief leading with top news stories)
+Outputs under `ot-daily-brief/data/`:
 
-## Daily Schedule
+- `latest.json` / `latest.js` — today’s brief and calendar index
+- `search-index.json` — loaded on demand by the page
+- `archive/YYYY-MM-DD.json` — dated editions; share with `?date=YYYY-MM-DD`
+- `brief-latest.md` — Markdown brief
+- `email-latest.html` — Outlook-safe inline-CSS email
 
-- **GitHub Actions:** `.github/workflows/ot-daily-brief.yml` runs daily at `12:30 UTC` (7:30 AM CDT / 6:30 AM CST so the brief is ready by 7:30 AM CT year-round), merges updated daily archives under `ot-daily-brief/data/`, and triggers `.github/workflows/deploy.yml` to redeploy GitHub Pages.
-- **Local Antigravity Automation (optional):** Configured for `7:30 AM CT` (`America/Chicago`), created disabled until enabled in the Automations dashboard.
+The collector exits without overwriting `latest` if CISA ICS collection fails, fewer than 60% of sources succeed, or fewer than 10 items survive filtering.
+
+## Schedule
+
+GitHub Actions runs at `12:30 UTC` (6:30 AM CST / 7:30 AM CDT) so the brief is ready by 7:30 AM Central year-round.
