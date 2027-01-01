@@ -1,0 +1,11 @@
+[
+  {
+    "date": "2027-01-01",
+    "generated_at_ct": "Jan 1, 2027 12:27 CST",
+    "threat_level": "CRITICAL",
+    "threat_index": 89,
+    "total_signals": 90,
+    "kev_count": 17,
+    "advisories_count": 48
+  }
+]

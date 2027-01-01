@@ -1,0 +1,222 @@
+{
+  "version": "1.0.0",
+  "timezone": "America/Chicago",
+  "sources": [
+    {
+      "id": "cisa-ics-csaf",
+      "name": "CISA ICS Advisories (CSAF)",
+      "type": "cisa_csaf",
+      "tier": 1,
+      "pillar": "Advisories & KEVs",
+      "homepage": "https://www.cisa.gov/news-events/cybersecurity-advisories?f%5B0%5D=advisory_type%3A95",
+      "url": "https://api.github.com/repos/cisagov/CSAF/commits?path=csaf_files/OT/white&per_page=15"
+    },
+    {
+      "id": "cert-vde",
+      "name": "CERT@VDE",
+      "type": "rss",
+      "tier": 1,
+      "pillar": "Advisories & KEVs",
+      "homepage": "https://certvde.com/en/advisories/",
+      "url": "https://cert.vde.com/en/advisories/feeds/rss/"
+    },
+    {
+      "id": "siemens-productcert",
+      "name": "Siemens ProductCERT",
+      "type": "siemens_csaf",
+      "tier": 1,
+      "pillar": "Advisories & KEVs",
+      "homepage": "https://cert-portal.siemens.com/",
+      "url": "https://cert-portal.siemens.com/productcert/csaf/ssa-feed-tlp-white.json"
+    },
+    {
+      "id": "claroty-team82",
+      "name": "Claroty Team82",
+      "type": "rss",
+      "tier": 1,
+      "pillar": "Threat Research Labs",
+      "homepage": "https://claroty.com/team82/disclosure-dashboard",
+      "url": "https://claroty.com/team82/disclosure-dashboard/feed"
+    },
+    {
+      "id": "industrial-cyber",
+      "name": "Industrial Cyber",
+      "type": "rss",
+      "tier": 1,
+      "pillar": "Dedicated OT Press",
+      "homepage": "https://industrialcyber.co/",
+      "url": "https://industrialcyber.co/feed/"
+    },
+    {
+      "id": "securityweek-ics",
+      "name": "SecurityWeek ICS/OT",
+      "type": "rss",
+      "tier": 1,
+      "pillar": "Dedicated OT Press",
+      "homepage": "https://www.securityweek.com/category/ics-ot/",
+      "url": "https://www.securityweek.com/category/ics-ot/feed/"
+    },
+    {
+      "id": "kaspersky-ics-cert",
+      "name": "Kaspersky ICS CERT",
+      "type": "rss",
+      "tier": 1,
+      "pillar": "Threat Research Labs",
+      "homepage": "https://ics-cert.kaspersky.com/",
+      "url": "https://ics-cert.kaspersky.com/feed/"
+    },
+    {
+      "id": "waterfall-security",
+      "name": "Waterfall Security",
+      "type": "rss",
+      "tier": 1,
+      "pillar": "Threat Research Labs",
+      "homepage": "https://waterfall-security.com/",
+      "url": "https://waterfall-security.com/feed/"
+    },
+    {
+      "id": "dale-peterson",
+      "name": "Dale Peterson (ICS Catalyst)",
+      "type": "rss",
+      "tier": 1,
+      "pillar": "Standards & Practitioners",
+      "homepage": "https://dale-peterson.com/",
+      "url": "https://dale-peterson.com/feed/"
+    },
+    {
+      "id": "cisa-kev",
+      "name": "CISA KEV Catalog",
+      "type": "cisa_kev",
+      "tier": 2,
+      "pillar": "Advisories & KEVs",
+      "homepage": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+    },
+    {
+      "id": "ot-labs-watch",
+      "name": "OT Research Labs Watch",
+      "type": "rss",
+      "tier": 1,
+      "pillar": "Threat Research Labs",
+      "homepage": "https://www.dragos.com/blog/",
+      "url": "https://news.google.com/rss/search?q=(site:dragos.com/blog+OR+site:nozominetworks.com/blog+OR+site:txone.com/blog+OR+site:forescout.com/blog+OR+site:armis.com/blog)+when:30d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "id": "ot-policy-wire",
+      "name": "OT Cyber Policy & Incidents Wire",
+      "type": "rss",
+      "tier": 1,
+      "pillar": "Standards & Practitioners",
+      "homepage": "https://news.google.com/",
+      "url": "https://news.google.com/rss/search?q=(%22OT+cybersecurity%22+OR+%22ICS+security%22+OR+%22IEC+62443%22+OR+%22NERC+CIP%22+OR+%22SCADA+vulnerability%22)+when:7d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "id": "google-threat-intel",
+      "name": "Google Threat Intel (Mandiant)",
+      "type": "rss",
+      "tier": 2,
+      "pillar": "Threat Research Labs",
+      "homepage": "https://cloud.google.com/blog/topics/threat-intelligence",
+      "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/"
+    },
+    {
+      "id": "palo-alto-unit42",
+      "name": "Palo Alto Unit 42",
+      "type": "rss",
+      "tier": 2,
+      "pillar": "Threat Research Labs",
+      "homepage": "https://unit42.paloaltonetworks.com/",
+      "url": "https://unit42.paloaltonetworks.com/feed/"
+    },
+    {
+      "id": "cisco-talos",
+      "name": "Cisco Talos",
+      "type": "rss",
+      "tier": 2,
+      "pillar": "Threat Research Labs",
+      "homepage": "https://blog.talosintelligence.com/",
+      "url": "https://blog.talosintelligence.com/rss/"
+    },
+    {
+      "id": "microsoft-security",
+      "name": "Microsoft Security Blog",
+      "type": "rss",
+      "tier": 2,
+      "pillar": "Threat Research Labs",
+      "homepage": "https://www.microsoft.com/en-us/security/blog/",
+      "url": "https://www.microsoft.com/en-us/security/blog/feed/"
+    },
+    {
+      "id": "the-record",
+      "name": "The Record",
+      "type": "rss",
+      "tier": 2,
+      "pillar": "Critical Infra News",
+      "homepage": "https://therecord.media/",
+      "url": "https://therecord.media/feed"
+    },
+    {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "type": "rss",
+      "tier": 2,
+      "pillar": "Critical Infra News",
+      "homepage": "https://www.bleepingcomputer.com/",
+      "url": "https://www.bleepingcomputer.com/feed/"
+    },
+    {
+      "id": "dark-reading",
+      "name": "Dark Reading",
+      "type": "rss",
+      "tier": 2,
+      "pillar": "Critical Infra News",
+      "homepage": "https://www.darkreading.com/",
+      "url": "https://www.darkreading.com/rss.xml"
+    },
+    {
+      "id": "cyberscoop",
+      "name": "CyberScoop",
+      "type": "rss",
+      "tier": 2,
+      "pillar": "Critical Infra News",
+      "homepage": "https://cyberscoop.com/",
+      "url": "https://cyberscoop.com/feed/"
+    },
+    {
+      "id": "the-hacker-news",
+      "name": "The Hacker News",
+      "type": "rss",
+      "tier": 2,
+      "pillar": "Critical Infra News",
+      "homepage": "https://thehackernews.com/",
+      "url": "https://feeds.feedburner.com/TheHackersNews"
+    },
+    {
+      "id": "sans-isc",
+      "name": "SANS Internet Storm Center",
+      "type": "rss",
+      "tier": 2,
+      "pillar": "Standards & Practitioners",
+      "homepage": "https://isc.sans.edu/",
+      "url": "https://isc.sans.edu/rssfeed.xml"
+    },
+    {
+      "id": "nist-cyber-insights",
+      "name": "NIST Cybersecurity Insights",
+      "type": "rss",
+      "tier": 2,
+      "pillar": "Standards & Practitioners",
+      "homepage": "https://www.nist.gov/blogs/cybersecurity-insights",
+      "url": "https://www.nist.gov/blogs/cybersecurity-insights/rss.xml"
+    },
+    {
+      "id": "utility-dive",
+      "name": "Utility Dive",
+      "type": "rss",
+      "tier": 2,
+      "pillar": "Standards & Practitioners",
+      "homepage": "https://www.utilitydive.com/",
+      "url": "https://www.utilitydive.com/feeds/news/"
+    }
+  ]
+}

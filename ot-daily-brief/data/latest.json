@@ -1,0 +1,3965 @@
+{
+  "schema_version": "1.0",
+  "brief_date_ct": "2027-01-01",
+  "generated_at_iso": "2027-01-01T18:27:36Z",
+  "generated_at_ct": "Jan 1, 2027 12:27 CST",
+  "timezone": "America/Chicago (CST)",
+  "threat_level": "CRITICAL",
+  "threat_index": 89,
+  "headline": "21 critical and 16 high-priority OT signals across Cross-Sector OT, with 17 KEV alerts and 48 advisories tracked.",
+  "takeaways": [
+    "Tracking 90 verified OT/ICS signals (20 in the past 7 days) across 23 of 24 live intelligence feeds.",
+    "48 vendor and government advisories are active in this cycle, including 17 CISA Known Exploited Vulnerability matches requiring triage.",
+    "Highest exposure clusters sit in Cross-Sector OT and Purdue L4/5, led by mentions of Siemens, Nozomi Networks, Phoenix Contact.",
+    "Priority watch item: SSA-252411: Authentication Bypass Vulnerability in Industrial Edge Management (CVSS 9.6)."
+  ],
+  "stats": {
+    "total_signals": 90,
+    "last_24h": 2,
+    "last_7d": 20,
+    "advisories_count": 48,
+    "kev_count": 17,
+    "critical_count": 21,
+    "high_count": 16,
+    "sources_online": 23,
+    "sources_total": 24,
+    "unique_cves": 38
+  },
+  "velocity_7d": [
+    {
+      "date": "2026-12-26",
+      "label": "Dec 26",
+      "total": 0,
+      "critical_high": 0,
+      "advisories": 0
+    },
+    {
+      "date": "2026-12-27",
+      "label": "Dec 27",
+      "total": 0,
+      "critical_high": 0,
+      "advisories": 0
+    },
+    {
+      "date": "2026-12-28",
+      "label": "Dec 28",
+      "total": 1,
+      "critical_high": 1,
+      "advisories": 0
+    },
+    {
+      "date": "2026-12-29",
+      "label": "Dec 29",
+      "total": 11,
+      "critical_high": 9,
+      "advisories": 8
+    },
+    {
+      "date": "2026-12-30",
+      "label": "Dec 30",
+      "total": 4,
+      "critical_high": 2,
+      "advisories": 1
+    },
+    {
+      "date": "2026-12-31",
+      "label": "Dec 31",
+      "total": 4,
+      "critical_high": 2,
+      "advisories": 1
+    },
+    {
+      "date": "2027-01-01",
+      "label": "Jan 1",
+      "total": 0,
+      "critical_high": 0,
+      "advisories": 0
+    }
+  ],
+  "purdue_counts": [
+    {
+      "level": "L4/5",
+      "count": 49,
+      "critical": 15,
+      "high": 11
+    },
+    {
+      "level": "L3.5",
+      "count": 14,
+      "critical": 5,
+      "high": 1
+    },
+    {
+      "level": "L3",
+      "count": 18,
+      "critical": 1,
+      "high": 2
+    },
+    {
+      "level": "L2",
+      "count": 22,
+      "critical": 4,
+      "high": 5
+    },
+    {
+      "level": "L1",
+      "count": 33,
+      "critical": 4,
+      "high": 6
+    },
+    {
+      "level": "L0",
+      "count": 0,
+      "critical": 0,
+      "high": 0
+    }
+  ],
+  "sector_counts": [
+    {
+      "name": "Cross-Sector OT",
+      "count": 60
+    },
+    {
+      "name": "Manufacturing",
+      "count": 15
+    },
+    {
+      "name": "Energy & Grid",
+      "count": 9
+    },
+    {
+      "name": "Logistics & Cold-Chain",
+      "count": 8
+    },
+    {
+      "name": "Water & Wastewater",
+      "count": 5
+    },
+    {
+      "name": "Building Automation",
+      "count": 3
+    },
+    {
+      "name": "Healthcare & Pharma",
+      "count": 2
+    },
+    {
+      "name": "Oil, Gas & Chemical",
+      "count": 1
+    }
+  ],
+  "protocol_counts": [
+    {
+      "name": "HTTP/HTTPS API",
+      "count": 2
+    },
+    {
+      "name": "SSH / Telnet / RDP",
+      "count": 2
+    },
+    {
+      "name": "RADIUS / Auth",
+      "count": 1
+    },
+    {
+      "name": "MQTT",
+      "count": 1
+    },
+    {
+      "name": "OPC UA",
+      "count": 1
+    }
+  ],
+  "mitre_counts": [
+    {
+      "name": "Impair Process Control",
+      "count": 24
+    },
+    {
+      "name": "Initial Access",
+      "count": 20
+    },
+    {
+      "name": "Execution",
+      "count": 10
+    },
+    {
+      "name": "Privilege Escalation",
+      "count": 2
+    },
+    {
+      "name": "Persistence",
+      "count": 2
+    },
+    {
+      "name": "Inhibit Response Function",
+      "count": 1
+    },
+    {
+      "name": "Impact",
+      "count": 1
+    }
+  ],
+  "category_counts": {
+    "advisories": 40,
+    "incidents": 8,
+    "research": 32,
+    "standards": 7,
+    "threat-intel": 3
+  },
+  "vendors": [
+    "Siemens",
+    "Nozomi Networks",
+    "Phoenix Contact",
+    "Dragos",
+    "Cisco",
+    "Mitsubishi Electric",
+    "Fortinet",
+    "Rockwell Automation",
+    "Baxter / Medical",
+    "Beckhoff",
+    "WAGO",
+    "Schneider Electric",
+    "ABB"
+  ],
+  "source_health": [
+    {
+      "id": "cert-vde",
+      "name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "homepage": "https://certvde.com/en/advisories/",
+      "status": "ok",
+      "raw_count": 25,
+      "ot_count": 25,
+      "latency_ms": 3169,
+      "error": ""
+    },
+    {
+      "id": "cisa-kev",
+      "name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 2,
+      "homepage": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "status": "ok",
+      "raw_count": 15,
+      "ot_count": 15,
+      "latency_ms": 5239,
+      "error": ""
+    },
+    {
+      "id": "siemens-productcert",
+      "name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "homepage": "https://cert-portal.siemens.com/",
+      "status": "ok",
+      "raw_count": 12,
+      "ot_count": 12,
+      "latency_ms": 4891,
+      "error": ""
+    },
+    {
+      "id": "securityweek-ics",
+      "name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "homepage": "https://www.securityweek.com/category/ics-ot/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 10,
+      "latency_ms": 1530,
+      "error": ""
+    },
+    {
+      "id": "industrial-cyber",
+      "name": "Industrial Cyber",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "homepage": "https://industrialcyber.co/",
+      "status": "ok",
+      "raw_count": 9,
+      "ot_count": 9,
+      "latency_ms": 2668,
+      "error": ""
+    },
+    {
+      "id": "waterfall-security",
+      "name": "Waterfall Security",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "homepage": "https://waterfall-security.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 8,
+      "latency_ms": 2510,
+      "error": ""
+    },
+    {
+      "id": "ot-labs-watch",
+      "name": "OT Research Labs Watch",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "homepage": "https://www.dragos.com/blog/",
+      "status": "ok",
+      "raw_count": 7,
+      "ot_count": 7,
+      "latency_ms": 1482,
+      "error": ""
+    },
+    {
+      "id": "kaspersky-ics-cert",
+      "name": "Kaspersky ICS CERT",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "homepage": "https://ics-cert.kaspersky.com/",
+      "status": "ok",
+      "raw_count": 25,
+      "ot_count": 6,
+      "latency_ms": 2940,
+      "error": ""
+    },
+    {
+      "id": "ot-policy-wire",
+      "name": "OT Cyber Policy & Incidents Wire",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "homepage": "https://news.google.com/",
+      "status": "ok",
+      "raw_count": 6,
+      "ot_count": 6,
+      "latency_ms": 552,
+      "error": ""
+    },
+    {
+      "id": "dale-peterson",
+      "name": "Dale Peterson (ICS Catalyst)",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "homepage": "https://dale-peterson.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 5,
+      "latency_ms": 2000,
+      "error": ""
+    },
+    {
+      "id": "cisa-ics-csaf",
+      "name": "CISA ICS Advisories (CSAF)",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "homepage": "https://www.cisa.gov/news-events/cybersecurity-advisories?f%5B0%5D=advisory_type%3A95",
+      "status": "ok",
+      "raw_count": 4,
+      "ot_count": 4,
+      "latency_ms": 2808,
+      "error": ""
+    },
+    {
+      "id": "cyberscoop",
+      "name": "CyberScoop",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "homepage": "https://cyberscoop.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 1,
+      "latency_ms": 599,
+      "error": ""
+    },
+    {
+      "id": "dark-reading",
+      "name": "Dark Reading",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "homepage": "https://www.darkreading.com/",
+      "status": "ok",
+      "raw_count": 25,
+      "ot_count": 1,
+      "latency_ms": 1667,
+      "error": ""
+    },
+    {
+      "id": "google-threat-intel",
+      "name": "Google Threat Intel (Mandiant)",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "homepage": "https://cloud.google.com/blog/topics/threat-intelligence",
+      "status": "ok",
+      "raw_count": 20,
+      "ot_count": 1,
+      "latency_ms": 2886,
+      "error": ""
+    },
+    {
+      "id": "palo-alto-unit42",
+      "name": "Palo Alto Unit 42",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "homepage": "https://unit42.paloaltonetworks.com/",
+      "status": "ok",
+      "raw_count": 15,
+      "ot_count": 1,
+      "latency_ms": 630,
+      "error": ""
+    },
+    {
+      "id": "cisco-talos",
+      "name": "Cisco Talos",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "homepage": "https://blog.talosintelligence.com/",
+      "status": "ok",
+      "raw_count": 15,
+      "ot_count": 0,
+      "latency_ms": 1000,
+      "error": ""
+    },
+    {
+      "id": "claroty-team82",
+      "name": "Claroty Team82",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "homepage": "https://claroty.com/team82/disclosure-dashboard",
+      "status": "ok",
+      "raw_count": 25,
+      "ot_count": 0,
+      "latency_ms": 935,
+      "error": ""
+    },
+    {
+      "id": "microsoft-security",
+      "name": "Microsoft Security Blog",
+      "pillar": "Threat Research Labs",
+      "tier": 2,
+      "homepage": "https://www.microsoft.com/en-us/security/blog/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 0,
+      "latency_ms": 4033,
+      "error": ""
+    },
+    {
+      "id": "nist-cyber-insights",
+      "name": "NIST Cybersecurity Insights",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "homepage": "https://www.nist.gov/blogs/cybersecurity-insights",
+      "status": "ok",
+      "raw_count": 25,
+      "ot_count": 0,
+      "latency_ms": 507,
+      "error": ""
+    },
+    {
+      "id": "sans-isc",
+      "name": "SANS Internet Storm Center",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "homepage": "https://isc.sans.edu/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 0,
+      "latency_ms": 459,
+      "error": ""
+    },
+    {
+      "id": "the-hacker-news",
+      "name": "The Hacker News",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "homepage": "https://thehackernews.com/",
+      "status": "ok",
+      "raw_count": 25,
+      "ot_count": 0,
+      "latency_ms": 594,
+      "error": ""
+    },
+    {
+      "id": "the-record",
+      "name": "The Record",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "homepage": "https://therecord.media/",
+      "status": "ok",
+      "raw_count": 5,
+      "ot_count": 0,
+      "latency_ms": 211,
+      "error": ""
+    },
+    {
+      "id": "utility-dive",
+      "name": "Utility Dive",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "homepage": "https://www.utilitydive.com/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 0,
+      "latency_ms": 235,
+      "error": ""
+    },
+    {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "homepage": "https://www.bleepingcomputer.com/",
+      "status": "error",
+      "raw_count": 0,
+      "ot_count": 0,
+      "latency_ms": 313,
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "stories": [
+    {
+      "id": "2b3096c1f447",
+      "title": "SSA-252411: Authentication Bypass Vulnerability in Industrial Edge Management",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-252411.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can manipulate the active user in the session to bypass authentication, allowing them to log in as any local user, including realm administrators...",
+      "published_iso": "2027-01-01T00:00:00Z",
+      "published_ct": "Dec 31, 2026 6:00 CST",
+      "published_ct_short": "Dec 31, 6:00 CST",
+      "published_date_ct": "2026-12-31",
+      "age_hours": 18.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 100,
+      "advisory_id": "SSA-252411",
+      "cves": [
+        "CVE-2026-127227"
+      ],
+      "cvss": 9.6,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "702caa439b00",
+      "title": "SSA-166980: PHP2Shell Vulnerabilities in Siemens Products",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-166980.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition...",
+      "published_iso": "2026-12-30T00:00:00Z",
+      "published_ct": "Dec 29, 2026 6:00 CST",
+      "published_ct_short": "Dec 29, 6:00 CST",
+      "published_date_ct": "2026-12-29",
+      "age_hours": 66.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 100,
+      "advisory_id": "SSA-166980",
+      "cves": [
+        "CVE-2026-109618",
+        "CVE-2026-109619"
+      ],
+      "cvss": 9.8,
+      "is_kev": true,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "f0c129382536",
+      "title": "SSA-723487: RADIUS Protocol Susceptible to Forgery Attacks (CVE-2024-3596) - Impact to SCALANCE, RUGGEDCOM and Related Products",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-723487.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "RADIUS Protocol under RFC 2865 is susceptible to forgery attacks by a local attacker who can modify any valid Response (Access-Accept, Access-Reject, or Access-Challenge) to any other response using a chosen-prefix collision attack against MD5 Response Authenticator signature.",
+      "published_iso": "2026-12-30T00:00:00Z",
+      "published_ct": "Dec 29, 2026 6:00 CST",
+      "published_ct_short": "Dec 29, 6:00 CST",
+      "published_date_ct": "2026-12-29",
+      "age_hours": 66.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 100,
+      "advisory_id": "SSA-723487",
+      "cves": [
+        "CVE-2024-3596"
+      ],
+      "cvss": 9.0,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "protocols": [
+        "RADIUS / Auth"
+      ],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "4a2e4a17b6fc",
+      "title": "SSA-135195: Multiple IIS Vulnerabilities in Siemens Industrial Products",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-135195.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network. Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+      "published_iso": "2026-12-17T00:00:00Z",
+      "published_ct": "Dec 16, 2026 6:00 CST",
+      "published_ct_short": "Dec 16, 6:00 CST",
+      "published_date_ct": "2026-12-16",
+      "age_hours": 378.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 100,
+      "advisory_id": "SSA-135195",
+      "cves": [
+        "CVE-2026-105519",
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ],
+      "cvss": 9.8,
+      "is_kev": true,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "protocols": [
+        "HTTP/HTTPS API"
+      ],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "490aaff375e9",
+      "title": "KEV: CVE-2026-149566 Broadcom VMware vCenter: OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter. Federal remediation due date: 2027-01-02. Known ransomware use: Unknown.",
+      "published_iso": "2026-12-30T00:00:00Z",
+      "published_ct": "Dec 29, 2026 6:00 CST",
+      "published_ct_short": "Dec 29, 6:00 CST",
+      "published_date_ct": "2026-12-29",
+      "age_hours": 66.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 94,
+      "advisory_id": "CVE-2026-149566",
+      "cves": [
+        "CVE-2026-149566"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "kev_due": "2027-01-02",
+      "kev_ransomware": "Unknown",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Execution",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "4ce70b31679f",
+      "title": "SSA-096728: Multiple Vulnerabilities in RUGGEDCOM ROS Devices",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-096728.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Affected devices do not properly validate the signature algorithm of TLS certificates, accepting certificates signed with cryptographically weak algorithms (MD5, SHA1_RSA, SHA224_RSA) during TLS handshake processing. This could allow an unauthenticated remote attacker to perform a man-in-the-middle attack against the TLS server of the affected device, compromising the confidentiality and...",
+      "published_iso": "2026-12-30T00:00:00Z",
+      "published_ct": "Dec 29, 2026 6:00 CST",
+      "published_ct_short": "Dec 29, 6:00 CST",
+      "published_date_ct": "2026-12-29",
+      "age_hours": 66.5,
+      "category": "advisories",
+      "severity": "high",
+      "score": 93,
+      "advisory_id": "SSA-096728",
+      "cves": [
+        "CVE-2026-68774",
+        "CVE-2026-85112"
+      ],
+      "cvss": 7.4,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "d570318631aa",
+      "title": "SSA-995096: Denial-of-Service Vulnerability in RUGGEDCOM ROS Devices",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-995096.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Affected devices do not properly limit resources allocated to unauthenticated management connections, allowing connections to remain open indefinitely without timing out. This could allow an unauthenticated remote attacker to deny access to the device's network management interfaces for as long as the attacker keeps the connection open.",
+      "published_iso": "2026-12-30T00:00:00Z",
+      "published_ct": "Dec 29, 2026 6:00 CST",
+      "published_ct_short": "Dec 29, 6:00 CST",
+      "published_date_ct": "2026-12-29",
+      "age_hours": 66.5,
+      "category": "advisories",
+      "severity": "high",
+      "score": 93,
+      "advisory_id": "SSA-995096",
+      "cves": [
+        "CVE-2026-137675"
+      ],
+      "cvss": 7.5,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "0494a0e2dd19",
+      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+      "source": "SecurityWeek ICS/OT",
+      "source_id": "securityweek-ics",
+      "feed_name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
+      "published_iso": "2026-12-29T08:22:46Z",
+      "published_ct": "Dec 29, 2026 2:22 CST",
+      "published_ct_short": "Dec 29, 2:22 CST",
+      "published_date_ct": "2026-12-29",
+      "age_hours": 82.1,
+      "category": "incidents",
+      "severity": "high",
+      "score": 91,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Phoenix Contact"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "4299f90a0be2",
+      "title": "ICSA-26-349-02: Mitsubishi Electric GX Works3",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
+      "source": "CISA ICS Advisories (CSAF)",
+      "source_id": "cisa-ics-csaf",
+      "feed_name": "CISA ICS Advisories (CSAF)",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Authentication Bypass Using an Alternate Path or Channel (CWE-288) vulnerability in GX Works3 allows a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view, tamper with, destroy, or delete the protected control programs information.",
+      "published_iso": "2026-12-23T18:18:00Z",
+      "published_ct": "Dec 23, 2026 12:18 CST",
+      "published_ct_short": "Dec 23, 12:18 CST",
+      "published_date_ct": "2026-12-23",
+      "age_hours": 216.2,
+      "category": "advisories",
+      "severity": "high",
+      "score": 88,
+      "advisory_id": "ICSA-26-349-02",
+      "cves": [
+        "CVE-2026-128787"
+      ],
+      "cvss": 8.8,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Mitsubishi Electric"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Energy & Grid"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Inhibit Response Function"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "cfe724bd91cf",
+      "title": "SSA-810379: Java4Shell Vulnerability in Siemens Products",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-810379.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and 21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit...",
+      "published_iso": "2026-12-21T00:00:00Z",
+      "published_ct": "Dec 20, 2026 6:00 CST",
+      "published_ct_short": "Dec 20, 6:00 CST",
+      "published_date_ct": "2026-12-20",
+      "age_hours": 282.5,
+      "category": "advisories",
+      "severity": "high",
+      "score": 88,
+      "advisory_id": "SSA-810379",
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "cvss": 8.1,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "4be4c4e86c3e",
+      "title": "Dragos outlines four eras of OT cyber threats, as AI is lowering barriers for attackers raising critical infrastructure exposure",
+      "url": "https://industrialcyber.co/industrial-cyber-attacks/dragos-outlines-four-eras-of-ot-cyber-threats-as-ai-is-lowering-barriers-for-attackers-raising-critical-infrastructure-exposure/",
+      "source": "Industrial Cyber",
+      "source_id": "industrial-cyber",
+      "feed_name": "Industrial Cyber",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "Industrial cybersecurity firm Dragos warned that artificial intelligence is accelerating evolution of operational technology (OT) cyber threats, lowering technical barriers for attackers, expanding pool of potential adversaries and increasing speed and scale of attacks against critical infrastructure. This comes as malware showing clear signs of AI assistance disrupted hundreds of internet-exposed controllers...",
+      "published_iso": "2026-12-21T08:15:52Z",
+      "published_ct": "Dec 21, 2026 2:15 CST",
+      "published_ct_short": "Dec 21, 2:15 CST",
+      "published_date_ct": "2026-12-21",
+      "age_hours": 274.2,
+      "category": "incidents",
+      "severity": "high",
+      "score": 86,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Dragos"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Energy & Grid",
+        "Manufacturing",
+        "Water & Wastewater",
+        "Logistics & Cold-Chain"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "da22e31c4dfc",
+      "title": "ICSA-26-344-01: Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+      "source": "CISA ICS Advisories (CSAF)",
+      "source_id": "cisa-ics-csaf",
+      "feed_name": "CISA ICS Advisories (CSAF)",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "The database account is an administrator account with an empty password. An attacker who can reach the port can connect without credentials and run arbitrary SQL. Because the account has administrator rights, the attacker can also run arbitrary Java code inside the Ignition Gateway process, with that process's privileges. The database server has a management password built into the software...",
+      "published_iso": "2026-12-10T12:00:00Z",
+      "published_ct": "Dec 10, 2026 6:00 CST",
+      "published_ct_short": "Dec 10, 6:00 CST",
+      "published_date_ct": "2026-12-10",
+      "age_hours": 534.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 85,
+      "advisory_id": "ICSA-26-344-01",
+      "cves": [
+        "CVE-2026-129747",
+        "CVE-2026-134908"
+      ],
+      "cvss": 9.8,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [
+        "MQTT"
+      ],
+      "sectors": [
+        "Logistics & Cold-Chain"
+      ],
+      "purdue_levels": [
+        "L2",
+        "L3.5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "8f05fbb99191",
+      "title": "KEV: CVE-2026-151754 Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance. Federal remediation due date: 2026-12-20. Known ransomware use: Unknown.",
+      "published_iso": "2026-12-17T00:00:00Z",
+      "published_ct": "Dec 16, 2026 6:00 CST",
+      "published_ct_short": "Dec 16, 6:00 CST",
+      "published_date_ct": "2026-12-16",
+      "age_hours": 378.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 83,
+      "advisory_id": "CVE-2026-151754",
+      "cves": [
+        "CVE-2026-151754"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "kev_due": "2026-12-20",
+      "kev_ransomware": "Unknown",
+      "vendors": [],
+      "protocols": [
+        "HTTP/HTTPS API"
+      ],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3.5",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Execution",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "3cbe411631b6",
+      "title": "KEV: CVE-2026-142383 Fortinet FortiWeb: Path Traversal Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator. Federal remediation due date: 2026-12-19. Known ransomware use: Unknown.",
+      "published_iso": "2026-12-16T00:00:00Z",
+      "published_ct": "Dec 15, 2026 6:00 CST",
+      "published_ct_short": "Dec 15, 6:00 CST",
+      "published_date_ct": "2026-12-15",
+      "age_hours": 402.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 83,
+      "advisory_id": "CVE-2026-142383",
+      "cves": [
+        "CVE-2026-142383"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "kev_due": "2026-12-19",
+      "kev_ransomware": "Unknown",
+      "vendors": [
+        "Fortinet"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "6214cf0b2868",
+      "title": "KEV: CVE-2026-131524 Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software: Heap-based Buffer Overflow Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. Federal remediation due date: 2026-12-19. Known ransomware use: Unknown.",
+      "published_iso": "2026-12-16T00:00:00Z",
+      "published_ct": "Dec 15, 2026 6:00 CST",
+      "published_ct_short": "Dec 15, 6:00 CST",
+      "published_date_ct": "2026-12-15",
+      "age_hours": 402.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 83,
+      "advisory_id": "CVE-2026-131524",
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "kev_due": "2026-12-19",
+      "kev_ransomware": "Unknown",
+      "vendors": [
+        "Cisco"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3.5",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Execution",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "1416c03ced42",
+      "title": "Rockwell Automation FactoryTalk Services Platform. Privilege escalation",
+      "url": "https://ics-cert.kaspersky.com/advisories/2026/12/28/rockwell-automation-factorytalk-services-platform-privilege-escalation/?utm_source=ics-cert.kaspersky.com&utm_medium=rss&utm_campaign=main",
+      "source": "Kaspersky ICS CERT",
+      "source_id": "kaspersky-ics-cert",
+      "feed_name": "Kaspersky ICS CERT",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "Published by Kaspersky ICS CERT. Open the source article for full technical details.",
+      "published_iso": "2026-12-28T09:38:05Z",
+      "published_ct": "Dec 28, 2026 3:38 CST",
+      "published_ct_short": "Dec 28, 3:38 CST",
+      "published_date_ct": "2026-12-28",
+      "age_hours": 104.8,
+      "category": "research",
+      "severity": "high",
+      "score": 81,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Rockwell Automation"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L2"
+      ],
+      "mitre_ics_tactics": [
+        "Privilege Escalation"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "36e305449451",
+      "title": "Australia’s CI-ISAC raises critical infrastructure cyber threat level to High amid six-week attack wave",
+      "url": "https://industrialcyber.co/ai/australias-ci-isac-raises-critical-infrastructure-cyber-threat-level-to-high-amid-six-week-attack-wave/",
+      "source": "Industrial Cyber",
+      "source_id": "industrial-cyber",
+      "feed_name": "Industrial Cyber",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "Australia’s Cybersecurity Information Sharing and Analysis Centre (CI-ISAC) raised its cyber threat level (CTL) for the nation’s critical infrastructure from Elevated to High, citing a six-week wave of cyber incidents that continues to add victims and is expected to persist through the Christmas-New Year period. Confirmed incidents have affected government, retail, health, aged care, pathology, transport...",
+      "published_iso": "2026-12-21T08:17:02Z",
+      "published_ct": "Dec 21, 2026 2:17 CST",
+      "published_ct_short": "Dec 21, 2:17 CST",
+      "published_date_ct": "2026-12-21",
+      "age_hours": 274.2,
+      "category": "incidents",
+      "severity": "high",
+      "score": 81,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Logistics & Cold-Chain"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "b3f9d7cfb8a8",
+      "title": "ASE's Kaohsiung Plant Sets Semiconductor Industry First with Direct IEC 62443-2-4 ML3 Process Certification",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pRklOdDNhazE4MVRaYVNwZS1ZR29yN2ZVbU5jZmh2OURhVFVsWXpTLTZhU21DQ0V4SkZmUXRYWGFHUW55YmYzX3JBMFAxQ2Fxd0wxSXROckF1dmZmMm9fVzdRSEwxRExJNldxQnYyajlSSHVvMUE?oc=5",
+      "source": "BigGo Finance",
+      "source_id": "ot-policy-wire",
+      "feed_name": "OT Cyber Policy & Incidents Wire",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "summary": "ASE's Kaohsiung Plant Sets Semiconductor Industry First with Direct IEC 62443-2-4 ML3 Process Certification BigGo Finance",
+      "published_iso": "2026-12-31T08:35:00Z",
+      "published_ct": "Dec 31, 2026 2:35 CST",
+      "published_ct_short": "Dec 31, 2:35 CST",
+      "published_date_ct": "2026-12-31",
+      "age_hours": 33.9,
+      "category": "standards",
+      "severity": "high",
+      "score": 80,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "6abbf8d50266",
+      "title": "EU Cybersecurity Rules Countdown: IEI Integration Obtains IEC 62443-4-1 Certification, Shares Hit Limit-Up",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iVVRjVHhNLTFGaGFKUC1IdnpGUmtMc3NQTW9ZbEhvcXR5SGJiOUlKNW1EclFrNEtaOWVqRkROamdLNGx0clNwNFBITEZ6LVhLREVCemF1VFpBX1lzNk9haXFScUtIVEZFdGFHeERGczVqdnhnZ1E?oc=5",
+      "source": "BigGo Finance",
+      "source_id": "ot-policy-wire",
+      "feed_name": "OT Cyber Policy & Incidents Wire",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "summary": "EU Cybersecurity Rules Countdown: IEI Integration Obtains IEC 62443-4-1 Certification, Shares Hit Limit-Up BigGo Finance",
+      "published_iso": "2026-12-31T02:55:00Z",
+      "published_ct": "Dec 30, 2026 8:55 CST",
+      "published_ct_short": "Dec 30, 8:55 CST",
+      "published_date_ct": "2026-12-30",
+      "age_hours": 39.5,
+      "category": "standards",
+      "severity": "high",
+      "score": 80,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "0d9f152dc2f8",
+      "title": "ICSA-26-351-09: Tycon Systems TPDIN-SC48-20",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "source": "CISA ICS Advisories (CSAF)",
+      "source_id": "cisa-ics-csaf",
+      "feed_name": "CISA ICS Advisories (CSAF)",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authentication on administrative functions, which could allow an unauthenticated network attacker to control physical relays, restart or reset the device, read stored configuration data including credentials, and perform other administrative actions without restriction, presenting a physical safety risk...",
+      "published_iso": "2026-12-18T00:00:00Z",
+      "published_ct": "Dec 17, 2026 6:00 CST",
+      "published_ct_short": "Dec 17, 6:00 CST",
+      "published_date_ct": "2026-12-17",
+      "age_hours": 354.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 80,
+      "advisory_id": "ICSA-26-351-09",
+      "cves": [
+        "CVE-2026-149932",
+        "CVE-2026-149933",
+        "CVE-2026-149934",
+        "CVE-2026-149935",
+        "CVE-2026-149936",
+        "CVE-2026-149937"
+      ],
+      "cvss": 10.0,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L3.5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "727e1cc07a3e",
+      "title": "KEV: CVE-2026-146879 Mitel MiCollab: Use of Hard-coded Credentials Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to... Federal remediation due date: 2026-12-21. Known ransomware use: Unknown.",
+      "published_iso": "2026-12-18T00:00:00Z",
+      "published_ct": "Dec 17, 2026 6:00 CST",
+      "published_ct_short": "Dec 17, 6:00 CST",
+      "published_date_ct": "2026-12-17",
+      "age_hours": 354.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 78,
+      "advisory_id": "CVE-2026-146879",
+      "cves": [
+        "CVE-2026-146879"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "kev_due": "2026-12-21",
+      "kev_ransomware": "Unknown",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "7134bfe2d199",
+      "title": "KEV: CVE-2026-120017 SAP NetWeaver AS ABAP and ABAP Platform: Improper Verification of Cryptographic Signature Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise... Federal remediation due date: 2026-12-19. Known ransomware use: Unknown.",
+      "published_iso": "2026-12-16T00:00:00Z",
+      "published_ct": "Dec 15, 2026 6:00 CST",
+      "published_ct_short": "Dec 15, 6:00 CST",
+      "published_date_ct": "2026-12-15",
+      "age_hours": 402.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 78,
+      "advisory_id": "CVE-2026-120017",
+      "cves": [
+        "CVE-2026-120017"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "kev_due": "2026-12-19",
+      "kev_ransomware": "Unknown",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "4fb5c7621221",
+      "title": "KEV: CVE-2026-58072 Veeam Service Provider Console: Path Traversal Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution. Federal remediation due date: 2026-12-19. Known ransomware use: Unknown.",
+      "published_iso": "2026-12-16T00:00:00Z",
+      "published_ct": "Dec 15, 2026 6:00 CST",
+      "published_ct_short": "Dec 15, 6:00 CST",
+      "published_date_ct": "2026-12-15",
+      "age_hours": 402.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 78,
+      "advisory_id": "CVE-2026-58072",
+      "cves": [
+        "CVE-2026-58072"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "kev_due": "2026-12-19",
+      "kev_ransomware": "Unknown",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Execution",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "cbb42c5cd0d6",
+      "title": "KEV: CVE-2026-58073 Veeam Service Provider Console: Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials. Federal remediation due date: 2026-12-19. Known ransomware use: Unknown.",
+      "published_iso": "2026-12-16T00:00:00Z",
+      "published_ct": "Dec 15, 2026 6:00 CST",
+      "published_ct_short": "Dec 15, 6:00 CST",
+      "published_date_ct": "2026-12-15",
+      "age_hours": 402.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 78,
+      "advisory_id": "CVE-2026-58073",
+      "cves": [
+        "CVE-2026-58073"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "kev_due": "2026-12-19",
+      "kev_ransomware": "Unknown",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "b9de68bf652b",
+      "title": "KEV: CVE-2026-41225 F5 BIG-IP: Incorrect Use of Privileged APIs Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands. Federal remediation due date: 2026-12-19. Known ransomware use: Unknown.",
+      "published_iso": "2026-12-16T00:00:00Z",
+      "published_ct": "Dec 15, 2026 6:00 CST",
+      "published_ct_short": "Dec 15, 6:00 CST",
+      "published_date_ct": "2026-12-15",
+      "age_hours": 402.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 78,
+      "advisory_id": "CVE-2026-41225",
+      "cves": [
+        "CVE-2026-41225"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "kev_due": "2026-12-19",
+      "kev_ransomware": "Unknown",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "feb87ececd6d",
+      "title": "KEV: CVE-2022-0342 Zyxel Multiple Firewalls: Improper Authentication Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device. Federal remediation due date: 2026-12-19. Known ransomware use: Unknown.",
+      "published_iso": "2026-12-16T00:00:00Z",
+      "published_ct": "Dec 15, 2026 6:00 CST",
+      "published_ct_short": "Dec 15, 6:00 CST",
+      "published_date_ct": "2026-12-15",
+      "age_hours": 402.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 78,
+      "advisory_id": "CVE-2022-0342",
+      "cves": [
+        "CVE-2022-0342"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "kev_due": "2026-12-19",
+      "kev_ransomware": "Unknown",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Building Automation"
+      ],
+      "purdue_levels": [
+        "L3.5",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "c97851f5a927",
+      "title": "SSA-944461: SSH Vulnerability in Siveillance Intrusion",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-944461.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Siemens ProductCERT security advisory SSA-944461 covering industrial automation and OT systems.",
+      "published_iso": "2026-12-15T00:00:00Z",
+      "published_ct": "Dec 14, 2026 6:00 CST",
+      "published_ct_short": "Dec 14, 6:00 CST",
+      "published_date_ct": "2026-12-14",
+      "age_hours": 426.5,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 78,
+      "advisory_id": "SSA-944461",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "protocols": [
+        "SSH / Telnet / RDP"
+      ],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "966d14e80788",
+      "title": "KEV: CVE-2026-123903 Broadcom VMware vCenter Server: Improper Authentication Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and... Federal remediation due date: 2026-12-18. Known ransomware use: Unknown.",
+      "published_iso": "2026-12-15T00:00:00Z",
+      "published_ct": "Dec 14, 2026 6:00 CST",
+      "published_ct_short": "Dec 14, 6:00 CST",
+      "published_date_ct": "2026-12-14",
+      "age_hours": 426.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 78,
+      "advisory_id": "CVE-2026-123903",
+      "cves": [
+        "CVE-2026-123903"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "kev_due": "2026-12-18",
+      "kev_ransomware": "Unknown",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Persistence",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "95e79fe6fdb7",
+      "title": "ICSMA-26-351-02: Oxford Instruments Imaris Viewer",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+      "source": "CISA ICS Advisories (CSAF)",
+      "source_id": "cisa-ics-csaf",
+      "feed_name": "CISA ICS Advisories (CSAF)",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file. A security issue exists within Oxford Instruments Imaris Viewer due to a memory corruption...",
+      "published_iso": "2026-12-17T22:00:00Z",
+      "published_ct": "Dec 17, 2026 4:00 CST",
+      "published_ct_short": "Dec 17, 4:00 CST",
+      "published_date_ct": "2026-12-17",
+      "age_hours": 356.5,
+      "category": "advisories",
+      "severity": "high",
+      "score": 77,
+      "advisory_id": "ICSMA-26-351-02",
+      "cves": [
+        "CVE-2026-155310",
+        "CVE-2026-155311"
+      ],
+      "cvss": 7.8,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Baxter / Medical"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Healthcare & Pharma"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [
+        "Execution"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "e1897937a368",
+      "title": "KEV: CVE-2026-160777 Halo Service Solutions HaloPSA: Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 2,
+      "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an... Federal remediation due date: 2027-01-03. Known ransomware use: Unknown.",
+      "published_iso": "2026-12-31T00:00:00Z",
+      "published_ct": "Dec 30, 2026 6:00 CST",
+      "published_ct_short": "Dec 30, 6:00 CST",
+      "published_date_ct": "2026-12-30",
+      "age_hours": 42.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 76,
+      "advisory_id": "CVE-2026-160777",
+      "cves": [
+        "CVE-2026-160777"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "kev_due": "2027-01-03",
+      "kev_ransomware": "Unknown",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "478223712259",
+      "title": "IEI Integration : Receives IEC 62443-4-1 Certification from DEKRA",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOU93TXVhYnNmX2FLWENJRHZLSl95WnVDazV3bXFzXzBfRnBSSzdER0NyODZtdm15ZEI5VlZ2RWp0dk9Tci0wRUdBQnEwN2QwaFFGRmZsdncyXzFSenVwbVo1V0VVTEU3eW1rdWp5MjN0dXJTdHlXbnVadmozSTRNMHNPUngxVXVOUmJ4STFpcDZMWUYyT09Hd25aS0hxY25wLUNMZjl3NTNkOGp4UlQzeUlwS1dwWk0?oc=5",
+      "source": "www.marketscreener.com",
+      "source_id": "ot-policy-wire",
+      "feed_name": "OT Cyber Policy & Incidents Wire",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "summary": "IEI Integration : Receives IEC 62443-4-1 Certification from DEKRA www.marketscreener.com",
+      "published_iso": "2026-12-30T04:00:04Z",
+      "published_ct": "Dec 29, 2026 10:00 CST",
+      "published_ct_short": "Dec 29, 10:00 CST",
+      "published_date_ct": "2026-12-29",
+      "age_hours": 62.5,
+      "category": "standards",
+      "severity": "elevated",
+      "score": 76,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "c73357fdff97",
+      "title": "SSA-282898: Insufficiently Protected Credential Vulnerability in Mendix Forgot Password Module",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-282898.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Siemens ProductCERT security advisory SSA-282898 covering industrial automation and OT systems.",
+      "published_iso": "2026-12-16T00:00:00Z",
+      "published_ct": "Dec 15, 2026 6:00 CST",
+      "published_ct_short": "Dec 15, 6:00 CST",
+      "published_date_ct": "2026-12-15",
+      "age_hours": 402.5,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 73,
+      "advisory_id": "SSA-282898",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "fdcb6b8a65a4",
+      "title": "SSA-376555: Hard-Coded Credentials Authentication Bypass in SICAM FSI Manager Before V1.5.0",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-376555.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Siemens ProductCERT security advisory SSA-376555 covering industrial automation and OT systems.",
+      "published_iso": "2026-12-16T00:00:00Z",
+      "published_ct": "Dec 15, 2026 6:00 CST",
+      "published_ct_short": "Dec 15, 6:00 CST",
+      "published_date_ct": "2026-12-15",
+      "age_hours": 402.5,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 73,
+      "advisory_id": "SSA-376555",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "deb2891dc9c5",
+      "title": "SSA-750527: DLL Sideloading Vulnerability in Siemens Software Center Installer",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-750527.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Siemens ProductCERT security advisory SSA-750527 covering industrial automation and OT systems.",
+      "published_iso": "2026-12-16T00:00:00Z",
+      "published_ct": "Dec 15, 2026 6:00 CST",
+      "published_ct_short": "Dec 15, 6:00 CST",
+      "published_date_ct": "2026-12-15",
+      "age_hours": 402.5,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 73,
+      "advisory_id": "SSA-750527",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "dd3eb719ac19",
+      "title": "Beckhoff: XSS Vulnerability in TwinCAT 3 HMI Server",
+      "url": "https://certvde.com/en/advisories/VDE-2025-106/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2025-106] An optional package of the TwinCAT 3 XAR installs the TwinCAT 3 HMI Server on a device. It provides a server configuration page which can be accessed by administrative users only. When such an administrator accesses the server configuration page it is possible to upload arbitrary content into the CUSTOM_CSS field which is then persisted on the device and later returned and rendered with each login...",
+      "published_iso": "2026-12-09T10:00:00Z",
+      "published_ct": "Dec 9, 2026 4:00 CST",
+      "published_ct_short": "Dec 9, 4:00 CST",
+      "published_date_ct": "2026-12-09",
+      "age_hours": 560.5,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 73,
+      "advisory_id": "VDE-2025-106",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Beckhoff"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L2"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "808fc9391761",
+      "title": "TURNTAG ICS Malware: What Asset Owners Should Do",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03NlhwZU9aRXBoQWdxZVY4YTZsTXNNNjgwb2I0TWxQa1ZtZmFCeHdwb1NiNXJqUWhPX2l0X0h1dmgzenVZNnNHeVJLZG5lS21QblVhUHdubG5yb2YyckdCVmROZmJEQXc?oc=5",
+      "source": "Dragos",
+      "source_id": "ot-labs-watch",
+      "feed_name": "OT Research Labs Watch",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "TURNTAG ICS Malware: What Asset Owners Should Do Dragos",
+      "published_iso": "2026-12-09T08:00:00Z",
+      "published_ct": "Dec 9, 2026 2:00 CST",
+      "published_ct_short": "Dec 9, 2:00 CST",
+      "published_date_ct": "2026-12-09",
+      "age_hours": 562.5,
+      "category": "threat-intel",
+      "severity": "elevated",
+      "score": 73,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Dragos"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "948ddca393dd",
+      "title": "WAGO: Multiple Devices Affected by Linux TCP Flaw",
+      "url": "https://certvde.com/en/advisories/VDE-2026-179/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-179] A use-after-free vulnerability has been identified in the IPv4 TCP implementation of the Linux kernel. The vulnerability is caused by improper memory handling during the processing of TCP connection requests.",
+      "published_iso": "2026-12-08T10:00:00Z",
+      "published_ct": "Dec 8, 2026 4:00 CST",
+      "published_ct_short": "Dec 8, 4:00 CST",
+      "published_date_ct": "2026-12-08",
+      "age_hours": 584.5,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 73,
+      "advisory_id": "VDE-2026-179",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "WAGO"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "53022d587394",
+      "title": "Lenze: Controller with vulnerability in encrypted OPC UA PubSub in Combination with SKS Server",
+      "url": "https://certvde.com/en/advisories/VDE-2026-193/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-193] The affected products belong to the Controller family and contain a vulnerability in the OPC UA PubSub communication mapping to the API for symmetric encryption. To enable this functionality, the PLC application is configured using PLC Designer. During this process, the connection to the SKS server is configured via parameters. Afterward, an external tool - such as UA Expert - is used to configure...",
+      "published_iso": "2026-12-07T07:30:00Z",
+      "published_ct": "Dec 7, 2026 1:30 CST",
+      "published_ct_short": "Dec 7, 1:30 CST",
+      "published_date_ct": "2026-12-07",
+      "age_hours": 611.0,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 73,
+      "advisory_id": "VDE-2026-193",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [
+        "OPC UA"
+      ],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "a46e0ab5f0a1",
+      "title": "Phoenix Contact: PHP2Shell in TC ROUTER 4xxx, FL TIMESERVER NTP, TC EXTENDER 6004, TC EXTENDER 4001 and SCX xPOE devices",
+      "url": "https://certvde.com/en/advisories/VDE-2026-151/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-151] Two vulnerabilities have been identified in the PHP component used in TC ROUTER 4xxx, FL TIMESERVER NTP, TC EXTENDER 6004, TC EXTENDER 4001 and SCX xPOE devices. The vulnerabilities relate to improper memory handling in PHP and can lead to remote code execution (RCE).",
+      "published_iso": "2026-12-02T09:00:00Z",
+      "published_ct": "Dec 2, 2026 3:00 CST",
+      "published_ct_short": "Dec 2, 3:00 CST",
+      "published_date_ct": "2026-12-02",
+      "age_hours": 729.5,
+      "category": "research",
+      "severity": "elevated",
+      "score": 73,
+      "advisory_id": "VDE-2026-151",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Phoenix Contact"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3.5"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Execution"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "3ac6b0783377",
+      "title": "KEV: CVE-2026-107105 Trellix Trellix HX Console: HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 2,
+      "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This... Federal remediation due date: 2027-01-02. Known ransomware use: Unknown.",
+      "published_iso": "2026-12-30T00:00:00Z",
+      "published_ct": "Dec 29, 2026 6:00 CST",
+      "published_ct_short": "Dec 29, 6:00 CST",
+      "published_date_ct": "2026-12-29",
+      "age_hours": 66.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 72,
+      "advisory_id": "CVE-2026-107105",
+      "cves": [
+        "CVE-2026-107105"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "kev_due": "2027-01-02",
+      "kev_ransomware": "Unknown",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "021966169f7d",
+      "title": "KEV: CVE-2026-13403 Trellix Trellix HX Console: HX Console Server-Side Request Forgery Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 2,
+      "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and... Federal remediation due date: 2027-01-02. Known ransomware use: Unknown.",
+      "published_iso": "2026-12-30T00:00:00Z",
+      "published_ct": "Dec 29, 2026 6:00 CST",
+      "published_ct_short": "Dec 29, 6:00 CST",
+      "published_date_ct": "2026-12-29",
+      "age_hours": 66.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 72,
+      "advisory_id": "CVE-2026-13403",
+      "cves": [
+        "CVE-2026-13403",
+        "CVE-2026-107101"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "kev_due": "2027-01-02",
+      "kev_ransomware": "Unknown",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Execution",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "16ad0eb3b954",
+      "title": "KEV: CVE-2026-107101 Trellix Trellix HX Console: HX Console Authentication Bypass by Spoofing Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+      "source": "CISA KEV Catalog",
+      "source_id": "cisa-kev",
+      "feed_name": "CISA KEV Catalog",
+      "pillar": "Advisories & KEVs",
+      "tier": 2,
+      "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403. Federal remediation due date: 2027-01-02. Known ransomware use: Unknown.",
+      "published_iso": "2026-12-30T00:00:00Z",
+      "published_ct": "Dec 29, 2026 6:00 CST",
+      "published_ct_short": "Dec 29, 6:00 CST",
+      "published_date_ct": "2026-12-29",
+      "age_hours": 66.5,
+      "category": "advisories",
+      "severity": "critical",
+      "score": 72,
+      "advisory_id": "CVE-2026-107101",
+      "cves": [
+        "CVE-2026-107101",
+        "CVE-2026-107105",
+        "CVE-2026-13403"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "kev_due": "2027-01-02",
+      "kev_ransomware": "Unknown",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "7527cc27a0ff",
+      "title": "Infographic: Top 10 OT Cyber Attacks of 2026",
+      "url": "https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/infographic-top-10-ot-cyber-attacks-of-2026/",
+      "source": "Waterfall Security",
+      "source_id": "waterfall-security",
+      "feed_name": "Waterfall Security",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "The top 10 OT cyber attacks of 2026, plus a bonus: an interactive infographic of the year's cyber attacks with physical consequences, by Andrew Ginter. The post Infographic: Top 10 OT Cyber Attacks of 2026 appeared first on Waterfall Security Solutions .",
+      "published_iso": "2026-12-24T09:12:22Z",
+      "published_ct": "Dec 24, 2026 3:12 CST",
+      "published_ct_short": "Dec 24, 3:12 CST",
+      "published_date_ct": "2026-12-24",
+      "age_hours": 201.3,
+      "category": "research",
+      "severity": "elevated",
+      "score": 71,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "32604684056b",
+      "title": "Machine-Speed Attacks and Back-to-Basics Defenses: What 2026 Means for OT Security in 2027",
+      "url": "https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/webinar-machine-speed-attacks/",
+      "source": "Waterfall Security",
+      "source_id": "waterfall-security",
+      "feed_name": "Waterfall Security",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "OT Insights Center Machine-Speed Attacks and Back-to-Basics Defenses: What 2026 Means for OT Security in 2027 Machine-Speed Attacks and Back-to-Basics Defenses: What 2026 Means for OT Security in 2027 Join us on Wed, Jan 27th 10am New York | 3pm London | 7pm Dubai Register Now On the threat side, what really changed in 2026? And what was the usual marketing hype? Yes, AI found vulnerabilities faster than we can...",
+      "published_iso": "2026-12-24T08:38:09Z",
+      "published_ct": "Dec 24, 2026 2:38 CST",
+      "published_ct_short": "Dec 24, 2:38 CST",
+      "published_date_ct": "2026-12-24",
+      "age_hours": 201.8,
+      "category": "research",
+      "severity": "elevated",
+      "score": 71,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "e3335a992f05",
+      "title": "2026: The Year Cybersecurity Changed Speed",
+      "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+      "source": "SecurityWeek ICS/OT",
+      "source_id": "securityweek-ics",
+      "feed_name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on SecurityWeek .",
+      "published_iso": "2026-12-21T14:00:00Z",
+      "published_ct": "Dec 21, 2026 8:00 CST",
+      "published_ct_short": "Dec 21, 8:00 CST",
+      "published_date_ct": "2026-12-21",
+      "age_hours": 268.5,
+      "category": "research",
+      "severity": "elevated",
+      "score": 71,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "7c208d7bd0db",
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "source": "SecurityWeek ICS/OT",
+      "source_id": "securityweek-ics",
+      "feed_name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+      "published_iso": "2026-12-19T12:24:27Z",
+      "published_ct": "Dec 19, 2026 6:24 CST",
+      "published_ct_short": "Dec 19, 6:24 CST",
+      "published_date_ct": "2026-12-19",
+      "age_hours": 318.1,
+      "category": "research",
+      "severity": "elevated",
+      "score": 71,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L2"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "99f97344dfaa",
+      "title": "Global cyber agencies urge cautious adoption of agentic AI services, warn of privilege and supply chain risks",
+      "url": "https://industrialcyber.co/threats-attacks/global-cyber-agencies-urge-cautious-adoption-of-agentic-ai-services-warn-of-privilege-and-supply-chain-risks/",
+      "source": "Industrial Cyber",
+      "source_id": "industrial-cyber",
+      "feed_name": "Industrial Cyber",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "Global cybersecurity agencies updated best practices in joint guidance on AI agents, issued with five international cybersecurity agencies, to address security risks from third-party providers. The guidance urges organizations to adopt agentic AI services cautiously , citing risks from autonomous decision-making, excessive privileges, and interactions with interconnected systems. It notes that agentic systems...",
+      "published_iso": "2026-12-18T09:52:54Z",
+      "published_ct": "Dec 18, 2026 3:52 CST",
+      "published_ct_short": "Dec 18, 3:52 CST",
+      "published_date_ct": "2026-12-18",
+      "age_hours": 344.6,
+      "category": "incidents",
+      "severity": "high",
+      "score": 70,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Logistics & Cold-Chain"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "63b02770ff9a",
+      "title": "Canada identifies AI-enabled cyber operations, foreign technology dependence, state-backed attacks as national security risks",
+      "url": "https://industrialcyber.co/reports/canada-identifies-ai-enabled-cyber-operations-foreign-technology-dependence-state-backed-attacks-as-national-security-risks/",
+      "source": "Industrial Cyber",
+      "source_id": "industrial-cyber",
+      "feed_name": "Industrial Cyber",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "New data from the Canadian Centre for Cyber Security disclosed that the country faces a growing cyber threat from state-backed actors and increasingly sophisticated threat groups that are using advanced artificial intelligence (AI) and autonomous agents to conduct attacks faster and at greater scale, according to the Canadian government. The assessment warns that Russia and China are strengthening their offensive...",
+      "published_iso": "2026-12-18T09:40:59Z",
+      "published_ct": "Dec 18, 2026 3:40 CST",
+      "published_ct_short": "Dec 18, 3:40 CST",
+      "published_date_ct": "2026-12-18",
+      "age_hours": 344.8,
+      "category": "incidents",
+      "severity": "high",
+      "score": 70,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Energy & Grid",
+        "Manufacturing",
+        "Water & Wastewater",
+        "Logistics & Cold-Chain"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L3.5",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "b962466861b0",
+      "title": "RadNet finds three cybersecurity incidents affecting DeepHealth and eRAD systems, cites rise in AI-driven intrusion attempts",
+      "url": "https://industrialcyber.co/medical/radnet-finds-three-cybersecurity-incidents-affecting-deephealth-and-erad-systems-cites-rise-in-ai-driven-intrusion-attempts/",
+      "source": "Industrial Cyber",
+      "source_id": "industrial-cyber",
+      "feed_name": "Industrial Cyber",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "RadNet Inc., a U.S. provider of outpatient diagnostic imaging services, disclosed three cybersecurity incidents affecting its wholly owned subsidiary DeepHealth and its eRAD software and infrastructure between October and December 2026. The company said it was working with affected customers and centers to restore services safely, while investigations into potential impact on customer and patient information...",
+      "published_iso": "2026-12-17T09:12:43Z",
+      "published_ct": "Dec 17, 2026 3:12 CST",
+      "published_ct_short": "Dec 17, 3:12 CST",
+      "published_date_ct": "2026-12-17",
+      "age_hours": 369.2,
+      "category": "incidents",
+      "severity": "high",
+      "score": 70,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Logistics & Cold-Chain",
+        "Healthcare & Pharma"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "570dd64d3890",
+      "title": "SSA-579716: Insufficient Session Expiration Vulnerability in Mendix Runtime",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-579716.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Affected versions of Mendix Runtime do not end existing sessions when a user account is set to inactive. The account state is checked at sign-in, but not on later requests made with a session that already exists. A user who is deactivated while signed in can keep using that session for as long as the client keeps it alive. This could allow an authenticated remote attacker to read and change...",
+      "published_iso": "2026-12-17T00:00:00Z",
+      "published_ct": "Dec 16, 2026 6:00 CST",
+      "published_ct_short": "Dec 16, 6:00 CST",
+      "published_date_ct": "2026-12-16",
+      "age_hours": 378.5,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 70,
+      "advisory_id": "SSA-579716",
+      "cves": [
+        "CVE-2026-135278"
+      ],
+      "cvss": 5.4,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "47052fe79444",
+      "title": "Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine",
+      "url": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/",
+      "source": "SecurityWeek ICS/OT",
+      "source_id": "securityweek-ics",
+      "feed_name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "The company told the ASX that a cybersecurity incident at its Wyoming uranium project would temporarily affect operations. The post Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine appeared first on SecurityWeek .",
+      "published_iso": "2026-11-24T10:35:04Z",
+      "published_ct": "Nov 24, 2026 4:35 CST",
+      "published_ct_short": "Nov 24, 4:35 CST",
+      "published_date_ct": "2026-11-24",
+      "age_hours": 919.9,
+      "category": "incidents",
+      "severity": "high",
+      "score": 70,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Energy & Grid"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "5904f8ab6188",
+      "title": "No Signs of Hacking in FAA Ground Stop as FBI Reportedly Probes Software Update",
+      "url": "https://www.securityweek.com/no-signs-of-hacking-in-faa-ground-stop-as-fbi-reportedly-probes-software-update/",
+      "source": "SecurityWeek ICS/OT",
+      "source_id": "securityweek-ics",
+      "feed_name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "Officials say there is no evidence of a cyberattack behind the nationwide FAA outage, which may have been caused by a software update. The post No Signs of Hacking in FAA Ground Stop as FBI Reportedly Probes Software Update appeared first on SecurityWeek .",
+      "published_iso": "2026-11-14T08:40:22Z",
+      "published_ct": "Nov 14, 2026 2:40 CST",
+      "published_ct_short": "Nov 14, 2:40 CST",
+      "published_date_ct": "2026-11-14",
+      "age_hours": 1161.8,
+      "category": "incidents",
+      "severity": "high",
+      "score": 70,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Logistics & Cold-Chain"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Impact"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "86811045b579",
+      "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+      "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+      "source": "SecurityWeek ICS/OT",
+      "source_id": "securityweek-ics",
+      "feed_name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .",
+      "published_iso": "2026-12-10T12:14:25Z",
+      "published_ct": "Dec 10, 2026 6:14 CST",
+      "published_ct_short": "Dec 10, 6:14 CST",
+      "published_date_ct": "2026-12-10",
+      "age_hours": 534.2,
+      "category": "threat-intel",
+      "severity": "elevated",
+      "score": 68,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "42fd33393ecc",
+      "title": "ifm: Improper Access Control vulnerability",
+      "url": "https://certvde.com/en/advisories/VDE-2024-061/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2024-061] A vulnerability has been disclosed in PLC ifm AC4xxS that allows an attacker to trigger the safety state with the help of a specially crafted html request. This leads to a loss of availability.",
+      "published_iso": "2026-12-10T11:00:00Z",
+      "published_ct": "Dec 10, 2026 5:00 CST",
+      "published_ct_short": "Dec 10, 5:00 CST",
+      "published_date_ct": "2026-12-10",
+      "age_hours": 535.5,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 68,
+      "advisory_id": "VDE-2024-061",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Manufacturing",
+        "Building Automation"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "b7c0a89e7986",
+      "title": "ifm: Vulnerabilities in ifm AC14 firmware",
+      "url": "https://certvde.com/en/advisories/VDE-2024-012/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2024-012] In ifm Smart PLC firmware up to version 4.3.17 for Smart PLC controllers AC14xx and AC4xxS, an attacker can access the configuration by using the hardcoded credentials. The endpoint hosts a scripts capable of executing various commands.",
+      "published_iso": "2026-12-10T11:00:00Z",
+      "published_ct": "Dec 10, 2026 5:00 CST",
+      "published_ct_short": "Dec 10, 5:00 CST",
+      "published_date_ct": "2026-12-10",
+      "age_hours": 535.5,
+      "category": "research",
+      "severity": "elevated",
+      "score": 68,
+      "advisory_id": "VDE-2024-012",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "eadddee2077c",
+      "title": "After NSA’s December 30 PQC Update: Choose Vendors That Help You Avoid Delays",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZWxyN3FpMmQyRXFjSHl2XzEyMjJkVjBaNHE2ZEIzZVNDZHpYeFBiLUhTLUJVTnk3WnVTS3BNZlV1aHY3a24wdTJkdjE1emdibnBiU2ExZ1JuNklZQ2RZbk9WTHR5SlkxczBsX0dFOThveTRwb3V4RTIwaVFpaGpGanEwdUwzdnktV1NqM09CYjd1VHdrWlduQ2IzaUJDdzJMcUQ5TkJWVWtaMmM?oc=5",
+      "source": "Forescout",
+      "source_id": "ot-labs-watch",
+      "feed_name": "OT Research Labs Watch",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "After NSA’s December 30 PQC Update: Choose Vendors That Help You Avoid Delays Forescout",
+      "published_iso": "2027-01-01T01:22:09Z",
+      "published_ct": "Dec 31, 2026 7:22 CST",
+      "published_ct_short": "Dec 31, 7:22 CST",
+      "published_date_ct": "2026-12-31",
+      "age_hours": 17.1,
+      "category": "research",
+      "severity": "elevated",
+      "score": 66,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "48f245177ad5",
+      "title": "NTPilot: An Agent-Driven Lab for Windows Driver Analysis",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUmstSThrRUVXQWdla2VMUTM5RVBMQld2aHo5XzdoT0x1Wk11b3BISDVfMjNxNURRUGNqU05PbWFLN0xuYmxWOWJrQXdRVHB6eUZSWjVKLW82WU5sRG9naFU3YTViWjZQamZjZUs2Rk1qSE1fRlBTYzdmX21WYm9VRE5jcjlJRk9OaktQTkExcVlPcE1aa3c?oc=5",
+      "source": "Nozomi Networks",
+      "source_id": "ot-labs-watch",
+      "feed_name": "OT Research Labs Watch",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "NTPilot: An Agent-Driven Lab for Windows Driver Analysis Nozomi Networks",
+      "published_iso": "2026-12-16T08:00:00Z",
+      "published_ct": "Dec 16, 2026 2:00 CST",
+      "published_ct_short": "Dec 16, 2:00 CST",
+      "published_date_ct": "2026-12-16",
+      "age_hours": 394.5,
+      "category": "research",
+      "severity": "elevated",
+      "score": 65,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Nozomi Networks"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "525c45e2568b",
+      "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+      "url": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+      "source": "SecurityWeek ICS/OT",
+      "source_id": "securityweek-ics",
+      "feed_name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched. The post ICS Patch Tuesday: Siemens, Schneider Close Out the Year appeared first on SecurityWeek .",
+      "published_iso": "2026-12-09T13:39:14Z",
+      "published_ct": "Dec 9, 2026 7:39 CST",
+      "published_ct_short": "Dec 9, 7:39 CST",
+      "published_date_ct": "2026-12-09",
+      "age_hours": 556.8,
+      "category": "research",
+      "severity": "elevated",
+      "score": 65,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens",
+        "Schneider Electric"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Energy & Grid"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "c715182a901d",
+      "title": "NSA Says Move to Post-Quantum Cryptography Now. Here’s What That Means for OT",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUxGMWVCeU5waXlDYTNTdTAyWHU3aGIwZ0xLUnNqRVpTREFzSTNDLTlXOEQxVFFzb1M0bEZWZ0FOMkhrdXRjZ2hBMkNKZDFxVkRlOWpEZTViN3c0Um1ZZUxxN0ZTb0t3a0libi1FYThsQ2I3Z3FQY0NHRUxzQ1lJc204Szd1YmhaRFBqSm14OUpPQnc3eGxmSExhV1BNNjh1NkVJRXQ2ZWNOblFVanJ3aw?oc=5",
+      "source": "Nozomi Networks",
+      "source_id": "ot-labs-watch",
+      "feed_name": "OT Research Labs Watch",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "NSA Says Move to Post-Quantum Cryptography Now. Here’s What That Means for OT Nozomi Networks",
+      "published_iso": "2026-12-07T08:00:00Z",
+      "published_ct": "Dec 7, 2026 2:00 CST",
+      "published_ct_short": "Dec 7, 2:00 CST",
+      "published_date_ct": "2026-12-07",
+      "age_hours": 610.5,
+      "category": "research",
+      "severity": "elevated",
+      "score": 65,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Nozomi Networks"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "c08675a2c1e9",
+      "title": "AI-Enabled Attacks Against Switzerland: What Agentic Tools Like ARTEX Mean for Critical Infrastructure",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVF9BTThjZ1J5ZldENndKM0RycmxzNmZ5VnhaQ1ZZWlVxalY3UXZLeXFjSkRtVGZRVTBkeFNReXRwYlVGaXdUeW5ZUDVwbC1FSUt5OTdEUUExc3VJNXUtdjRhVVNCcVFqX0JMYjlCVW5Hc3NreC1pODQyWTVmYVdid3RkQlJzMXd4a1luWGRIdldOUHhweVBZalpqeThsdFE1VjJPY0tDZ3lUTUYyUUtBRG41UVZFdXk5cUwtamJIWTIwb1UyMEJiczBIU3ozUUI2cnJF?oc=5",
+      "source": "Nozomi Networks",
+      "source_id": "ot-labs-watch",
+      "feed_name": "OT Research Labs Watch",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "AI-Enabled Attacks Against Switzerland: What Agentic Tools Like ARTEX Mean for Critical Infrastructure Nozomi Networks",
+      "published_iso": "2026-12-03T08:00:00Z",
+      "published_ct": "Dec 3, 2026 2:00 CST",
+      "published_ct_short": "Dec 3, 2:00 CST",
+      "published_date_ct": "2026-12-03",
+      "age_hours": 706.5,
+      "category": "research",
+      "severity": "elevated",
+      "score": 65,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Nozomi Networks"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1",
+        "L2"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "be7b7605672e",
+      "title": "An Operator’s Guide to OT Islanding/Isolation",
+      "url": "https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/operators-guide-ot-islanding-isolation/",
+      "source": "Waterfall Security",
+      "source_id": "waterfall-security",
+      "feed_name": "Waterfall Security",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "OT Insights Center An Operator’s Guide to OT Islanding/Isolation An Operator’s Guide to OT Islanding/Isolation OT islanding/isolation is the ability to physically isolate operational technology (OT) networks from IT and other external networks during a cyber emergency, while critical operations keep running at the capacity they need. Done well, it is an operational capability, not an emergency firewall setting...",
+      "published_iso": "2026-11-23T12:32:29Z",
+      "published_ct": "Nov 23, 2026 6:32 CST",
+      "published_ct_short": "Nov 23, 6:32 CST",
+      "published_date_ct": "2026-11-23",
+      "age_hours": 941.9,
+      "category": "research",
+      "severity": "elevated",
+      "score": 65,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "ABB"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3.5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "2e6b2c91bf4d",
+      "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
+      "url": "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed/",
+      "source": "CyberScoop",
+      "source_id": "cyberscoop",
+      "feed_name": "CyberScoop",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "summary": "Recently disclosed flaws weakening widely used public-key encryption threaten water treatment, electric grids, financial systems and other essential services unless newer algorithms are deployed quickly. Increasingly capable AI models are pulling this risk forward, potentially years before scalable quantum computers become operational. Even before these revelations, aging technology posed a dire problem. In 2018...",
+      "published_iso": "2026-12-31T11:00:00Z",
+      "published_ct": "Dec 31, 2026 5:00 CST",
+      "published_ct_short": "Dec 31, 5:00 CST",
+      "published_date_ct": "2026-12-31",
+      "age_hours": 31.5,
+      "category": "research",
+      "severity": "elevated",
+      "score": 63,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Cisco"
+      ],
+      "protocols": [],
+      "sectors": [
+        "Energy & Grid",
+        "Water & Wastewater"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "0ea1bc39a039",
+      "title": "Semiconductor Customers Set Cybersecurity Thresholds; Techman Robot Wins World's First Product Certification for AI Collaborative Robots",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZQ2pPQjFEeHdvdzM0bzRkUDBUODkwdFJFQmpOc2Q3NGZDQnFIQ1BZUkd1M0VxMVAxeVNHSGRicWZWTTc1Nzh6YnFwXzBUMWV6UF9XU2VGX0JBWnNhNFRYT19MNXctWGlLZjM1NDlCWUZZSkdrOUE?oc=5",
+      "source": "BigGo Finance",
+      "source_id": "ot-policy-wire",
+      "feed_name": "OT Cyber Policy & Incidents Wire",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "summary": "Semiconductor Customers Set Cybersecurity Thresholds; Techman Robot Wins World's First Product Certification for AI Collaborative Robots BigGo Finance",
+      "published_iso": "2026-12-30T10:55:00Z",
+      "published_ct": "Dec 30, 2026 4:55 CST",
+      "published_ct_short": "Dec 30, 4:55 CST",
+      "published_date_ct": "2026-12-30",
+      "age_hours": 55.5,
+      "category": "research",
+      "severity": "elevated",
+      "score": 62,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "9f333cb08f0a",
+      "title": "Taiwan robot maker targets cybersecurity risks in AI manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IWTBfSGpCM3dCcm11MWhsT2c4RXFlaEJqemNuQnQ4alA2eDdzbDhQUEpZbVAyVUdMaE5GUVlodWJoeWdrSElpYmNoLXR5QXQxdGhMeA?oc=5",
+      "source": "Taiwan News",
+      "source_id": "ot-policy-wire",
+      "feed_name": "OT Cyber Policy & Incidents Wire",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "summary": "Taiwan robot maker targets cybersecurity risks in AI manufacturing Taiwan News",
+      "published_iso": "2026-12-30T09:30:24Z",
+      "published_ct": "Dec 30, 2026 3:30 CST",
+      "published_ct_short": "Dec 30, 3:30 CST",
+      "published_date_ct": "2026-12-30",
+      "age_hours": 57.0,
+      "category": "research",
+      "severity": "elevated",
+      "score": 62,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "e3bd1fa1f4f2",
+      "title": "How layered cybersecurity and AI could help protect next-generation power grids",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TSUFQdW5ZN190NlZmakVIcVF0TjNGVS1aM3BxbDhJdnpfU2VlVTFlakpOVXQxTnMyNzFBTXVYeFB4alU0WEI5eHZLZG0yMVBjeHhBck9kLWhvT2tN?oc=5",
+      "source": "EurekAlert!",
+      "source_id": "ot-policy-wire",
+      "feed_name": "OT Cyber Policy & Incidents Wire",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "summary": "How layered cybersecurity and AI could help protect next-generation power grids EurekAlert!",
+      "published_iso": "2026-12-29T18:24:32Z",
+      "published_ct": "Dec 29, 2026 12:24 CST",
+      "published_ct_short": "Dec 29, 12:24 CST",
+      "published_date_ct": "2026-12-29",
+      "age_hours": 72.1,
+      "category": "research",
+      "severity": "elevated",
+      "score": 62,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Energy & Grid"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "6bd82e63fa4c",
+      "title": "NIST proposes security overlays using SP 800-53 controls to address cybersecurity risks across super intelligence systems",
+      "url": "https://industrialcyber.co/nist/nist-proposes-security-overlays-using-sp-800-53-controls-to-address-cybersecurity-risks-across-super-intelligence-systems/",
+      "source": "Industrial Cyber",
+      "source_id": "industrial-cyber",
+      "feed_name": "Industrial Cyber",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "The U.S. National Institute of Standards and Technology (NIST) released initial public drafts of the first two volumes of its Interagency Report (IR) 8605 series, Control Overlays for Super Intelligence Systems (COSIS), seeking public feedback on proposed cybersecurity and privacy controls for super intelligence (SI) systems. The first volume, IR 8605, establishes a methodology covering scope definition, notional...",
+      "published_iso": "2026-12-18T09:37:26Z",
+      "published_ct": "Dec 18, 2026 3:37 CST",
+      "published_ct_short": "Dec 18, 3:37 CST",
+      "published_date_ct": "2026-12-18",
+      "age_hours": 344.8,
+      "category": "standards",
+      "severity": "elevated",
+      "score": 60,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Logistics & Cold-Chain"
+      ],
+      "purdue_levels": [
+        "L3.5",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "aecc17adf28d",
+      "title": "InnovAKT joins ISASecure to support industrial organizations in implementing ISA/IEC 62443 standards",
+      "url": "https://industrialcyber.co/news/innovakt-joins-isasecure-to-support-industrial-organizations-in-implementing-isa-iec-62443-standards/",
+      "source": "Industrial Cyber",
+      "source_id": "industrial-cyber",
+      "feed_name": "Industrial Cyber",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "The International Society of Automation (ISA) announced that InnovAKT has officially joined ISASecure, the globally recognized certification program that validates conformance to the ISA/IEC 62443 series of standards for industrial automation and control systems (IACS) cybersecurity. Founded in Georgia, USA, by Mohammed Saad, InnovAKT is an industrial OT‑cybersecurity and engineering consulting firm specializing...",
+      "published_iso": "2026-12-18T09:36:33Z",
+      "published_ct": "Dec 18, 2026 3:36 CST",
+      "published_ct_short": "Dec 18, 3:36 CST",
+      "published_date_ct": "2026-12-18",
+      "age_hours": 344.9,
+      "category": "standards",
+      "severity": "elevated",
+      "score": 60,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Energy & Grid",
+        "Manufacturing",
+        "Water & Wastewater",
+        "Oil, Gas & Chemical"
+      ],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "2d37de61d935",
+      "title": "DHS watchdog finds CISA deployed cybersecurity tools across federal agencies without required operational testing",
+      "url": "https://industrialcyber.co/threats-attacks/dhs-watchdog-finds-cisa-deployed-cybersecurity-tools-across-federal-agencies-without-required-operational-testing/",
+      "source": "Industrial Cyber",
+      "source_id": "industrial-cyber",
+      "feed_name": "Industrial Cyber",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "The U.S. Department of Homeland Security’s (DHS) Office of Inspector General (OIG) found that the Cybersecurity and Infrastructure Security Agency (CISA) deployed cybersecurity tools across federal agencies without completing required operational testing, potentially leaving critical government systems vulnerable to cyber threats. The audit found that CISA’s Continuous Diagnostics and Mitigation (CDM) program...",
+      "published_iso": "2026-12-17T09:13:17Z",
+      "published_ct": "Dec 17, 2026 3:13 CST",
+      "published_ct_short": "Dec 17, 3:13 CST",
+      "published_date_ct": "2026-12-17",
+      "age_hours": 369.2,
+      "category": "standards",
+      "severity": "elevated",
+      "score": 60,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3.5",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "490a7ded3375",
+      "title": "Inbound OT Data: 13 Ways Attackers Use It Against You",
+      "url": "https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/inbound-ot-data-ebook/",
+      "source": "Waterfall Security",
+      "source_id": "waterfall-security",
+      "feed_name": "Waterfall Security",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "OT Insights Center Inbound OT Data: 13 Ways Attackers Use It Against You Inbound OT Data: 13 Ways Attackers Use It Against You Many industrial sites need data to flow back into the OT network. Firewalls are the most common defence at the IT/OT boundary, but are routinely broken. This ebook compares a firewall with an inbound / outbound pair of Unidirectional Gateways. 13 attack patterns, scored against a firewall...",
+      "published_iso": "2026-12-15T12:08:13Z",
+      "published_ct": "Dec 15, 2026 6:08 CST",
+      "published_ct_short": "Dec 15, 6:08 CST",
+      "published_date_ct": "2026-12-15",
+      "age_hours": 414.3,
+      "category": "research",
+      "severity": "elevated",
+      "score": 60,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3.5",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "3041ca69d694",
+      "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+      "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+      "source": "SecurityWeek ICS/OT",
+      "source_id": "securityweek-ics",
+      "feed_name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity appeared first on SecurityWeek .",
+      "published_iso": "2026-12-08T16:00:00Z",
+      "published_ct": "Dec 8, 2026 10:00 CST",
+      "published_ct_short": "Dec 8, 10:00 CST",
+      "published_date_ct": "2026-12-08",
+      "age_hours": 578.5,
+      "category": "research",
+      "severity": "elevated",
+      "score": 60,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "952b695a5cd8",
+      "title": "13 Ways to Break Secure OT Remote Access",
+      "url": "https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/13-ways-to-break-secure-ot-remote-access/",
+      "source": "Waterfall Security",
+      "source_id": "waterfall-security",
+      "feed_name": "Waterfall Security",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "OT Insights Center 13 Ways to Break Secure OT Remote Access 13 Ways to Break Secure OT Remote Access …and the questions we should be asking our SRA vendors How secure is your OT remote access, really? In this ebook, Andrew Ginter runs 13 attacks against the four Secure Remote Access architectures in widespread use today and compares how each one holds up. Get the ebook Which remote access architectures are...",
+      "published_iso": "2026-12-01T15:39:24Z",
+      "published_ct": "Dec 1, 2026 9:39 CST",
+      "published_ct_short": "Dec 1, 9:39 CST",
+      "published_date_ct": "2026-12-01",
+      "age_hours": 746.8,
+      "category": "research",
+      "severity": "elevated",
+      "score": 60,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3.5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "f9469f00575d",
+      "title": "Threat landscape for industrial automation systems. Q3 2026",
+      "url": "https://ics-cert.kaspersky.com/publications/reports/2026/12/01/threat-landscape-for-industrial-automation-systems-q3-2026/?utm_source=ics-cert.kaspersky.com&utm_medium=rss&utm_campaign=main",
+      "source": "Kaspersky ICS CERT",
+      "source_id": "kaspersky-ics-cert",
+      "feed_name": "Kaspersky ICS CERT",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "During the quarter, the percentage of ICS computers on which malicious scripts and phishing pages, spyware and malicious documents were blocked increased significantly",
+      "published_iso": "2026-12-01T09:00:00Z",
+      "published_ct": "Dec 1, 2026 3:00 CST",
+      "published_ct_short": "Dec 1, 3:00 CST",
+      "published_date_ct": "2026-12-01",
+      "age_hours": 753.5,
+      "category": "research",
+      "severity": "elevated",
+      "score": 60,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Manufacturing"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "a262bce2ac1f",
+      "title": "What a Week of Outages Teaches Us",
+      "url": "https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/what-a-week-of-outages-teaches-us/",
+      "source": "Waterfall Security",
+      "source_id": "waterfall-security",
+      "feed_name": "Waterfall Security",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "OT Insights Center What a Week of Outages Teaches Us What a Week of Outages Teaches Us Lior Frenkel CEO and Co-Founder, Waterfall Security November 26, 2026 Within six days, Microsoft 365, US air traffic control, several major banks, Apple services and the NSA’s internal network all suffered outages. The FAA stopped departures across the United States for more than four hours on November 13, and flights from...",
+      "published_iso": "2026-11-26T10:46:44Z",
+      "published_ct": "Nov 26, 2026 4:46 CST",
+      "published_ct_short": "Nov 26, 4:46 CST",
+      "published_date_ct": "2026-11-26",
+      "age_hours": 871.7,
+      "category": "research",
+      "severity": "elevated",
+      "score": 60,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3.5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "77b38494689c",
+      "title": "Top 10 OT Cyber Attacks of 2026",
+      "url": "https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/webinar-top10-cyberattacks-2026/",
+      "source": "Waterfall Security",
+      "source_id": "waterfall-security",
+      "feed_name": "Waterfall Security",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "OT Insights Center Top 10 OT Cyber Attacks of 2026 Top 10 OT Cyber Attacks of 2026 Now available to watch on demand Watch Now Time flies when we’re under attack. December is coming again and so it is time for our traditional webinar reflecting on the most important cyber attacks of the year to date, important for OT: heavy industry and critical industrial infrastructure. This is a preview of some of the findings...",
+      "published_iso": "2026-11-25T08:12:43Z",
+      "published_ct": "Nov 25, 2026 2:12 CST",
+      "published_ct_short": "Nov 25, 2:12 CST",
+      "published_date_ct": "2026-11-25",
+      "age_hours": 898.2,
+      "category": "research",
+      "severity": "elevated",
+      "score": 60,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "3b6f594d6547",
+      "title": "Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking",
+      "url": "https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/",
+      "source": "SecurityWeek ICS/OT",
+      "source_id": "securityweek-ics",
+      "feed_name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "Critical Bluetooth flaws in Elecbrakes controllers could let nearby attackers force trailer braking, potentially causing accidents. The post Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking appeared first on SecurityWeek .",
+      "published_iso": "2026-11-24T10:44:44Z",
+      "published_ct": "Nov 24, 2026 4:44 CST",
+      "published_ct_short": "Nov 24, 4:44 CST",
+      "published_date_ct": "2026-11-24",
+      "age_hours": 919.7,
+      "category": "research",
+      "severity": "elevated",
+      "score": 60,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "45dbeeb61d28",
+      "title": "Hackers Probe Newly Disclosed Flaws in Copeland Refrigeration Controllers",
+      "url": "https://www.securityweek.com/hackers-probe-newly-disclosed-flaws-in-copeland-refrigeration-controllers/",
+      "source": "SecurityWeek ICS/OT",
+      "source_id": "securityweek-ics",
+      "feed_name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "summary": "Vulncheck disclosed 14 vulnerabilities affecting Copeland XWEB EVO controllers, including two that threat actors quickly targeted. The post Hackers Probe Newly Disclosed Flaws in Copeland Refrigeration Controllers appeared first on SecurityWeek .",
+      "published_iso": "2026-11-16T11:05:42Z",
+      "published_ct": "Nov 16, 2026 5:05 CST",
+      "published_ct_short": "Nov 16, 5:05 CST",
+      "published_date_ct": "2026-11-16",
+      "age_hours": 1111.4,
+      "category": "research",
+      "severity": "elevated",
+      "score": 60,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "566a2b3f85c7",
+      "title": "IEC 62443 at the IT/OT Interface",
+      "url": "https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/webinar-iec62443-it-ot-interface/",
+      "source": "Waterfall Security",
+      "source_id": "waterfall-security",
+      "feed_name": "Waterfall Security",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "OT Insights Center IEC 62443 at the IT/OT Interface IEC 62443 at the IT/OT Interface Now available to watch on demand Watch Now Ask an AI what protections IEC 62443 requires at the IT/OT interface and you can get wild hallucinations, conflating 62443 with advice from NIST 800-82, the Purdue Model and other sources. This is unfortunate, because the IT/OT interface is the most widely understood example of a...",
+      "published_iso": "2026-11-04T08:47:14Z",
+      "published_ct": "Nov 4, 2026 2:47 CST",
+      "published_ct_short": "Nov 4, 2:47 CST",
+      "published_date_ct": "2026-11-04",
+      "age_hours": 1401.7,
+      "category": "standards",
+      "severity": "elevated",
+      "score": 60,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L2",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "973fb6ebb331",
+      "title": "July’s Water Incidents Are Smash & Grab Auto Thefts",
+      "url": "https://dale-peterson.com/2026/11/04/julys-water-incidents-are-smash-grab-auto-thefts/",
+      "source": "Dale Peterson (ICS Catalyst)",
+      "source_id": "dale-peterson",
+      "feed_name": "Dale Peterson (ICS Catalyst)",
+      "pillar": "Standards & Practitioners",
+      "tier": 1,
+      "summary": "When someone as experienced and wise as Joe Slowik questions your analysis, it makes me rethink if I’m wrong, didn’t state my position and rationale clearly, or both. I think in this case I need more words and an analogy to get my point across. Joe responded to a short item comparing a local wastewater incident’s impact to the July water utility cyberattacks in my Friday News & Notes . Pull quote: Refusing to...",
+      "published_iso": "2026-11-04T07:51:44Z",
+      "published_ct": "Nov 4, 2026 1:51 CST",
+      "published_ct_short": "Nov 4, 1:51 CST",
+      "published_date_ct": "2026-11-04",
+      "age_hours": 1402.6,
+      "category": "research",
+      "severity": "elevated",
+      "score": 60,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Energy & Grid",
+        "Water & Wastewater"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "4e55bf1f4f51",
+      "title": "METZ CONNECT: Multiple security vulnerabilities in EWIO2 firmware",
+      "url": "https://certvde.com/en/advisories/VDE-2026-115/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-115] Eight security vulnerabilities affect the EWIO2 firmware in the products listed in this advisory. An unauthenticated remote attacker may exploit the most severe issue to bypass authentication on websocket control interfaces. Other findings concern the API authentication and transport, password handling, token generation and comparison, and the default SSH configuration. METZ CONNECT has addressed...",
+      "published_iso": "2026-12-08T11:00:00Z",
+      "published_ct": "Dec 8, 2026 5:00 CST",
+      "published_ct_short": "Dec 8, 5:00 CST",
+      "published_date_ct": "2026-12-08",
+      "age_hours": 583.5,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 59,
+      "advisory_id": "VDE-2026-115",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [
+        "SSH / Telnet / RDP"
+      ],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "d49670434dce",
+      "title": "APT and financial attacks on industrial organizations in Q3 2026",
+      "url": "https://ics-cert.kaspersky.com/publications/reports/2026/12/17/apt-and-financial-attacks-on-industrial-organizations-in-q3-2026/?utm_source=ics-cert.kaspersky.com&utm_medium=rss&utm_campaign=main",
+      "source": "Kaspersky ICS CERT",
+      "source_id": "kaspersky-ics-cert",
+      "feed_name": "Kaspersky ICS CERT",
+      "pillar": "Threat Research Labs",
+      "tier": 1,
+      "summary": "The stories of leveraging AI to automate various aspects of attacks and discovering the once-notorious “super-rootkit” and a previously unknown backdoor that had operated in tandem within the victim's network for approximately 13 years",
+      "published_iso": "2026-12-17T09:00:00Z",
+      "published_ct": "Dec 17, 2026 3:00 CST",
+      "published_ct_short": "Dec 17, 3:00 CST",
+      "published_date_ct": "2026-12-17",
+      "age_hours": 369.5,
+      "category": "threat-intel",
+      "severity": "elevated",
+      "score": 54,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Persistence"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "1721570453e7",
+      "title": "ifm moneo password reset can be exploited",
+      "url": "https://certvde.com/en/advisories/VDE-2024-028/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2024-028] moneo \\\"Forgot Password\\\" function has a vulnerability which allows gaining privileged access.",
+      "published_iso": "2026-12-10T11:00:00Z",
+      "published_ct": "Dec 10, 2026 5:00 CST",
+      "published_ct_short": "Dec 10, 5:00 CST",
+      "published_date_ct": "2026-12-10",
+      "age_hours": 535.5,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 54,
+      "advisory_id": "VDE-2024-028",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "980a16409efc",
+      "title": "ads-tec Industrial IT: Big-LinX VPN Client affected by multiple vulnerabilities",
+      "url": "https://certvde.com/en/advisories/VDE-2026-092/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-092] The Big-LinX VPN Client is affected by multiple vulnerabilities that can allow an attacker to execute arbitrary code or to manipulate the network configuration of the affected system.",
+      "published_iso": "2026-12-10T11:00:00Z",
+      "published_ct": "Dec 10, 2026 5:00 CST",
+      "published_ct_short": "Dec 10, 5:00 CST",
+      "published_date_ct": "2026-12-10",
+      "age_hours": 535.5,
+      "category": "research",
+      "severity": "info",
+      "score": 54,
+      "advisory_id": "VDE-2026-092",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3.5"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Execution",
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "c2f7eee23408",
+      "title": "ifm: weak password recovery vulnerability in moneo appliance",
+      "url": "https://certvde.com/en/advisories/VDE-2022-050/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2022-050] An unauthenticated remote attacker could reset the administrator's password with information from the default, self-signed certificate.",
+      "published_iso": "2026-12-10T11:00:00Z",
+      "published_ct": "Dec 10, 2026 5:00 CST",
+      "published_ct_short": "Dec 10, 5:00 CST",
+      "published_date_ct": "2026-12-10",
+      "age_hours": 535.5,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 54,
+      "advisory_id": "VDE-2022-050",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "7c7e4b3230c8",
+      "title": "ifm: Vulnerability in Camera Products",
+      "url": "https://certvde.com/en/advisories/VDE-2026-148/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-148] A lack of authentication in ifm camera products could allow unauthorized users to compromise the devices and manipulate their functionality or configurations.",
+      "published_iso": "2026-12-10T11:00:00Z",
+      "published_ct": "Dec 10, 2026 5:00 CST",
+      "published_ct_short": "Dec 10, 5:00 CST",
+      "published_date_ct": "2026-12-10",
+      "age_hours": 535.5,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 54,
+      "advisory_id": "VDE-2026-148",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [
+        "Impair Process Control"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "3c6cb757bf7c",
+      "title": "ifm: Multiple Vulnerabilities in CR3171",
+      "url": "https://certvde.com/en/advisories/VDE-2026-005/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-005] The Firmware installed on the CR3171 is impacted by various CODESYS vulnerabilities.",
+      "published_iso": "2026-12-10T11:00:00Z",
+      "published_ct": "Dec 10, 2026 5:00 CST",
+      "published_ct_short": "Dec 10, 5:00 CST",
+      "published_date_ct": "2026-12-10",
+      "age_hours": 535.5,
+      "category": "research",
+      "severity": "info",
+      "score": 54,
+      "advisory_id": "VDE-2026-005",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "4e54ce717165",
+      "title": "Janitza: Unauthenticated configuration writes and unsigned firmware updates in UMG 500 and 600 series PRO devices",
+      "url": "https://certvde.com/en/advisories/VDE-2026-106/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-106] Janitza UMG 512-PRO, UMG 509-PRO, UMG 605-PRO and UMG 604-PRO devices are affected by unauthenticated configuration writes and insufficient firmware authenticity verification. The issues may be chained to install and run attacker-controlled firmware.",
+      "published_iso": "2026-12-10T10:30:00Z",
+      "published_ct": "Dec 10, 2026 4:30 CST",
+      "published_ct_short": "Dec 10, 4:30 CST",
+      "published_date_ct": "2026-12-10",
+      "age_hours": 536.0,
+      "category": "research",
+      "severity": "info",
+      "score": 54,
+      "advisory_id": "VDE-2026-106",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "498eba3f76e2",
+      "title": "MBS: Several Security Vulnerabilities in the UGW Firmware",
+      "url": "https://certvde.com/en/advisories/VDE-2026-095/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-095] The MBS Universal Gateways (UGW-A-Series, UGW-X-Series) connect devices using various digital communication protocols within the field of building automation. Several security vulnerabilities have been identified in the UGW web GUI and the underlying firmware, affecting version before 6.0.12. An authorized user can escalate privileges to Admin and then to System, resulting in full control of the...",
+      "published_iso": "2026-12-09T10:00:00Z",
+      "published_ct": "Dec 9, 2026 4:00 CST",
+      "published_ct_short": "Dec 9, 4:00 CST",
+      "published_date_ct": "2026-12-09",
+      "age_hours": 560.5,
+      "category": "research",
+      "severity": "info",
+      "score": 54,
+      "advisory_id": "VDE-2026-095",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Building Automation"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    },
+    {
+      "id": "c74780daee3d",
+      "title": "Harman: Unauthenticated firmware update in HEOS (AIOS-6) devices",
+      "url": "https://certvde.com/en/advisories/VDE-2026-194/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-194] HEOS devices based on the AIOS-6 platform accept firmware update packages through an update interface without authentication, and the root filesystem contained in these packages is not verified for authenticity. An unauthenticated attacker with network access to the device can install a modified firmware image and execute arbitrary code with root privileges on the device. The modification persists...",
+      "published_iso": "2026-12-08T10:00:00Z",
+      "published_ct": "Dec 8, 2026 4:00 CST",
+      "published_ct_short": "Dec 8, 4:00 CST",
+      "published_date_ct": "2026-12-08",
+      "age_hours": 584.5,
+      "category": "research",
+      "severity": "info",
+      "score": 54,
+      "advisory_id": "VDE-2026-194",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [
+        "Execution"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "8bbaffacf7dd",
+      "title": "Wiesemann & Theis GmbH: Multiple Vulnerabilities in MariaDB",
+      "url": "https://certvde.com/en/advisories/VDE-2026-136/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-136] Critical vulnerabilities in MariaDB that allow users privilege escalation and code execution. Wiesemann & Theis GmbH controllers with installed MariaDB are exposed to these vulnerabilities.",
+      "published_iso": "2026-12-08T10:00:00Z",
+      "published_ct": "Dec 8, 2026 4:00 CST",
+      "published_ct_short": "Dec 8, 4:00 CST",
+      "published_date_ct": "2026-12-08",
+      "age_hours": 584.5,
+      "category": "research",
+      "severity": "info",
+      "score": 54,
+      "advisory_id": "VDE-2026-136",
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L1"
+      ],
+      "mitre_ics_tactics": [
+        "Initial Access",
+        "Execution",
+        "Privilege Escalation"
+      ],
+      "corroborated_by": []
+    },
+    {
+      "id": "244c2d77e064",
+      "title": "METTLER TOLEDO: Java4Shell in FreshX Suite",
+      "url": "https://certvde.com/en/advisories/VDE-2026-190/",
+      "source": "CERT@VDE",
+      "source_id": "cert-vde",
+      "feed_name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "[VDE-2026-190] FreshX Suite contains a vulnerable version of Java affected by Java4Shell (CVE-2026-114938). Customers are advised to apply a temporary patch unless the vulnerability is permanently resolved by upgrading to a fixed version of FreshX Suite.",
+      "published_iso": "2026-12-08T07:20:00Z",
+      "published_ct": "Dec 8, 2026 1:20 CST",
+      "published_ct_short": "Dec 8, 1:20 CST",
+      "published_date_ct": "2026-12-08",
+      "age_hours": 587.1,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 54,
+      "advisory_id": "VDE-2026-190",
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [],
+      "protocols": [],
+      "sectors": [
+        "Cross-Sector OT"
+      ],
+      "purdue_levels": [
+        "L3",
+        "L4/5"
+      ],
+      "mitre_ics_tactics": [],
+      "corroborated_by": []
+    }
+  ]
+}

@@ -204,6 +204,49 @@ KEY CAPABILITIES:
       repoUrl: "https://github.com/Mthompson6782/MT-Lab/blob/main/decks/standards-meet-steel.html",
       docsUrl: "OT-with-MT/index.html"
     }
+  },
+  {
+    id: "ot-daily-brief",
+    title: "OT Daily Brief",
+    subtitle: "Automated 24-Source Daily OT/ICS Cybersecurity Intelligence Aggregator",
+    featured: false,
+    bannerImage: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80",
+    posterGradient: "linear-gradient(135deg, #070b12 0%, #0c4a6e 50%, #0284c7 100%)",
+    category: "OT Threat Intelligence & Daily Briefings",
+    rows: ["Trending Originals", "IEC 62443 & Critical Infrastructure Defense", "Top 10 in Tech Today"],
+    top10Rank: 5,
+    rating: "OT-INTEL",
+    matchScore: 99,
+    year: "2027",
+    duration: "Daily 7:30 AM CT Auto-Brief",
+    quality: "24 Live Feeds / CSAF + KEV",
+    audio: "Purdue Map / ATT&CK ICS / Telemetry",
+    repoUrl: "https://github.com/Mthompson6782/MT-Lab/tree/main/ot-daily-brief",
+    liveUrl: "ot-daily-brief/",
+    docsUrl: "https://github.com/Mthompson6782/MT-Lab/blob/main/ot-daily-brief/README.md",
+    isDemo: false,
+    synopsis: "Zero-dependency daily OT/ICS intelligence platform pulling 24 live-verified sources (CISA ICS CSAF, CISA KEV, CERT@VDE, Siemens ProductCERT, Industrial Cyber, SecurityWeek ICS/OT, Claroty Team82, Kaspersky ICS CERT, Waterfall, and threat labs) into an animated briefing dashboard refreshed every morning at 7:30 AM CT.",
+    longDescription: `OT Daily Brief turns scattered ICS advisories, KEV updates, and threat lab reporting into a single morning operational briefing inside MT-Lab.
+
+Key Architecture & Capabilities:
+• 24 Live-Verified Sources: Combines official CSAF advisories (CISA ICS, Siemens ProductCERT), CERT@VDE, CISA KEV cross-referencing, dedicated OT press, vendor threat research labs, and critical infrastructure news.
+• Animated Visual Intelligence: Features an animated radial Threat Condition Gauge, interactive Purdue Model (L4/5 through L0) conduit flow topology, 7-day signal velocity spline chart, clickable sector exposure bars, and a Protocols / MITRE ATT&CK for ICS matrix.
+• Zero-Dependency Automation: Built strictly on Python standard library, running automatically every morning at 7:30 AM CT via GitHub Actions with dated Central Time JSON archives and Markdown exports.
+• Deep Triage Workflow: Instant search, category/severity/vendor filtering, sortable ICS Advisory & KEV watchlist table, and a slide-over story inspector drawer linking CVEs directly to NVD.`,
+    tags: [
+      "OT Threat Intel",
+      "CISA ICS CSAF",
+      "CISA KEV",
+      "CERT@VDE",
+      "Siemens ProductCERT",
+      "Purdue Model (L0-L5)",
+      "MITRE ATT&CK ICS",
+      "GitHub Actions",
+      "Python",
+      "Animated SVG"
+    ],
+    stats: { stars: 1, forks: 0, status: "Daily Automated Brief" },
+    icon: "shield-alert"
   }
 ];
 
