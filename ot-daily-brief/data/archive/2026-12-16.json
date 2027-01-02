@@ -3,25 +3,25 @@
   "is_rolling_latest": false,
   "is_daily_brief": false,
   "brief_date_ct": "2026-12-16",
-  "generated_at_iso": "2027-01-01T22:15:45Z",
-  "generated_at_ct": "Jan 1, 2027 4:15 PM CST",
+  "generated_at_iso": "2027-01-02T18:38:59Z",
+  "generated_at_ct": "Jan 2, 2027 12:38 PM CST",
   "threat_level": "GUARDED",
   "threat_index": 16,
   "threat_delta": null,
   "threat_drivers": [],
-  "headline": "Dec 16, 2026: 1 story and 4 advisories.",
+  "headline": "Dec 16, 2026: 2 stories and 4 advisories.",
   "summary": "NTPilot: An Agent-Driven Lab for Windows Driver Analysis",
   "takeaways": [
     "NTPilot: An Agent-Driven Lab for Windows Driver Analysis — "
   ],
   "stats": {
-    "total_signals": 5,
-    "story_count": 1,
+    "total_signals": 6,
+    "story_count": 2,
     "advisories_count": 4,
     "kev_count": 3,
     "critical_count": 3,
-    "high_count": 0,
-    "sources_online": 26,
+    "high_count": 1,
+    "sources_online": 31,
     "sources_total": 31,
     "unique_cves": 6
   },
@@ -61,18 +61,18 @@
     {
       "date": "2026-12-07",
       "label": "Dec 7",
-      "stories": 2,
+      "stories": 1,
       "advisories": 4,
-      "total": 6,
+      "total": 5,
       "critical_high": 2
     },
     {
       "date": "2026-12-08",
       "label": "Dec 8",
-      "stories": 2,
+      "stories": 3,
       "advisories": 23,
-      "total": 25,
-      "critical_high": 16
+      "total": 26,
+      "critical_high": 19
     },
     {
       "date": "2026-12-09",
@@ -80,15 +80,15 @@
       "stories": 2,
       "advisories": 10,
       "total": 12,
-      "critical_high": 2
+      "critical_high": 3
     },
     {
       "date": "2026-12-10",
       "label": "Dec 10",
       "stories": 3,
-      "advisories": 17,
-      "total": 20,
-      "critical_high": 8
+      "advisories": 18,
+      "total": 21,
+      "critical_high": 9
     },
     {
       "date": "2026-12-11",
@@ -120,23 +120,23 @@
       "stories": 0,
       "advisories": 2,
       "total": 2,
-      "critical_high": 1
+      "critical_high": 2
     },
     {
       "date": "2026-12-15",
       "label": "Dec 15",
-      "stories": 2,
-      "advisories": 32,
-      "total": 34,
-      "critical_high": 28
+      "stories": 3,
+      "advisories": 29,
+      "total": 32,
+      "critical_high": 26
     },
     {
       "date": "2026-12-16",
       "label": "Dec 16",
-      "stories": 1,
+      "stories": 2,
       "advisories": 4,
-      "total": 5,
-      "critical_high": 3
+      "total": 6,
+      "critical_high": 4
     }
   ],
   "source_health": [
@@ -150,7 +150,7 @@
       "status": "ok",
       "raw_count": 30,
       "ot_count": 0,
-      "latency_ms": 85,
+      "latency_ms": 51,
       "error": "",
       "newest_item_iso": "2026-03-12T13:38:00Z",
       "newest_item_ct": "Mar 12, 2026",
@@ -167,27 +167,10 @@
       "status": "ok",
       "raw_count": 25,
       "ot_count": 14,
-      "latency_ms": 167,
+      "latency_ms": 163,
       "error": "",
       "newest_item_iso": "2026-12-24T10:14:00Z",
       "newest_item_ct": "Dec 24, 2026",
-      "stale": false,
-      "required": false
-    },
-    {
-      "id": "siemens-productcert",
-      "name": "Siemens ProductCERT",
-      "pillar": "Advisories & KEVs",
-      "tier": 1,
-      "kind": "advisory",
-      "homepage": "https://cert-portal.siemens.com/",
-      "status": "ok",
-      "raw_count": 18,
-      "ot_count": 18,
-      "latency_ms": 403,
-      "error": "",
-      "newest_item_iso": "2027-01-01T00:00:00Z",
-      "newest_item_ct": "Dec 31, 2026",
       "stale": false,
       "required": false
     },
@@ -201,10 +184,27 @@
       "status": "ok",
       "raw_count": 20,
       "ot_count": 20,
-      "latency_ms": 358,
+      "latency_ms": 475,
       "error": "",
       "newest_item_iso": "2026-12-30T18:00:00Z",
       "newest_item_ct": "Dec 30, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "siemens-productcert",
+      "name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://cert-portal.siemens.com/",
+      "status": "ok",
+      "raw_count": 18,
+      "ot_count": 18,
+      "latency_ms": 677,
+      "error": "",
+      "newest_item_iso": "2027-01-01T00:00:00Z",
+      "newest_item_ct": "Dec 31, 2026",
       "stale": false,
       "required": false
     },
@@ -218,27 +218,10 @@
       "status": "ok",
       "raw_count": 30,
       "ot_count": 3,
-      "latency_ms": 540,
+      "latency_ms": 753,
       "error": "",
       "newest_item_iso": "2026-12-21T21:31:42Z",
       "newest_item_ct": "Dec 21, 2026",
-      "stale": false,
-      "required": false
-    },
-    {
-      "id": "waterfall-security",
-      "name": "Waterfall Security",
-      "pillar": "Threat Research Labs",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://waterfall-security.com/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 8,
-      "latency_ms": 135,
-      "error": "",
-      "newest_item_iso": "2026-12-24T09:12:22Z",
-      "newest_item_ct": "Dec 24, 2026",
       "stale": false,
       "required": false
     },
@@ -252,10 +235,27 @@
       "status": "ok",
       "raw_count": 6,
       "ot_count": 6,
-      "latency_ms": 794,
+      "latency_ms": 834,
       "error": "",
       "newest_item_iso": "2026-12-17T22:00:00Z",
       "newest_item_ct": "Dec 17, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "securityweek-ics",
+      "name": "SecurityWeek ICS/OT",
+      "pillar": "Dedicated OT Press",
+      "tier": 1,
+      "kind": "story",
+      "homepage": "https://www.securityweek.com/category/ics-ot/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 10,
+      "latency_ms": 188,
+      "error": "",
+      "newest_item_iso": "2026-12-29T08:22:46Z",
+      "newest_item_ct": "Dec 29, 2026",
       "stale": false,
       "required": false
     },
@@ -269,7 +269,7 @@
       "status": "ok",
       "raw_count": 10,
       "ot_count": 3,
-      "latency_ms": 433,
+      "latency_ms": 531,
       "error": "",
       "newest_item_iso": "2026-12-16T04:20:11Z",
       "newest_item_ct": "Dec 15, 2026",
@@ -277,21 +277,21 @@
       "required": false
     },
     {
-      "id": "fortinet-psirt",
-      "name": "Fortinet PSIRT",
+      "id": "cisa-ics-rss",
+      "name": "CISA ICS Advisories",
       "pillar": "Advisories & KEVs",
       "tier": 1,
       "kind": "advisory",
-      "homepage": "https://www.fortiguard.com/psirt",
+      "homepage": "https://www.cisa.gov/news-events/ics-advisories",
       "status": "ok",
-      "raw_count": 30,
-      "ot_count": 4,
-      "latency_ms": 1204,
+      "raw_count": 69,
+      "ot_count": 69,
+      "latency_ms": 1368,
       "error": "",
-      "newest_item_iso": "2026-12-14T07:00:00Z",
-      "newest_item_ct": "Dec 14, 2026",
+      "newest_item_iso": "2026-12-23T18:18:00Z",
+      "newest_item_ct": "Dec 23, 2026",
       "stale": false,
-      "required": false
+      "required": true
     },
     {
       "id": "palo-alto-unit42",
@@ -302,8 +302,8 @@
       "homepage": "https://unit42.paloaltonetworks.com/",
       "status": "ok",
       "raw_count": 15,
-      "ot_count": 1,
-      "latency_ms": 115,
+      "ot_count": 0,
+      "latency_ms": 48,
       "error": "",
       "newest_item_iso": "2026-12-31T15:00:31Z",
       "newest_item_ct": "Dec 31, 2026",
@@ -319,8 +319,8 @@
       "homepage": "https://blog.talosintelligence.com/",
       "status": "ok",
       "raw_count": 15,
-      "ot_count": 1,
-      "latency_ms": 128,
+      "ot_count": 0,
+      "latency_ms": 111,
       "error": "",
       "newest_item_iso": "2026-12-17T19:00:00Z",
       "newest_item_ct": "Dec 17, 2026",
@@ -328,21 +328,21 @@
       "required": false
     },
     {
-      "id": "cisa-ics-rss",
-      "name": "CISA ICS Advisories",
+      "id": "kaspersky-ics-cert",
+      "name": "Kaspersky ICS CERT",
       "pillar": "Advisories & KEVs",
       "tier": 1,
       "kind": "advisory",
-      "homepage": "https://www.cisa.gov/news-events/ics-advisories",
+      "homepage": "https://ics-cert.kaspersky.com/",
       "status": "ok",
-      "raw_count": 70,
-      "ot_count": 70,
-      "latency_ms": 1458,
+      "raw_count": 30,
+      "ot_count": 4,
+      "latency_ms": 1444,
       "error": "",
-      "newest_item_iso": "2026-12-23T18:18:00Z",
-      "newest_item_ct": "Dec 23, 2026",
+      "newest_item_iso": "2026-12-28T09:38:05Z",
+      "newest_item_ct": "Dec 28, 2026",
       "stale": false,
-      "required": true
+      "required": false
     },
     {
       "id": "the-record",
@@ -354,7 +354,7 @@
       "status": "ok",
       "raw_count": 5,
       "ot_count": 0,
-      "latency_ms": 125,
+      "latency_ms": 55,
       "error": "",
       "newest_item_iso": "2026-12-31T14:37:00Z",
       "newest_item_ct": "Dec 31, 2026",
@@ -370,8 +370,8 @@
       "homepage": "https://www.helpnetsecurity.com/",
       "status": "ok",
       "raw_count": 10,
-      "ot_count": 2,
-      "latency_ms": 32,
+      "ot_count": 1,
+      "latency_ms": 88,
       "error": "",
       "newest_item_iso": "2026-12-31T06:00:49Z",
       "newest_item_ct": "Dec 31, 2026",
@@ -379,20 +379,20 @@
       "required": false
     },
     {
-      "id": "cert-vde",
-      "name": "CERT@VDE",
-      "pillar": "Advisories & KEVs",
+      "id": "waterfall-security",
+      "name": "Waterfall Security",
+      "pillar": "Threat Research Labs",
       "tier": 1,
-      "kind": "advisory",
-      "homepage": "https://certvde.com/en/advisories/",
+      "kind": "story",
+      "homepage": "https://waterfall-security.com/",
       "status": "ok",
-      "raw_count": 30,
-      "ot_count": 30,
-      "latency_ms": 1521,
+      "raw_count": 10,
+      "ot_count": 8,
+      "latency_ms": 879,
       "error": "",
-      "newest_item_iso": "2026-12-10T11:00:00Z",
-      "newest_item_ct": "Dec 10, 2026",
-      "stale": true,
+      "newest_item_iso": "2026-12-24T09:12:22Z",
+      "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
       "required": false
     },
     {
@@ -404,11 +404,28 @@
       "homepage": "https://www.cybersecuritydive.com/",
       "status": "ok",
       "raw_count": 10,
-      "ot_count": 3,
-      "latency_ms": 100,
+      "ot_count": 2,
+      "latency_ms": 76,
       "error": "",
       "newest_item_iso": "2026-12-31T13:27:00Z",
       "newest_item_ct": "Dec 31, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "fortinet-psirt",
+      "name": "Fortinet PSIRT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://www.fortiguard.com/psirt",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 4,
+      "latency_ms": 1689,
+      "error": "",
+      "newest_item_iso": "2026-12-14T07:00:00Z",
+      "newest_item_ct": "Dec 14, 2026",
       "stale": false,
       "required": false
     },
@@ -422,7 +439,7 @@
       "status": "ok",
       "raw_count": 10,
       "ot_count": 2,
-      "latency_ms": 33,
+      "latency_ms": 60,
       "error": "",
       "newest_item_iso": "2026-12-31T18:34:16Z",
       "newest_item_ct": "Dec 31, 2026",
@@ -438,8 +455,8 @@
       "homepage": "https://www.infosecurity-magazine.com/",
       "status": "ok",
       "raw_count": 30,
-      "ot_count": 1,
-      "latency_ms": 168,
+      "ot_count": 2,
+      "latency_ms": 199,
       "error": "",
       "newest_item_iso": "2026-12-24T11:15:00Z",
       "newest_item_ct": "Dec 24, 2026",
@@ -447,36 +464,19 @@
       "required": false
     },
     {
-      "id": "sans-isc",
-      "name": "SANS Internet Storm Center",
-      "pillar": "Standards & Practitioners",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://isc.sans.edu/",
-      "status": "ok",
-      "raw_count": 10,
-      "ot_count": 0,
-      "latency_ms": 246,
-      "error": "",
-      "newest_item_iso": "2027-01-01T13:20:57Z",
-      "newest_item_ct": "Jan 1, 2027",
-      "stale": false,
-      "required": false
-    },
-    {
-      "id": "the-hacker-news",
-      "name": "The Hacker News",
+      "id": "dark-reading",
+      "name": "Dark Reading",
       "pillar": "Critical Infra News",
       "tier": 2,
       "kind": "story",
-      "homepage": "https://thehackernews.com/",
+      "homepage": "https://www.darkreading.com/",
       "status": "ok",
       "raw_count": 30,
-      "ot_count": 3,
-      "latency_ms": 309,
+      "ot_count": 2,
+      "latency_ms": 121,
       "error": "",
-      "newest_item_iso": "2027-01-01T11:30:00Z",
-      "newest_item_ct": "Jan 1, 2027",
+      "newest_item_iso": "2027-02-09T16:00:00Z",
+      "newest_item_ct": "Feb 9, 2027",
       "stale": false,
       "required": false
     },
@@ -490,7 +490,7 @@
       "status": "ok",
       "raw_count": 30,
       "ot_count": 0,
-      "latency_ms": 138,
+      "latency_ms": 64,
       "error": "",
       "newest_item_iso": "2026-12-09T12:00:00Z",
       "newest_item_ct": "Dec 9, 2026",
@@ -507,10 +507,61 @@
       "status": "ok",
       "raw_count": 10,
       "ot_count": 0,
-      "latency_ms": 93,
+      "latency_ms": 73,
       "error": "",
       "newest_item_iso": "2026-12-24T14:52:44Z",
       "newest_item_ct": "Dec 24, 2026",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "the-hacker-news",
+      "name": "The Hacker News",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://thehackernews.com/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 2,
+      "latency_ms": 145,
+      "error": "",
+      "newest_item_iso": "2027-01-02T17:10:18Z",
+      "newest_item_ct": "Jan 2, 2027",
+      "stale": false,
+      "required": false
+    },
+    {
+      "id": "cert-vde",
+      "name": "CERT@VDE",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "kind": "advisory",
+      "homepage": "https://certvde.com/en/advisories/",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 30,
+      "latency_ms": 1928,
+      "error": "",
+      "newest_item_iso": "2026-12-10T11:00:00Z",
+      "newest_item_ct": "Dec 10, 2026",
+      "stale": true,
+      "required": false
+    },
+    {
+      "id": "sans-isc",
+      "name": "SANS Internet Storm Center",
+      "pillar": "Standards & Practitioners",
+      "tier": 2,
+      "kind": "story",
+      "homepage": "https://isc.sans.edu/",
+      "status": "ok",
+      "raw_count": 10,
+      "ot_count": 0,
+      "latency_ms": 203,
+      "error": "",
+      "newest_item_iso": "2027-01-01T13:20:57Z",
+      "newest_item_ct": "Jan 1, 2027",
       "stale": false,
       "required": false
     },
@@ -523,28 +574,11 @@
       "homepage": "https://industrialcyber.co/",
       "status": "ok",
       "raw_count": 9,
-      "ot_count": 8,
-      "latency_ms": 1699,
+      "ot_count": 9,
+      "latency_ms": 1508,
       "error": "",
-      "newest_item_iso": "2026-12-21T08:17:02Z",
-      "newest_item_ct": "Dec 21, 2026",
-      "stale": false,
-      "required": false
-    },
-    {
-      "id": "dark-reading",
-      "name": "Dark Reading",
-      "pillar": "Critical Infra News",
-      "tier": 2,
-      "kind": "story",
-      "homepage": "https://www.darkreading.com/",
-      "status": "ok",
-      "raw_count": 30,
-      "ot_count": 2,
-      "latency_ms": 737,
-      "error": "",
-      "newest_item_iso": "2027-02-09T16:00:00Z",
-      "newest_item_ct": "Feb 9, 2027",
+      "newest_item_iso": "2027-01-02T08:12:59Z",
+      "newest_item_ct": "Jan 2, 2027",
       "stale": false,
       "required": false
     },
@@ -558,28 +592,11 @@
       "status": "ok",
       "raw_count": 20,
       "ot_count": 0,
-      "latency_ms": 1592,
+      "latency_ms": 1576,
       "error": "",
       "newest_item_iso": "2026-12-10T10:00:00Z",
       "newest_item_ct": "Dec 10, 2026",
       "stale": true,
-      "required": false
-    },
-    {
-      "id": "securityweek-ics",
-      "name": "SecurityWeek ICS/OT",
-      "pillar": "Dedicated OT Press",
-      "tier": 1,
-      "kind": "story",
-      "homepage": "https://www.securityweek.com/category/ics-ot/",
-      "status": "error",
-      "raw_count": 0,
-      "ot_count": 0,
-      "latency_ms": 3290,
-      "error": "HTTP Error 403: Forbidden",
-      "newest_item_iso": "",
-      "newest_item_ct": "",
-      "stale": false,
       "required": false
     },
     {
@@ -592,27 +609,10 @@
       "status": "ok",
       "raw_count": 10,
       "ot_count": 1,
-      "latency_ms": 3220,
+      "latency_ms": 1163,
       "error": "",
       "newest_item_iso": "2026-12-31T20:00:00Z",
       "newest_item_ct": "Dec 31, 2026",
-      "stale": false,
-      "required": false
-    },
-    {
-      "id": "kaspersky-ics-cert",
-      "name": "Kaspersky ICS CERT",
-      "pillar": "Advisories & KEVs",
-      "tier": 1,
-      "kind": "advisory",
-      "homepage": "https://ics-cert.kaspersky.com/",
-      "status": "error",
-      "raw_count": 0,
-      "ot_count": 0,
-      "latency_ms": 27026,
-      "error": "",
-      "newest_item_iso": "",
-      "newest_item_ct": "",
       "stale": false,
       "required": false
     },
@@ -623,13 +623,13 @@
       "tier": 1,
       "kind": "story",
       "homepage": "https://www.dragos.com/blog/",
-      "status": "error",
-      "raw_count": 0,
-      "ot_count": 0,
-      "latency_ms": 25001,
-      "error": "HTTP Error 503: Service Unavailable",
-      "newest_item_iso": "",
-      "newest_item_ct": "",
+      "status": "ok",
+      "raw_count": 6,
+      "ot_count": 3,
+      "latency_ms": 228,
+      "error": "",
+      "newest_item_iso": "2027-01-01T01:22:09Z",
+      "newest_item_ct": "Dec 31, 2026",
       "stale": false,
       "required": false
     },
@@ -640,13 +640,13 @@
       "tier": 1,
       "kind": "story",
       "homepage": "https://news.google.com/",
-      "status": "error",
-      "raw_count": 0,
-      "ot_count": 0,
-      "latency_ms": 29151,
-      "error": "HTTP Error 503: Service Unavailable",
-      "newest_item_iso": "",
-      "newest_item_ct": "",
+      "status": "ok",
+      "raw_count": 8,
+      "ot_count": 2,
+      "latency_ms": 262,
+      "error": "",
+      "newest_item_iso": "2026-12-31T08:35:00Z",
+      "newest_item_ct": "Dec 31, 2026",
       "stale": false,
       "required": false
     },
@@ -657,13 +657,13 @@
       "tier": 2,
       "kind": "story",
       "homepage": "https://www.bleepingcomputer.com/",
-      "status": "error",
-      "raw_count": 0,
-      "ot_count": 0,
-      "latency_ms": 30829,
-      "error": "HTTP Error 503: Service Unavailable",
-      "newest_item_iso": "",
-      "newest_item_ct": "",
+      "status": "ok",
+      "raw_count": 30,
+      "ot_count": 6,
+      "latency_ms": 380,
+      "error": "",
+      "newest_item_iso": "2027-01-02T15:11:21Z",
+      "newest_item_ct": "Jan 2, 2027",
       "stale": false,
       "required": false
     }
@@ -703,13 +703,67 @@
         "Cross-Sector OT"
       ],
       "purdue_levels": [
-        "L1",
-        "L2"
+        "Unknown"
       ],
       "mitre_ics_tactics": [],
       "corroborated_by": [],
       "ot_class": "core_ot",
-      "what_it_means": ""
+      "what_it_means": "",
+      "mitre_inferred": false,
+      "purdue_inferred": true
+    },
+    {
+      "id": "df6967c58c52",
+      "kind": "story",
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTF0SlhJTGNJOUFXVXlzRDhqREhEWEExRVhwUjZFQm1GbXQ4NjBsS1BJS19PczY4bDZKaEpSRUUwNWQtYUFnN2ZYNU40eDRLdkFQSjRqUEtLblo4cnNHbGhGNmZqQy1uMi0xTl9rQkU4OWZ6eTg3Z0dHdkRIeWlpT2RHcWRiQktZY1hVUndTWWZqSTNUOUtVSlFIVC1IeF9EcnRlQUdjWmUzXzlzd0xkeUFn0gG3AUFVX3lxTE9PeUlSbnMwR2FFRGl4TDlJcEVhSnVJZ0xIZ01Sb0JzLUx5OVBNTjU1SkVTMXJvXzdvMXN3a1d2V0xXRDVfWkc3MHQ5WHdwODVuUGhEMmtzLUszYUZOT1FqbHhvaFdBUmFXSndIcE1TbDUwMmQ1QncyTGRuR3NlR2doSTdWMUtodUxod1EwczdKOG4yc1dIaFlaek5hejB5cmVydHkwd191eFk5bXVQMzB3U0hRMXR1UQ?oc=5",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer-ot",
+      "feed_name": "BleepingComputer OT & Infra",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "summary": "Source: BleepingComputer. Open the original report for the full details.",
+      "read_minutes": 1,
+      "published_iso": "2026-12-16T08:00:00Z",
+      "published_ct": "Dec 16, 2026 2:00 AM CST",
+      "published_ct_short": "Dec 16, 2:00 AM CST",
+      "published_date_ct": "2026-12-16",
+      "published_date_label": "Dec 16, 2026",
+      "first_published_iso": "2026-12-16T08:00:00Z",
+      "first_published_ct": "Dec 16, 2026",
+      "updated_iso": "2026-12-16T08:00:00Z",
+      "updated_ct": "Dec 16, 2026",
+      "age_hours": 418.6,
+      "category": "incidents",
+      "severity": "high",
+      "score": 38,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Broadcom / VMware"
+      ],
+      "products": [],
+      "fixed_versions": [],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "purdue_inferred": false,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "boundary",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Check whether the named vendor, site type, or sector overlaps our operations and watch for related indicators.",
+      "first_seen_date_ct": "2027-01-02"
     }
   ],
   "advisories": [
@@ -726,13 +780,18 @@
       "summary": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network. Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
       "read_minutes": 2,
       "published_iso": "2026-12-17T00:00:00Z",
-      "published_ct": "Dec 16, 2026 6:00 CST",
-      "published_ct_short": "Dec 16, 6:00 CST",
+      "published_ct": "Dec 16, 2026 6:00 PM CST",
+      "published_ct_short": "Dec 16, 6:00 PM CST",
       "published_date_ct": "2026-12-16",
-      "age_hours": 378.7,
+      "published_date_label": "Dec 16, 2026",
+      "first_published_iso": "2026-12-17T00:00:00Z",
+      "first_published_ct": "Dec 16, 2026",
+      "updated_iso": "2026-12-17T00:00:00Z",
+      "updated_ct": "Dec 16, 2026",
+      "age_hours": 402.6,
       "category": "advisories",
       "severity": "critical",
-      "score": 100,
+      "score": 92,
       "advisory_id": "SSA-135195",
       "cves": [
         "CVE-2026-105519",
@@ -740,26 +799,41 @@
         "CVE-2026-145705"
       ],
       "cvss": 9.8,
+      "epss": 0.9984,
+      "epss_percentile": 0.9996,
       "is_kev": true,
       "kev_due": "",
       "kev_ransomware": "",
       "vendors": [
         "Siemens"
       ],
-      "protocols": [
-        "HTTP/HTTPS API"
+      "products": [
+        "COMOS Web",
+        "Siemens Unified Runtime Certification Manager",
+        "Siemens WinCC Webnavigator",
+        "Siemens WinCC Webnavigator >= V8.1",
+        "SIMATIC BRAUMAT",
+        "SIMATIC BRAUMAT >= V8.2 Update 5"
       ],
-      "sectors": [
-        "Cross-Sector OT"
+      "fixed_versions": [
+        "If sensitive application configuration data may have been exposed before the security update was installed, assess the system for potential compromise and rotate potentially disclosed secrets, such as ASP.NET machine keys and database credentials, as applicable. Installing...",
+        "If the security update cannot be installed immediately, consider temporarily disabling HTTP/2 and HTTP/3 in HTTP.sys. This may affect applications and services that depend on these protocols. Verify compatibility before applying the configuration changes and restart the...",
+        "If the security update cannot be installed immediately, restrict access to affected IIS web applications to trusted networks and hosts, for example by using a VPN, firewall rules, or IP allowlisting. These measures reduce exposure but do not eliminate the vulnerability."
       ],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
       "purdue_levels": [
-        "L1",
-        "L2"
+        "Unknown"
       ],
+      "purdue_inferred": true,
       "mitre_ics_tactics": [],
-      "corroborated_by": [],
+      "mitre_inferred": false,
       "ot_class": "core_ot",
-      "what_it_means": ""
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Confirm whether this product is in our estate and remediate or isolate it before the KEV due date.",
+      "first_seen_date_ct": "2026-12-16"
     },
     {
       "id": "8f05fbb99191",
@@ -785,7 +859,7 @@
       "cves": [
         "CVE-2026-151754"
       ],
-      "cvss": null,
+      "cvss": 9.8,
       "is_kev": true,
       "kev_due": "2026-12-20",
       "kev_ransomware": "Unknown",
@@ -801,56 +875,14 @@
         "L4/5"
       ],
       "mitre_ics_tactics": [
-        "Execution",
-        "Impair Process Control"
+        "Execution"
       ],
       "corroborated_by": [],
       "ot_class": "core_ot",
-      "what_it_means": ""
-    },
-    {
-      "id": "570dd64d3890",
-      "kind": "advisory",
-      "title": "SSA-579716: Insufficient Session Expiration Vulnerability in Mendix Runtime",
-      "url": "https://cert-portal.siemens.com/productcert/html/ssa-579716.html",
-      "source": "Siemens ProductCERT",
-      "source_id": "siemens-productcert",
-      "feed_name": "Siemens ProductCERT",
-      "pillar": "Advisories & KEVs",
-      "tier": 1,
-      "summary": "Affected versions of Mendix Runtime do not end existing sessions when a user account is set to inactive. The account state is checked at sign-in, but not on later requests made with a session that already exists. A user who is deactivated while signed in can keep using that session for as long as the client keeps it alive. This could allow an authenticated remote attacker to read and change...",
-      "read_minutes": 3,
-      "published_iso": "2026-12-17T00:00:00Z",
-      "published_ct": "Dec 16, 2026 6:00 CST",
-      "published_ct_short": "Dec 16, 6:00 CST",
-      "published_date_ct": "2026-12-16",
-      "age_hours": 378.7,
-      "category": "advisories",
-      "severity": "elevated",
-      "score": 70,
-      "advisory_id": "SSA-579716",
-      "cves": [
-        "CVE-2026-135278"
-      ],
-      "cvss": 5.4,
-      "is_kev": false,
-      "kev_due": "",
-      "kev_ransomware": "",
-      "vendors": [
-        "Siemens"
-      ],
-      "protocols": [],
-      "sectors": [
-        "Cross-Sector OT"
-      ],
-      "purdue_levels": [
-        "L1",
-        "L2"
-      ],
-      "mitre_ics_tactics": [],
-      "corroborated_by": [],
-      "ot_class": "core_ot",
-      "what_it_means": ""
+      "what_it_means": "",
+      "mitre_inferred": true,
+      "epss": 0.0726,
+      "epss_percentile": 0.947
     },
     {
       "id": "fb195ed5496a",
@@ -873,7 +905,7 @@
       "first_published_ct": "Dec 16, 2026",
       "updated_iso": "2026-12-16T16:00:53Z",
       "updated_ct": "Dec 16, 2026",
-      "age_hours": 390.2,
+      "age_hours": 410.6,
       "category": "advisories",
       "severity": "critical",
       "score": 50,
@@ -882,8 +914,8 @@
         "CVE-2026-131524"
       ],
       "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.1547,
+      "epss_percentile": 0.9701,
       "is_kev": true,
       "kev_due": "",
       "kev_ransomware": "",
@@ -909,6 +941,72 @@
       "undated": false,
       "what_it_means": "Treat this as an actively exploited boundary or remote-access risk and verify exposure on IT/OT paths.",
       "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "570dd64d3890",
+      "kind": "advisory",
+      "title": "SSA-579716: Insufficient Session Expiration Vulnerability in Mendix Runtime",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-579716.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Affected versions of Mendix Runtime do not end existing sessions when a user account is set to inactive. The account state is checked at sign-in, but not on later requests made with a session that already exists. A user who is deactivated while signed in can keep using that session for as long as the client keeps it alive. This could allow an authenticated remote attacker to read and change...",
+      "read_minutes": 3,
+      "published_iso": "2026-12-17T00:00:00Z",
+      "published_ct": "Dec 16, 2026 6:00 PM CST",
+      "published_ct_short": "Dec 16, 6:00 PM CST",
+      "published_date_ct": "2026-12-16",
+      "published_date_label": "Nov 26, 2026",
+      "first_published_iso": "2026-11-27T00:00:00Z",
+      "first_published_ct": "Nov 26, 2026",
+      "updated_iso": "2026-12-17T00:00:00Z",
+      "updated_ct": "Dec 16, 2026",
+      "age_hours": 402.6,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 44,
+      "advisory_id": "SSA-579716",
+      "cves": [
+        "CVE-2026-135278"
+      ],
+      "cvss": 5.4,
+      "epss": 0.0052,
+      "epss_percentile": 0.4528,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "Mendix Runtime V10",
+        "Mendix Runtime V10 < V10.24.30",
+        "Mendix Runtime V11",
+        "Mendix Runtime V11 < V11.17.0",
+        "Mendix Runtime V11.12",
+        "Mendix Runtime V11.12 < V11.12.9"
+      ],
+      "fixed_versions": [
+        "Currently no fix is available",
+        "Update to V10.24.30 or later version",
+        "Update to V11.12.9 or later version"
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2026-12-16"
     }
   ],
   "top_stories": [
@@ -946,13 +1044,67 @@
         "Cross-Sector OT"
       ],
       "purdue_levels": [
-        "L1",
-        "L2"
+        "Unknown"
       ],
       "mitre_ics_tactics": [],
       "corroborated_by": [],
       "ot_class": "core_ot",
-      "what_it_means": ""
+      "what_it_means": "",
+      "mitre_inferred": false,
+      "purdue_inferred": true
+    },
+    {
+      "id": "df6967c58c52",
+      "kind": "story",
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTF0SlhJTGNJOUFXVXlzRDhqREhEWEExRVhwUjZFQm1GbXQ4NjBsS1BJS19PczY4bDZKaEpSRUUwNWQtYUFnN2ZYNU40eDRLdkFQSjRqUEtLblo4cnNHbGhGNmZqQy1uMi0xTl9rQkU4OWZ6eTg3Z0dHdkRIeWlpT2RHcWRiQktZY1hVUndTWWZqSTNUOUtVSlFIVC1IeF9EcnRlQUdjWmUzXzlzd0xkeUFn0gG3AUFVX3lxTE9PeUlSbnMwR2FFRGl4TDlJcEVhSnVJZ0xIZ01Sb0JzLUx5OVBNTjU1SkVTMXJvXzdvMXN3a1d2V0xXRDVfWkc3MHQ5WHdwODVuUGhEMmtzLUszYUZOT1FqbHhvaFdBUmFXSndIcE1TbDUwMmQ1QncyTGRuR3NlR2doSTdWMUtodUxod1EwczdKOG4yc1dIaFlaek5hejB5cmVydHkwd191eFk5bXVQMzB3U0hRMXR1UQ?oc=5",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer-ot",
+      "feed_name": "BleepingComputer OT & Infra",
+      "pillar": "Critical Infra News",
+      "tier": 2,
+      "summary": "Source: BleepingComputer. Open the original report for the full details.",
+      "read_minutes": 1,
+      "published_iso": "2026-12-16T08:00:00Z",
+      "published_ct": "Dec 16, 2026 2:00 AM CST",
+      "published_ct_short": "Dec 16, 2:00 AM CST",
+      "published_date_ct": "2026-12-16",
+      "published_date_label": "Dec 16, 2026",
+      "first_published_iso": "2026-12-16T08:00:00Z",
+      "first_published_ct": "Dec 16, 2026",
+      "updated_iso": "2026-12-16T08:00:00Z",
+      "updated_ct": "Dec 16, 2026",
+      "age_hours": 418.6,
+      "category": "incidents",
+      "severity": "high",
+      "score": 38,
+      "advisory_id": "",
+      "cves": [],
+      "cvss": null,
+      "epss": null,
+      "epss_percentile": null,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Broadcom / VMware"
+      ],
+      "products": [],
+      "fixed_versions": [],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "L4/5"
+      ],
+      "purdue_inferred": false,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "boundary",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Check whether the named vendor, site type, or sector overlaps our operations and watch for related indicators.",
+      "first_seen_date_ct": "2027-01-02"
     }
   ],
   "priority_advisories": [
@@ -969,13 +1121,18 @@
       "summary": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network. Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
       "read_minutes": 2,
       "published_iso": "2026-12-17T00:00:00Z",
-      "published_ct": "Dec 16, 2026 6:00 CST",
-      "published_ct_short": "Dec 16, 6:00 CST",
+      "published_ct": "Dec 16, 2026 6:00 PM CST",
+      "published_ct_short": "Dec 16, 6:00 PM CST",
       "published_date_ct": "2026-12-16",
-      "age_hours": 378.7,
+      "published_date_label": "Dec 16, 2026",
+      "first_published_iso": "2026-12-17T00:00:00Z",
+      "first_published_ct": "Dec 16, 2026",
+      "updated_iso": "2026-12-17T00:00:00Z",
+      "updated_ct": "Dec 16, 2026",
+      "age_hours": 402.6,
       "category": "advisories",
       "severity": "critical",
-      "score": 100,
+      "score": 92,
       "advisory_id": "SSA-135195",
       "cves": [
         "CVE-2026-105519",
@@ -983,26 +1140,41 @@
         "CVE-2026-145705"
       ],
       "cvss": 9.8,
+      "epss": 0.9984,
+      "epss_percentile": 0.9996,
       "is_kev": true,
       "kev_due": "",
       "kev_ransomware": "",
       "vendors": [
         "Siemens"
       ],
-      "protocols": [
-        "HTTP/HTTPS API"
+      "products": [
+        "COMOS Web",
+        "Siemens Unified Runtime Certification Manager",
+        "Siemens WinCC Webnavigator",
+        "Siemens WinCC Webnavigator >= V8.1",
+        "SIMATIC BRAUMAT",
+        "SIMATIC BRAUMAT >= V8.2 Update 5"
       ],
-      "sectors": [
-        "Cross-Sector OT"
+      "fixed_versions": [
+        "If sensitive application configuration data may have been exposed before the security update was installed, assess the system for potential compromise and rotate potentially disclosed secrets, such as ASP.NET machine keys and database credentials, as applicable. Installing...",
+        "If the security update cannot be installed immediately, consider temporarily disabling HTTP/2 and HTTP/3 in HTTP.sys. This may affect applications and services that depend on these protocols. Verify compatibility before applying the configuration changes and restart the...",
+        "If the security update cannot be installed immediately, restrict access to affected IIS web applications to trusted networks and hosts, for example by using a VPN, firewall rules, or IP allowlisting. These measures reduce exposure but do not eliminate the vulnerability."
       ],
+      "advisory_status": "new",
+      "protocols": [],
+      "sectors": [],
       "purdue_levels": [
-        "L1",
-        "L2"
+        "Unknown"
       ],
+      "purdue_inferred": true,
       "mitre_ics_tactics": [],
-      "corroborated_by": [],
+      "mitre_inferred": false,
       "ot_class": "core_ot",
-      "what_it_means": ""
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Confirm whether this product is in our estate and remediate or isolate it before the KEV due date.",
+      "first_seen_date_ct": "2026-12-16"
     },
     {
       "id": "8f05fbb99191",
@@ -1028,7 +1200,7 @@
       "cves": [
         "CVE-2026-151754"
       ],
-      "cvss": null,
+      "cvss": 9.8,
       "is_kev": true,
       "kev_due": "2026-12-20",
       "kev_ransomware": "Unknown",
@@ -1044,56 +1216,14 @@
         "L4/5"
       ],
       "mitre_ics_tactics": [
-        "Execution",
-        "Impair Process Control"
+        "Execution"
       ],
       "corroborated_by": [],
       "ot_class": "core_ot",
-      "what_it_means": ""
-    },
-    {
-      "id": "570dd64d3890",
-      "kind": "advisory",
-      "title": "SSA-579716: Insufficient Session Expiration Vulnerability in Mendix Runtime",
-      "url": "https://cert-portal.siemens.com/productcert/html/ssa-579716.html",
-      "source": "Siemens ProductCERT",
-      "source_id": "siemens-productcert",
-      "feed_name": "Siemens ProductCERT",
-      "pillar": "Advisories & KEVs",
-      "tier": 1,
-      "summary": "Affected versions of Mendix Runtime do not end existing sessions when a user account is set to inactive. The account state is checked at sign-in, but not on later requests made with a session that already exists. A user who is deactivated while signed in can keep using that session for as long as the client keeps it alive. This could allow an authenticated remote attacker to read and change...",
-      "read_minutes": 3,
-      "published_iso": "2026-12-17T00:00:00Z",
-      "published_ct": "Dec 16, 2026 6:00 CST",
-      "published_ct_short": "Dec 16, 6:00 CST",
-      "published_date_ct": "2026-12-16",
-      "age_hours": 378.7,
-      "category": "advisories",
-      "severity": "elevated",
-      "score": 70,
-      "advisory_id": "SSA-579716",
-      "cves": [
-        "CVE-2026-135278"
-      ],
-      "cvss": 5.4,
-      "is_kev": false,
-      "kev_due": "",
-      "kev_ransomware": "",
-      "vendors": [
-        "Siemens"
-      ],
-      "protocols": [],
-      "sectors": [
-        "Cross-Sector OT"
-      ],
-      "purdue_levels": [
-        "L1",
-        "L2"
-      ],
-      "mitre_ics_tactics": [],
-      "corroborated_by": [],
-      "ot_class": "core_ot",
-      "what_it_means": ""
+      "what_it_means": "",
+      "mitre_inferred": true,
+      "epss": 0.0726,
+      "epss_percentile": 0.947
     },
     {
       "id": "fb195ed5496a",
@@ -1116,7 +1246,7 @@
       "first_published_ct": "Dec 16, 2026",
       "updated_iso": "2026-12-16T16:00:53Z",
       "updated_ct": "Dec 16, 2026",
-      "age_hours": 390.2,
+      "age_hours": 410.6,
       "category": "advisories",
       "severity": "critical",
       "score": 50,
@@ -1125,8 +1255,8 @@
         "CVE-2026-131524"
       ],
       "cvss": 10.0,
-      "epss": null,
-      "epss_percentile": null,
+      "epss": 0.1547,
+      "epss_percentile": 0.9701,
       "is_kev": true,
       "kev_due": "",
       "kev_ransomware": "",
@@ -1152,15 +1282,81 @@
       "undated": false,
       "what_it_means": "Treat this as an actively exploited boundary or remote-access risk and verify exposure on IT/OT paths.",
       "first_seen_date_ct": "2027-01-01"
+    },
+    {
+      "id": "570dd64d3890",
+      "kind": "advisory",
+      "title": "SSA-579716: Insufficient Session Expiration Vulnerability in Mendix Runtime",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-579716.html",
+      "source": "Siemens ProductCERT",
+      "source_id": "siemens-productcert",
+      "feed_name": "Siemens ProductCERT",
+      "pillar": "Advisories & KEVs",
+      "tier": 1,
+      "summary": "Affected versions of Mendix Runtime do not end existing sessions when a user account is set to inactive. The account state is checked at sign-in, but not on later requests made with a session that already exists. A user who is deactivated while signed in can keep using that session for as long as the client keeps it alive. This could allow an authenticated remote attacker to read and change...",
+      "read_minutes": 3,
+      "published_iso": "2026-12-17T00:00:00Z",
+      "published_ct": "Dec 16, 2026 6:00 PM CST",
+      "published_ct_short": "Dec 16, 6:00 PM CST",
+      "published_date_ct": "2026-12-16",
+      "published_date_label": "Nov 26, 2026",
+      "first_published_iso": "2026-11-27T00:00:00Z",
+      "first_published_ct": "Nov 26, 2026",
+      "updated_iso": "2026-12-17T00:00:00Z",
+      "updated_ct": "Dec 16, 2026",
+      "age_hours": 402.6,
+      "category": "advisories",
+      "severity": "elevated",
+      "score": 44,
+      "advisory_id": "SSA-579716",
+      "cves": [
+        "CVE-2026-135278"
+      ],
+      "cvss": 5.4,
+      "epss": 0.0052,
+      "epss_percentile": 0.4528,
+      "is_kev": false,
+      "kev_due": "",
+      "kev_ransomware": "",
+      "vendors": [
+        "Siemens"
+      ],
+      "products": [
+        "Mendix Runtime V10",
+        "Mendix Runtime V10 < V10.24.30",
+        "Mendix Runtime V11",
+        "Mendix Runtime V11 < V11.17.0",
+        "Mendix Runtime V11.12",
+        "Mendix Runtime V11.12 < V11.12.9"
+      ],
+      "fixed_versions": [
+        "Currently no fix is available",
+        "Update to V10.24.30 or later version",
+        "Update to V11.12.9 or later version"
+      ],
+      "advisory_status": "updated",
+      "protocols": [],
+      "sectors": [],
+      "purdue_levels": [
+        "Unknown"
+      ],
+      "purdue_inferred": true,
+      "mitre_ics_tactics": [],
+      "mitre_inferred": false,
+      "ot_class": "core_ot",
+      "corroborated_by": [],
+      "undated": false,
+      "what_it_means": "Match the advisory against the asset inventory and note any unpatched or internet-reachable instances.",
+      "first_seen_date_ct": "2026-12-16"
     }
   ],
   "it_items": [],
   "purdue_counts": [
     {
       "level": "L4/5",
-      "count": 1,
+      "count": 2,
       "critical": 1,
-      "high": 0
+      "high": 1
     },
     {
       "level": "L3.5",
@@ -1176,14 +1372,14 @@
     },
     {
       "level": "L2",
-      "count": 3,
-      "critical": 1,
+      "count": 0,
+      "critical": 0,
       "high": 0
     },
     {
       "level": "L1",
-      "count": 3,
-      "critical": 1,
+      "count": 0,
+      "critical": 0,
       "high": 0
     },
     {
@@ -1191,18 +1387,24 @@
       "count": 0,
       "critical": 0,
       "high": 0
+    },
+    {
+      "level": "Unknown",
+      "count": 3,
+      "critical": 1,
+      "high": 0
     }
   ],
   "sector_counts": [
     {
       "name": "Cross-Sector OT",
-      "count": 4
+      "count": 2
     }
   ],
   "protocol_counts": [
     {
       "name": "HTTP/HTTPS API",
-      "count": 2
+      "count": 1
     }
   ],
   "mitre_counts": [
@@ -1211,21 +1413,19 @@
       "count": 2
     },
     {
-      "name": "Impair Process Control",
-      "count": 1
-    },
-    {
       "name": "Initial Access",
       "count": 1
     }
   ],
   "category_counts": {
     "advisories": 4,
+    "incidents": 1,
     "research": 1
   },
   "vendors": [
     "Siemens",
-    "Nozomi Networks",
-    "Cisco"
+    "Cisco",
+    "Broadcom / VMware",
+    "Nozomi Networks"
   ]
 }
